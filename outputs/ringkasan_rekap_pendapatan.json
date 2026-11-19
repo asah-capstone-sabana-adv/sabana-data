@@ -1,0 +1,30 @@
+{
+  "sumber_data": "sintetis",
+  "batas_historis": "2026-11-16",
+  "rentang_tanggal_ambil": {
+    "mulai": "2024-01-01",
+    "akhir": "2026-11-06"
+  },
+  "pesanan_dikembalikan": {
+    "jumlah": 2455,
+    "pendapatan": 115972500.0
+  },
+  "pesanan_sah_non_batal": {
+    "jumlah": 2461,
+    "pendapatan": 116229500.0,
+    "unit_disewa": 7723,
+    "pelanggan_unik": 399,
+    "rata_nilai_pesanan": 47228.57
+  },
+  "pesanan_batal": {
+    "jumlah": 103,
+    "nilai_dikeluarkan": 4867500.0
+  },
+  "kategori_teratas": "Tenda",
+  "alat_teratas": {
+    "id_alat": "TND-04",
+    "nama_alat": "Tenda Tendaki Borneo / Java 4",
+    "pendapatan": 14140000.0,
+    "unit_disewa": 294
+  }
+}

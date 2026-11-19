@@ -1,0 +1,49 @@
+id_alat,nama_alat,nama_kategori,jumlah_transaksi,unit_disewa,pendapatan,porsi_pendapatan_%,sumber_data
+TND-04,Tenda Tendaki Borneo / Java 4,Tenda,270,294,14140000.0,12.17,sintetis
+TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,100,108,9396000.0,8.08,sintetis
+TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,79,89,6510000.0,5.6,sintetis
+CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,231,282,6318000.0,5.44,sintetis
+MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,112,131,5512500.0,4.74,sintetis
+TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,114,123,4864000.0,4.18,sintetis
+TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,49,55,4860000.0,4.18,sintetis
+TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,265,544,4599000.0,3.96,sintetis
+CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,97,122,3612000.0,3.11,sintetis
+SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,120,148,3580000.0,3.08,sintetis
+AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,205,247,3528000.0,3.04,sintetis
+MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,286,356,3500000.0,3.01,sintetis
+TDR-01,Sleeping Bag Polar Standar,Alat Tidur,194,411,2505000.0,2.16,sintetis
+FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,142,166,2388000.0,2.05,sintetis
+MSK-02,Cooking Set Nesting DS-300,Masak & Makan,198,241,2304000.0,1.98,sintetis
+MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,209,326,2282000.0,1.96,sintetis
+MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,167,247,2223000.0,1.91,sintetis
+PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,101,125,2065000.0,1.78,sintetis
+TND-07,Tenda Prisma Pramuka,Tenda,42,47,1960000.0,1.69,sintetis
+TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,246,528,1932000.0,1.66,sintetis
+PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,86,104,1687000.0,1.45,sintetis
+CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,70,83,1672000.0,1.44,sintetis
+FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,97,110,1566000.0,1.35,sintetis
+AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,71,87,1537500.0,1.32,sintetis
+SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,124,151,1516000.0,1.3,sintetis
+MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,63,76,1512000.0,1.3,sintetis
+MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,101,119,1455000.0,1.25,sintetis
+TND-05,Tenda Single Layer GO Monodome 2,Tenda,55,63,1440000.0,1.24,sintetis
+FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,61,75,1344000.0,1.16,sintetis
+FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,113,142,1324000.0,1.14,sintetis
+SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,54,61,1176000.0,1.01,sintetis
+MSK-03,Cooking Set Nesting DS-308,Masak & Makan,86,100,1138500.0,0.98,sintetis
+SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,133,150,1101000.0,0.95,sintetis
+SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,118,146,1077000.0,0.93,sintetis
+MSK-01,Cooking Set Nesting DS-200,Masak & Makan,133,170,1000000.0,0.86,sintetis
+LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,230,272,999000.0,0.86,sintetis
+PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,53,61,970000.0,0.83,sintetis
+PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,122,141,882500.0,0.76,sintetis
+LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,190,222,801000.0,0.69,sintetis
+PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,79,95,705000.0,0.61,sintetis
+SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,91,115,680000.0,0.59,sintetis
+CAR-04,Raincover Tas Carrier,Carrier & Tas,147,172,624000.0,0.54,sintetis
+PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,71,91,458000.0,0.39,sintetis
+MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,107,123,429000.0,0.37,sintetis
+MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,59,71,350000.0,0.3,sintetis
+AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,42,46,287500.0,0.25,sintetis
+AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,42,46,220000.0,0.19,sintetis
+AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,37,41,199000.0,0.17,sintetis
