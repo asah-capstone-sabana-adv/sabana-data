@@ -1,0 +1,581 @@
+id_pengeluaran,tanggal,jenis,id_alat,nominal,keterangan,sumber_data
+1,2024-01-01,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+2,2024-01-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30383,2024-01-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30384,2024-01-05,OPERASIONAL,,47000.0,Plastik kemasan dan kantong barang sewa,sintetis
+3,2024-01-08,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+4,2024-01-08,PERBAIKAN,CAR-02,70000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+30385,2024-01-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30386,2024-01-08,OPERASIONAL,,48000.0,Pewangi dan pembersih gudang,sintetis
+30387,2024-01-10,LAUNDRY,TDR-03,40000.0,"Laundry alat tidur setelah dipakai, TDR-03",sintetis
+5,2024-01-15,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30388,2024-01-15,PERBAIKAN,MSK-05,69000.0,"Perbaikan kait dan buckle, MSK-05",sintetis
+6,2024-01-22,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30389,2024-01-25,OPERASIONAL,,28000.0,Galon air dan kebutuhan toko,sintetis
+7,2024-01-29,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30390,2024-01-31,LAUNDRY,PKN-04,81000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30391,2024-01-31,LAUNDRY,TND-01,102000.0,"Laundry tenda setelah dipakai, TND-01",sintetis
+30392,2024-02-04,PERBAIKAN,MSK-02,61000.0,"Jahit sobek dan ganti resleting, MSK-02",sintetis
+8,2024-02-05,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+9,2024-02-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+10,2024-02-05,PERBAIKAN,TND-04,50000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30393,2024-02-05,OPERASIONAL,,230000.0,Listrik bulanan toko dan gudang,sintetis
+30394,2024-02-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+11,2024-02-09,PERBAIKAN,SLT-01,25000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+12,2024-02-12,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30395,2024-02-12,LAINNYA,,24000.0,Parkir dan retribusi kebersihan,sintetis
+30396,2024-02-12,LAUNDRY,SLT-02,102000.0,"Laundry shelter & camp setelah dipakai, SLT-02",sintetis
+30397,2024-02-14,OPERASIONAL,,31000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+13,2024-02-19,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30398,2024-02-22,PERBAIKAN,TND-01,29000.0,"Lem dan tambal bagian bocor, TND-01",sintetis
+14,2024-02-26,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30399,2024-02-26,PERBAIKAN,SLT-02,21000.0,"Jahit sobek dan ganti resleting, SLT-02",sintetis
+30400,2024-02-28,OPERASIONAL,,32000.0,Cetak ulang nota dan daftar harga,sintetis
+30401,2024-02-29,LAUNDRY,PKN-06,54000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30402,2024-03-03,OPERASIONAL,,31000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+15,2024-03-04,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30403,2024-03-04,LAUNDRY,PKN-01,27000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-01",sintetis
+30404,2024-03-04,PERBAIKAN,MSK-11,27000.0,"Ganti sol dan tali sepatu, MSK-11",sintetis
+16,2024-03-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30405,2024-03-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30406,2024-03-05,PERBAIKAN,PKN-04,93000.0,"Ganti pasak dan tali, PKN-04",sintetis
+30407,2024-03-06,LAUNDRY,PKN-04,110000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30408,2024-03-06,PERBAIKAN,MSK-09,29000.0,"Lem dan tambal bagian bocor, MSK-09",sintetis
+30409,2024-03-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+17,2024-03-11,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30410,2024-03-12,LAINNYA,,32000.0,Parkir dan retribusi kebersihan,sintetis
+18,2024-03-18,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30411,2024-03-20,LAUNDRY,TND-05,79000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+30412,2024-03-21,PERBAIKAN,CAR-02,95000.0,"Ganti sol dan tali sepatu, CAR-02",sintetis
+30413,2024-03-24,LAUNDRY,TND-06,67000.0,"Laundry tenda setelah dipakai, TND-06",sintetis
+19,2024-03-25,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30414,2024-03-28,LAUNDRY,SLT-04,89000.0,"Laundry shelter & camp setelah dipakai, SLT-04",sintetis
+30415,2024-03-31,OPERASIONAL,,35000.0,Galon air dan kebutuhan toko,sintetis
+20,2024-04-01,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+21,2024-04-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30416,2024-04-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+30417,2024-04-05,OPERASIONAL,,39000.0,Cetak ulang nota dan daftar harga,sintetis
+30418,2024-04-05,PEMBELIAN_ALAT,SLT-04,175000.0,"Ganti unit rusak yang tidak bisa diperbaiki, SLT-04",sintetis
+22,2024-04-06,PERBAIKAN,CAR-02,25000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+30419,2024-04-07,LAINNYA,,86000.0,Konsumsi bantu pegawai musiman,sintetis
+23,2024-04-08,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30420,2024-04-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30421,2024-04-21,PEMBELIAN_ALAT,MSK-10,115000.0,"Ganti unit rusak yang tidak bisa diperbaiki, MSK-10",sintetis
+24,2024-04-22,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30422,2024-04-23,OPERASIONAL,,50000.0,Pewangi dan pembersih gudang,sintetis
+30423,2024-04-23,OPERASIONAL,,40000.0,Galon air dan kebutuhan toko,sintetis
+30424,2024-04-28,LAUNDRY,SLT-01,88000.0,"Laundry shelter & camp setelah dipakai, SLT-01",sintetis
+25,2024-04-29,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30425,2024-04-30,OPERASIONAL,,66000.0,Bensin antar jemput barang,sintetis
+30426,2024-04-30,PEMBELIAN_ALAT,AKS-03,281000.0,"Ganti unit rusak yang tidak bisa diperbaiki, AKS-03",sintetis
+26,2024-05-03,PERBAIKAN,TND-01,40000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30427,2024-05-04,LAUNDRY,PKN-01,84000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-01",sintetis
+27,2024-05-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30428,2024-05-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+28,2024-05-06,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30429,2024-05-06,PEMBELIAN_ALAT,MSK-10,269000.0,"Beli baterai dan lampu cadangan, MSK-10",sintetis
+30430,2024-05-07,LAUNDRY,PKN-03,71000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-03",sintetis
+30431,2024-05-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30432,2024-05-09,LAUNDRY,SLT-04,100000.0,"Laundry shelter & camp setelah dipakai, SLT-04",sintetis
+30433,2024-05-10,LAINNYA,,62000.0,Konsumsi bantu pegawai musiman,sintetis
+30434,2024-05-12,OPERASIONAL,,37000.0,Cetak ulang nota dan daftar harga,sintetis
+29,2024-05-13,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30435,2024-05-15,OPERASIONAL,,22000.0,Pewangi dan pembersih gudang,sintetis
+30436,2024-05-17,LAUNDRY,TND-07,53000.0,"Laundry tenda setelah dipakai, TND-07",sintetis
+30437,2024-05-18,LAUNDRY,TDR-02,74000.0,"Laundry alat tidur setelah dipakai, TDR-02",sintetis
+30,2024-05-20,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30438,2024-05-20,PERBAIKAN,MSK-07,95000.0,"Ganti pasak dan tali, MSK-07",sintetis
+30439,2024-05-21,OPERASIONAL,,42000.0,Plastik kemasan dan kantong barang sewa,sintetis
+30440,2024-05-22,LAUNDRY,TND-05,80000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+30441,2024-05-23,OPERASIONAL,,85000.0,Bensin antar jemput barang,sintetis
+31,2024-05-25,PERBAIKAN,TND-01,70000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30442,2024-05-26,PERBAIKAN,SLT-02,73000.0,"Perbaikan kait dan buckle, SLT-02",sintetis
+32,2024-05-27,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30443,2024-06-02,OPERASIONAL,,58000.0,Plastik kemasan dan kantong barang sewa,sintetis
+33,2024-06-03,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30444,2024-06-04,LAUNDRY,TND-07,61000.0,"Laundry tenda setelah dipakai, TND-07",sintetis
+34,2024-06-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30445,2024-06-05,OPERASIONAL,,150000.0,Listrik bulanan toko dan gudang,sintetis
+30446,2024-06-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30447,2024-06-09,OPERASIONAL,,21000.0,Pewangi dan pembersih gudang,sintetis
+35,2024-06-10,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+36,2024-06-11,PERBAIKAN,SLT-01,25000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30448,2024-06-13,OPERASIONAL,,73000.0,Cetak ulang nota dan daftar harga,sintetis
+30449,2024-06-13,OPERASIONAL,,30000.0,Bensin antar jemput barang,sintetis
+37,2024-06-24,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30450,2024-06-25,LAUNDRY,TDR-01,103000.0,"Laundry alat tidur setelah dipakai, TDR-01",sintetis
+30451,2024-06-29,LAUNDRY,PKN-06,93000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30452,2024-06-29,LAUNDRY,SPT-01,42000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+38,2024-07-01,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+39,2024-07-03,PERBAIKAN,SLT-01,70000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30453,2024-07-03,PERBAIKAN,MSK-08,86000.0,"Lem dan tambal bagian bocor, MSK-08",sintetis
+40,2024-07-04,PERBAIKAN,TND-01,40000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30454,2024-07-04,LAINNYA,,25000.0,Parkir dan retribusi kebersihan,sintetis
+30455,2024-07-05,OPERASIONAL,,150000.0,Listrik bulanan toko dan gudang,sintetis
+30456,2024-07-06,LAUNDRY,TND-05,47000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+30457,2024-07-07,LAUNDRY,TND-05,61000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+41,2024-07-08,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30458,2024-07-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30459,2024-07-10,OPERASIONAL,,32000.0,Pewangi dan pembersih gudang,sintetis
+30460,2024-07-13,OPERASIONAL,,23000.0,ATK dan nota sewa,sintetis
+30461,2024-07-13,PERBAIKAN,MSK-09,78000.0,"Servis kompor dan selang gas, MSK-09",sintetis
+42,2024-07-15,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30462,2024-07-15,PERBAIKAN,PKN-03,75000.0,"Jahit sobek dan ganti resleting, PKN-03",sintetis
+30463,2024-07-16,LAUNDRY,SLT-01,37000.0,"Laundry shelter & camp setelah dipakai, SLT-01",sintetis
+30464,2024-07-16,LAUNDRY,PKN-06,77000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30465,2024-07-16,PERBAIKAN,MSK-04,86000.0,"Ganti sol dan tali sepatu, MSK-04",sintetis
+30466,2024-07-18,PERBAIKAN,MSK-07,88000.0,"Jahit sobek dan ganti resleting, MSK-07",sintetis
+30467,2024-07-20,PERBAIKAN,CAR-02,23000.0,"Ganti pasak dan tali, CAR-02",sintetis
+43,2024-07-22,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30468,2024-07-23,LAUNDRY,TND-03,62000.0,"Laundry tenda setelah dipakai, TND-03",sintetis
+30469,2024-07-24,OPERASIONAL,,55000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30470,2024-07-25,PERBAIKAN,MSK-10,80000.0,"Ganti pasak dan tali, MSK-10",sintetis
+30471,2024-07-27,OPERASIONAL,,64000.0,Cetak ulang nota dan daftar harga,sintetis
+44,2024-07-29,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+45,2024-08-05,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30472,2024-08-05,OPERASIONAL,,230000.0,Listrik bulanan toko dan gudang,sintetis
+30473,2024-08-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30474,2024-08-09,OPERASIONAL,,70000.0,Bensin antar jemput barang,sintetis
+46,2024-08-12,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30475,2024-08-12,OPERASIONAL,,23000.0,Pewangi dan pembersih gudang,sintetis
+30476,2024-08-12,PERBAIKAN,MSK-08,26000.0,"Perbaikan kait dan buckle, MSK-08",sintetis
+30477,2024-08-12,PERBAIKAN,SLT-05,24000.0,"Servis kompor dan selang gas, SLT-05",sintetis
+30478,2024-08-13,OPERASIONAL,,71000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30479,2024-08-17,LAUNDRY,SPT-01,49000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+30480,2024-08-21,LAUNDRY,TND-07,34000.0,"Laundry tenda setelah dipakai, TND-07",sintetis
+30481,2024-08-21,LAUNDRY,TDR-01,48000.0,"Laundry alat tidur setelah dipakai, TDR-01",sintetis
+30482,2024-08-22,PERBAIKAN,TND-04,32000.0,"Servis kompor dan selang gas, TND-04",sintetis
+47,2024-08-26,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30483,2024-09-05,OPERASIONAL,,195000.0,Listrik bulanan toko dan gudang,sintetis
+30484,2024-09-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30485,2024-09-08,OPERASIONAL,,55000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+48,2024-09-09,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30486,2024-09-10,PERBAIKAN,MSK-02,45000.0,"Jahit sobek dan ganti resleting, MSK-02",sintetis
+49,2024-09-11,PERBAIKAN,TND-04,50000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30487,2024-09-14,LAUNDRY,PKN-05,30000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-05",sintetis
+50,2024-09-16,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30488,2024-09-19,LAUNDRY,SPT-01,37000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+30489,2024-09-19,LAUNDRY,PKN-02,84000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-02",sintetis
+51,2024-09-23,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30490,2024-09-25,LAUNDRY,PKN-06,44000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30491,2024-09-29,OPERASIONAL,,42000.0,Plastik kemasan dan kantong barang sewa,sintetis
+30492,2024-09-29,OPERASIONAL,,35000.0,ATK dan nota sewa,sintetis
+52,2024-09-30,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30493,2024-10-03,LAUNDRY,SLT-03,110000.0,"Laundry shelter & camp setelah dipakai, SLT-03",sintetis
+53,2024-10-05,PEMBELIAN_ALAT,MSK-11,160000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+54,2024-10-05,PERBAIKAN,TND-01,50000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30494,2024-10-05,OPERASIONAL,,195000.0,Listrik bulanan toko dan gudang,sintetis
+55,2024-10-07,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+56,2024-10-07,PERBAIKAN,TND-01,50000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30495,2024-10-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30496,2024-10-08,PERBAIKAN,PKN-03,52000.0,"Jahit sobek dan ganti resleting, PKN-03",sintetis
+30497,2024-10-10,OPERASIONAL,,47000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+57,2024-10-14,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30498,2024-10-14,LAUNDRY,TDR-02,35000.0,"Laundry alat tidur setelah dipakai, TDR-02",sintetis
+30499,2024-10-15,OPERASIONAL,,20000.0,Galon air dan kebutuhan toko,sintetis
+30500,2024-10-15,PERBAIKAN,MSK-10,29000.0,"Perbaikan kait dan buckle, MSK-10",sintetis
+30501,2024-10-17,PERBAIKAN,MSK-03,25000.0,"Ganti sol dan tali sepatu, MSK-03",sintetis
+30502,2024-10-20,LAUNDRY,TND-04,44000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+30503,2024-10-21,LAUNDRY,TDR-03,54000.0,"Laundry alat tidur setelah dipakai, TDR-03",sintetis
+30504,2024-10-23,LAINNYA,,97000.0,Konsumsi bantu pegawai musiman,sintetis
+58,2024-10-28,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+59,2024-11-04,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+60,2024-11-05,PEMBELIAN_ALAT,MSK-11,160000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30505,2024-11-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30506,2024-11-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30507,2024-11-09,PEMBELIAN_ALAT,LMP-02,245000.0,"Beli baterai dan lampu cadangan, LMP-02",sintetis
+30508,2024-11-11,OPERASIONAL,,42000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30509,2024-11-13,LAUNDRY,TND-02,46000.0,"Laundry tenda setelah dipakai, TND-02",sintetis
+61,2024-11-18,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30510,2024-11-18,PERBAIKAN,PKN-02,27000.0,"Ganti sol dan tali sepatu, PKN-02",sintetis
+30511,2024-11-20,LAUNDRY,SLT-04,54000.0,"Laundry shelter & camp setelah dipakai, SLT-04",sintetis
+30512,2024-11-21,OPERASIONAL,,36000.0,ATK dan nota sewa,sintetis
+30513,2024-11-24,PERBAIKAN,SLT-04,25000.0,"Ganti pasak dan tali, SLT-04",sintetis
+62,2024-11-25,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30514,2024-11-29,LAUNDRY,TND-04,73000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+63,2024-12-02,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30515,2024-12-04,LAINNYA,,50000.0,Parkir dan retribusi kebersihan,sintetis
+64,2024-12-05,PEMBELIAN_ALAT,MSK-11,160000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30516,2024-12-05,OPERASIONAL,,180000.0,Listrik bulanan toko dan gudang,sintetis
+30517,2024-12-06,LAUNDRY,SLT-03,109000.0,"Laundry shelter & camp setelah dipakai, SLT-03",sintetis
+30518,2024-12-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+65,2024-12-16,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30519,2024-12-16,OPERASIONAL,,52000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30520,2024-12-19,LAUNDRY,SLT-04,84000.0,"Laundry shelter & camp setelah dipakai, SLT-04",sintetis
+30521,2024-12-20,PEMBELIAN_ALAT,AKS-03,137000.0,"Beli baterai dan lampu cadangan, AKS-03",sintetis
+66,2024-12-23,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+67,2024-12-23,PERBAIKAN,CAR-02,25000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+30522,2024-12-25,PEMBELIAN_ALAT,MSK-11,92000.0,"Ganti unit rusak yang tidak bisa diperbaiki, MSK-11",sintetis
+68,2024-12-30,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30523,2024-12-30,OPERASIONAL,,65000.0,Bensin antar jemput barang,sintetis
+69,2024-12-31,PERBAIKAN,SLT-01,25000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30524,2025-01-02,LAUNDRY,TND-05,53000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+70,2025-01-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+71,2025-01-05,PERBAIKAN,TND-04,25000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30525,2025-01-05,OPERASIONAL,,180000.0,Listrik bulanan toko dan gudang,sintetis
+72,2025-01-07,PERBAIKAN,SLT-01,70000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30526,2025-01-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30527,2025-01-11,LAINNYA,,89000.0,Konsumsi bantu pegawai musiman,sintetis
+30528,2025-01-12,LAUNDRY,SLT-04,46000.0,"Laundry shelter & camp setelah dipakai, SLT-04",sintetis
+30529,2025-01-14,OPERASIONAL,,34000.0,Cetak ulang nota dan daftar harga,sintetis
+30530,2025-01-17,LAUNDRY,PKN-04,45000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30531,2025-01-19,LAUNDRY,PKN-06,105000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30532,2025-01-20,LAUNDRY,PKN-04,104000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30533,2025-01-22,OPERASIONAL,,37000.0,Galon air dan kebutuhan toko,sintetis
+30534,2025-01-23,OPERASIONAL,,53000.0,Pewangi dan pembersih gudang,sintetis
+30535,2025-01-25,LAUNDRY,TND-05,41000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+73,2025-01-27,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30536,2025-01-29,LAUNDRY,PKN-04,92000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30537,2025-01-30,PERBAIKAN,PKN-05,27000.0,"Ganti pasak dan tali, PKN-05",sintetis
+30538,2025-02-02,PERBAIKAN,MSK-03,68000.0,"Ganti sol dan tali sepatu, MSK-03",sintetis
+30539,2025-02-02,PEMBELIAN_ALAT,SLT-04,98000.0,"Beli baterai dan lampu cadangan, SLT-04",sintetis
+74,2025-02-03,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30540,2025-02-04,OPERASIONAL,,53000.0,Plastik kemasan dan kantong barang sewa,sintetis
+75,2025-02-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30541,2025-02-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30542,2025-02-05,LAUNDRY,PKN-03,67000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-03",sintetis
+30543,2025-02-06,PERBAIKAN,CAR-04,20000.0,"Perbaikan kait dan buckle, CAR-04",sintetis
+30544,2025-02-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+76,2025-02-10,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30545,2025-02-12,LAINNYA,,58000.0,Biaya admin QRIS dan transfer,sintetis
+77,2025-02-17,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30546,2025-02-17,PERBAIKAN,MSK-01,86000.0,"Perbaikan kait dan buckle, MSK-01",sintetis
+78,2025-02-22,PERBAIKAN,SLT-01,40000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30547,2025-02-22,LAUNDRY,PKN-06,54000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+79,2025-02-24,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30548,2025-02-26,OPERASIONAL,,37000.0,Bensin antar jemput barang,sintetis
+30549,2025-02-26,LAUNDRY,TND-06,25000.0,"Laundry tenda setelah dipakai, TND-06",sintetis
+30550,2025-03-02,OPERASIONAL,,35000.0,Cetak ulang nota dan daftar harga,sintetis
+80,2025-03-03,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30551,2025-03-03,LAINNYA,,46000.0,Parkir dan retribusi kebersihan,sintetis
+30552,2025-03-04,PERBAIKAN,MSK-09,85000.0,"Jahit sobek dan ganti resleting, MSK-09",sintetis
+81,2025-03-05,PEMBELIAN_ALAT,MSK-11,160000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30553,2025-03-05,OPERASIONAL,,230000.0,Listrik bulanan toko dan gudang,sintetis
+30554,2025-03-07,OPERASIONAL,,23000.0,ATK dan nota sewa,sintetis
+30555,2025-03-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+82,2025-03-10,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+83,2025-03-15,PERBAIKAN,CAR-02,70000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+84,2025-03-17,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+85,2025-03-21,PERBAIKAN,SLT-01,70000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30556,2025-03-24,LAUNDRY,TND-05,103000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+30557,2025-03-26,PEMBELIAN_ALAT,AKS-03,227000.0,"Tambah stok alat paling sering disewa, AKS-03",sintetis
+86,2025-03-31,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+87,2025-04-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30558,2025-04-05,OPERASIONAL,,230000.0,Listrik bulanan toko dan gudang,sintetis
+30559,2025-04-07,LAINNYA,,36000.0,Biaya admin QRIS dan transfer,sintetis
+30560,2025-04-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+88,2025-04-14,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30561,2025-04-20,LAUNDRY,PKN-05,88000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-05",sintetis
+30562,2025-04-20,PERBAIKAN,MSK-09,74000.0,"Lem dan tambal bagian bocor, MSK-09",sintetis
+89,2025-04-21,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30563,2025-04-21,OPERASIONAL,,57000.0,Cetak ulang nota dan daftar harga,sintetis
+30564,2025-04-21,LAUNDRY,PKN-03,88000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-03",sintetis
+30565,2025-04-23,OPERASIONAL,,27000.0,ATK dan nota sewa,sintetis
+30566,2025-04-23,OPERASIONAL,,28000.0,Galon air dan kebutuhan toko,sintetis
+30567,2025-04-23,LAUNDRY,SLT-03,30000.0,"Laundry shelter & camp setelah dipakai, SLT-03",sintetis
+30568,2025-04-25,LAUNDRY,TDR-02,47000.0,"Laundry alat tidur setelah dipakai, TDR-02",sintetis
+90,2025-04-28,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30569,2025-04-29,PERBAIKAN,PKN-04,81000.0,"Ganti sol dan tali sepatu, PKN-04",sintetis
+30570,2025-04-30,OPERASIONAL,,36000.0,Plastik kemasan dan kantong barang sewa,sintetis
+91,2025-05-01,PERBAIKAN,CAR-02,70000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+30571,2025-05-02,LAUNDRY,PKN-02,71000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-02",sintetis
+30572,2025-05-02,PERBAIKAN,MSK-09,61000.0,"Ganti sol dan tali sepatu, MSK-09",sintetis
+30573,2025-05-02,PERBAIKAN,TND-06,18000.0,"Perbaikan kait dan buckle, TND-06",sintetis
+92,2025-05-05,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+93,2025-05-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30574,2025-05-05,OPERASIONAL,,195000.0,Listrik bulanan toko dan gudang,sintetis
+30575,2025-05-05,OPERASIONAL,,68000.0,Cetak ulang nota dan daftar harga,sintetis
+30576,2025-05-07,LAINNYA,,110000.0,Konsumsi bantu pegawai musiman,sintetis
+30577,2025-05-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30578,2025-05-09,LAUNDRY,PKN-05,61000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-05",sintetis
+30579,2025-05-11,OPERASIONAL,,42000.0,Plastik kemasan dan kantong barang sewa,sintetis
+30580,2025-05-11,PERBAIKAN,MSK-03,36000.0,"Lem dan tambal bagian bocor, MSK-03",sintetis
+94,2025-05-12,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30581,2025-05-14,LAUNDRY,TND-06,38000.0,"Laundry tenda setelah dipakai, TND-06",sintetis
+95,2025-05-19,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30582,2025-05-19,OPERASIONAL,,29000.0,ATK dan nota sewa,sintetis
+96,2025-05-23,PERBAIKAN,TND-01,50000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+97,2025-05-26,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+98,2025-06-02,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30583,2025-06-02,LAUNDRY,PKN-03,37000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-03",sintetis
+30584,2025-06-03,LAUNDRY,PKN-05,57000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-05",sintetis
+99,2025-06-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+100,2025-06-05,PERBAIKAN,TND-04,50000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30585,2025-06-05,OPERASIONAL,,180000.0,Listrik bulanan toko dan gudang,sintetis
+30586,2025-06-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30587,2025-06-08,LAINNYA,,56000.0,Konsumsi bantu pegawai musiman,sintetis
+30588,2025-06-08,LAUNDRY,SLT-05,82000.0,"Laundry shelter & camp setelah dipakai, SLT-05",sintetis
+101,2025-06-09,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+102,2025-06-16,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30589,2025-06-17,PERBAIKAN,SLT-04,66000.0,"Jahit sobek dan ganti resleting, SLT-04",sintetis
+30590,2025-06-22,OPERASIONAL,,38000.0,Pewangi dan pembersih gudang,sintetis
+103,2025-06-23,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30591,2025-06-23,OPERASIONAL,,45000.0,Plastik kemasan dan kantong barang sewa,sintetis
+104,2025-06-26,PERBAIKAN,TND-01,25000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30592,2025-06-26,OPERASIONAL,,79000.0,Bensin antar jemput barang,sintetis
+105,2025-06-28,PERBAIKAN,TND-01,40000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30593,2025-06-28,PERBAIKAN,TND-04,25000.0,"Servis kompor dan selang gas, TND-04",sintetis
+106,2025-06-30,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30594,2025-07-01,OPERASIONAL,,30000.0,Plastik kemasan dan kantong barang sewa,sintetis
+30595,2025-07-04,LAUNDRY,TDR-01,107000.0,"Laundry alat tidur setelah dipakai, TDR-01",sintetis
+107,2025-07-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30596,2025-07-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+30597,2025-07-05,OPERASIONAL,,53000.0,Pewangi dan pembersih gudang,sintetis
+108,2025-07-07,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30598,2025-07-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30599,2025-07-08,LAUNDRY,SLT-02,90000.0,"Laundry shelter & camp setelah dipakai, SLT-02",sintetis
+109,2025-07-11,PERBAIKAN,TND-01,25000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+110,2025-07-12,PERBAIKAN,TND-04,25000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30600,2025-07-13,LAINNYA,,24000.0,Parkir dan retribusi kebersihan,sintetis
+30601,2025-07-18,PERBAIKAN,MSK-03,54000.0,"Ganti sol dan tali sepatu, MSK-03",sintetis
+30602,2025-07-19,OPERASIONAL,,89000.0,Bensin antar jemput barang,sintetis
+30603,2025-07-19,PERBAIKAN,TND-03,15000.0,"Ganti sol dan tali sepatu, TND-03",sintetis
+111,2025-07-21,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30604,2025-07-21,LAUNDRY,PKN-01,57000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-01",sintetis
+112,2025-07-27,PERBAIKAN,TND-04,25000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30605,2025-07-27,OPERASIONAL,,28000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+113,2025-07-28,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30606,2025-07-29,LAUNDRY,SLT-05,55000.0,"Laundry shelter & camp setelah dipakai, SLT-05",sintetis
+30607,2025-07-31,LAUNDRY,SPT-01,74000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+30608,2025-07-31,LAUNDRY,SLT-02,81000.0,"Laundry shelter & camp setelah dipakai, SLT-02",sintetis
+30609,2025-08-01,LAUNDRY,PKN-06,70000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30610,2025-08-03,LAUNDRY,SPT-01,88000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+114,2025-08-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30611,2025-08-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+30612,2025-08-05,LAUNDRY,PKN-04,72000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30613,2025-08-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30614,2025-08-09,LAUNDRY,TND-06,71000.0,"Laundry tenda setelah dipakai, TND-06",sintetis
+115,2025-08-11,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30615,2025-08-13,LAINNYA,,34000.0,Biaya admin QRIS dan transfer,sintetis
+116,2025-08-18,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30616,2025-08-18,LAUNDRY,SLT-02,33000.0,"Laundry shelter & camp setelah dipakai, SLT-02",sintetis
+30617,2025-08-20,OPERASIONAL,,40000.0,Galon air dan kebutuhan toko,sintetis
+117,2025-08-22,PERBAIKAN,CAR-02,70000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+30618,2025-08-22,PERBAIKAN,TND-01,21000.0,"Ganti sol dan tali sepatu, TND-01",sintetis
+30619,2025-08-22,PEMBELIAN_ALAT,LMP-02,196000.0,"Tambah stok alat paling sering disewa, LMP-02",sintetis
+30620,2025-08-23,PERBAIKAN,MSK-11,66000.0,"Lem dan tambal bagian bocor, MSK-11",sintetis
+30621,2025-08-24,OPERASIONAL,,28000.0,Galon air dan kebutuhan toko,sintetis
+118,2025-08-25,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30622,2025-08-26,PERBAIKAN,TND-02,32000.0,"Perbaikan kait dan buckle, TND-02",sintetis
+119,2025-09-01,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30623,2025-09-02,OPERASIONAL,,40000.0,Plastik kemasan dan kantong barang sewa,sintetis
+120,2025-09-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30624,2025-09-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30625,2025-09-05,OPERASIONAL,,52000.0,Cetak ulang nota dan daftar harga,sintetis
+30626,2025-09-07,LAINNYA,,34000.0,Parkir dan retribusi kebersihan,sintetis
+121,2025-09-08,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30627,2025-09-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30628,2025-09-09,LAUNDRY,PKN-01,51000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-01",sintetis
+30629,2025-09-12,OPERASIONAL,,30000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+122,2025-09-15,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30630,2025-09-24,LAUNDRY,TND-04,82000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+30631,2025-09-28,PERBAIKAN,MSK-08,20000.0,"Perbaikan kait dan buckle, MSK-08",sintetis
+30632,2025-09-30,PERBAIKAN,TND-03,42000.0,"Servis kompor dan selang gas, TND-03",sintetis
+30633,2025-10-03,LAUNDRY,SLT-05,94000.0,"Laundry shelter & camp setelah dipakai, SLT-05",sintetis
+123,2025-10-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30634,2025-10-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+30635,2025-10-05,OPERASIONAL,,34000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+124,2025-10-06,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30636,2025-10-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+125,2025-10-13,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30637,2025-10-13,OPERASIONAL,,20000.0,Galon air dan kebutuhan toko,sintetis
+30638,2025-10-19,LAUNDRY,SLT-03,29000.0,"Laundry shelter & camp setelah dipakai, SLT-03",sintetis
+126,2025-10-20,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+127,2025-10-27,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30639,2025-10-30,OPERASIONAL,,49000.0,Pewangi dan pembersih gudang,sintetis
+128,2025-11-03,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30640,2025-11-03,OPERASIONAL,,54000.0,Plastik kemasan dan kantong barang sewa,sintetis
+129,2025-11-05,PERBAIKAN,SLT-01,25000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30641,2025-11-05,OPERASIONAL,,195000.0,Listrik bulanan toko dan gudang,sintetis
+30642,2025-11-05,OPERASIONAL,,38000.0,Plastik kemasan dan kantong barang sewa,sintetis
+30643,2025-11-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30644,2025-11-09,LAINNYA,,41000.0,Parkir dan retribusi kebersihan,sintetis
+130,2025-11-10,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30645,2025-11-12,PERBAIKAN,MSK-08,79000.0,"Ganti pasak dan tali, MSK-08",sintetis
+131,2025-11-17,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30646,2025-11-18,LAUNDRY,TND-05,41000.0,"Laundry tenda setelah dipakai, TND-05",sintetis
+30647,2025-11-20,LAUNDRY,SLT-01,33000.0,"Laundry shelter & camp setelah dipakai, SLT-01",sintetis
+132,2025-11-24,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30648,2025-11-29,PERBAIKAN,SLT-01,44000.0,"Jahit sobek dan ganti resleting, SLT-01",sintetis
+30649,2025-11-30,OPERASIONAL,,53000.0,Plastik kemasan dan kantong barang sewa,sintetis
+133,2025-12-01,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+134,2025-12-02,PERBAIKAN,SLT-01,70000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+135,2025-12-04,PERBAIKAN,TND-04,70000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30650,2025-12-04,OPERASIONAL,,39000.0,ATK dan nota sewa,sintetis
+136,2025-12-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30651,2025-12-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30652,2025-12-06,LAINNYA,,49000.0,Biaya admin QRIS dan transfer,sintetis
+137,2025-12-08,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30653,2025-12-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30654,2025-12-08,OPERASIONAL,,30000.0,Galon air dan kebutuhan toko,sintetis
+30655,2025-12-09,LAUNDRY,TND-04,79000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+30656,2025-12-12,PERBAIKAN,PKN-02,58000.0,"Jahit sobek dan ganti resleting, PKN-02",sintetis
+138,2025-12-15,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+139,2025-12-22,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+140,2025-12-27,PERBAIKAN,CAR-02,25000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+141,2025-12-29,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+142,2026-01-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30657,2026-01-05,OPERASIONAL,,195000.0,Listrik bulanan toko dan gudang,sintetis
+30658,2026-01-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30659,2026-01-08,LAUNDRY,SPT-01,35000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+143,2026-01-12,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30660,2026-01-12,PERBAIKAN,SLT-04,19000.0,"Perbaikan kait dan buckle, SLT-04",sintetis
+144,2026-01-19,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+145,2026-01-25,PERBAIKAN,TND-01,70000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+146,2026-01-26,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30661,2026-01-26,OPERASIONAL,,69000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30662,2026-01-26,OPERASIONAL,,71000.0,Bensin antar jemput barang,sintetis
+30663,2026-01-26,LAINNYA,,28000.0,Biaya admin QRIS dan transfer,sintetis
+30664,2026-01-27,LAUNDRY,TND-04,88000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+30665,2026-01-31,OPERASIONAL,,32000.0,ATK dan nota sewa,sintetis
+147,2026-02-02,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30666,2026-02-03,LAUNDRY,TND-01,105000.0,"Laundry tenda setelah dipakai, TND-01",sintetis
+148,2026-02-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30667,2026-02-05,OPERASIONAL,,180000.0,Listrik bulanan toko dan gudang,sintetis
+30668,2026-02-05,PERBAIKAN,SLT-05,41000.0,"Lem dan tambal bagian bocor, SLT-05",sintetis
+30669,2026-02-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+149,2026-02-09,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30670,2026-02-12,LAUNDRY,SLT-01,100000.0,"Laundry shelter & camp setelah dipakai, SLT-01",sintetis
+150,2026-02-16,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+151,2026-02-16,PERBAIKAN,CAR-02,70000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+30671,2026-02-17,OPERASIONAL,,46000.0,Plastik kemasan dan kantong barang sewa,sintetis
+152,2026-02-18,PERBAIKAN,TND-04,25000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30672,2026-02-18,LAUNDRY,PKN-03,105000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-03",sintetis
+30673,2026-02-19,LAUNDRY,SLT-01,38000.0,"Laundry shelter & camp setelah dipakai, SLT-01",sintetis
+30674,2026-02-19,PERBAIKAN,TND-05,75000.0,"Servis kompor dan selang gas, TND-05",sintetis
+30675,2026-02-21,LAUNDRY,SPT-01,32000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+153,2026-02-23,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30676,2026-02-23,OPERASIONAL,,47000.0,Pewangi dan pembersih gudang,sintetis
+30677,2026-02-23,PEMBELIAN_ALAT,MSK-10,272000.0,"Beli baterai dan lampu cadangan, MSK-10",sintetis
+30678,2026-02-24,LAUNDRY,TDR-03,58000.0,"Laundry alat tidur setelah dipakai, TDR-03",sintetis
+30679,2026-02-24,PERBAIKAN,TND-06,34000.0,"Servis kompor dan selang gas, TND-06",sintetis
+30680,2026-02-28,LAUNDRY,TND-04,84000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+154,2026-03-05,PEMBELIAN_ALAT,MSK-11,160000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30681,2026-03-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+30682,2026-03-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+155,2026-03-09,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30683,2026-03-10,LAUNDRY,PKN-03,82000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-03",sintetis
+30684,2026-03-14,OPERASIONAL,,42000.0,Bensin antar jemput barang,sintetis
+156,2026-03-16,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30685,2026-03-17,LAUNDRY,SLT-03,90000.0,"Laundry shelter & camp setelah dipakai, SLT-03",sintetis
+30686,2026-03-21,OPERASIONAL,,52000.0,Cetak ulang nota dan daftar harga,sintetis
+30687,2026-04-02,OPERASIONAL,,60000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30688,2026-04-04,LAUNDRY,TND-04,31000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+157,2026-04-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30689,2026-04-05,OPERASIONAL,,150000.0,Listrik bulanan toko dan gudang,sintetis
+158,2026-04-06,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30690,2026-04-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30691,2026-04-09,OPERASIONAL,,36000.0,Galon air dan kebutuhan toko,sintetis
+30692,2026-04-10,OPERASIONAL,,27000.0,Galon air dan kebutuhan toko,sintetis
+159,2026-04-13,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30693,2026-04-13,LAINNYA,,34000.0,Parkir dan retribusi kebersihan,sintetis
+30694,2026-04-13,LAUNDRY,SPT-01,93000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+160,2026-04-19,PERBAIKAN,CAR-02,70000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+161,2026-04-20,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30695,2026-04-24,LAUNDRY,PKN-04,92000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30696,2026-04-27,LAUNDRY,SLT-05,82000.0,"Laundry shelter & camp setelah dipakai, SLT-05",sintetis
+30697,2026-04-28,OPERASIONAL,,32000.0,Bensin antar jemput barang,sintetis
+162,2026-05-01,PERBAIKAN,TND-01,25000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30698,2026-05-03,PERBAIKAN,SLT-02,86000.0,"Lem dan tambal bagian bocor, SLT-02",sintetis
+163,2026-05-04,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+164,2026-05-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30699,2026-05-05,OPERASIONAL,,165000.0,Listrik bulanan toko dan gudang,sintetis
+30700,2026-05-06,OPERASIONAL,,25000.0,Pewangi dan pembersih gudang,sintetis
+30701,2026-05-06,PEMBELIAN_ALAT,LMP-01,163000.0,"Kulakan gas kaleng dan perlengkapan habis pakai, LMP-01",sintetis
+30702,2026-05-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+165,2026-05-11,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+166,2026-05-11,PERBAIKAN,SLT-01,25000.0,Servis ganti frame / pasang resleting perbaikan SLT-01,sintetis
+30703,2026-05-14,LAUNDRY,SPT-01,41000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+167,2026-05-18,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30704,2026-05-22,OPERASIONAL,,57000.0,ATK dan nota sewa,sintetis
+30705,2026-05-22,LAUNDRY,TDR-02,60000.0,"Laundry alat tidur setelah dipakai, TDR-02",sintetis
+168,2026-05-23,PERBAIKAN,CAR-02,50000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+169,2026-05-25,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+170,2026-05-28,PERBAIKAN,TND-01,25000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30706,2026-05-30,PERBAIKAN,MSK-03,18000.0,"Ganti pasak dan tali, MSK-03",sintetis
+30707,2026-06-04,OPERASIONAL,,27000.0,Plastik kemasan dan kantong barang sewa,sintetis
+171,2026-06-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30708,2026-06-05,OPERASIONAL,,150000.0,Listrik bulanan toko dan gudang,sintetis
+172,2026-06-08,LAUNDRY,TND-04,60000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30709,2026-06-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30710,2026-06-12,LAUNDRY,SPT-01,52000.0,"Laundry sepatu & pakaian setelah dipakai, SPT-01",sintetis
+173,2026-06-15,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+174,2026-06-22,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30711,2026-06-25,OPERASIONAL,,78000.0,Bensin antar jemput barang,sintetis
+175,2026-06-26,PERBAIKAN,TND-04,25000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30712,2026-06-26,OPERASIONAL,,30000.0,Galon air dan kebutuhan toko,sintetis
+30713,2026-06-28,OPERASIONAL,,48000.0,Pewangi dan pembersih gudang,sintetis
+30714,2026-07-02,OPERASIONAL,,48000.0,Cetak ulang nota dan daftar harga,sintetis
+30715,2026-07-04,LAINNYA,,65000.0,Konsumsi bantu pegawai musiman,sintetis
+176,2026-07-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30716,2026-07-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+177,2026-07-06,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+178,2026-07-08,PERBAIKAN,TND-04,40000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+30717,2026-07-08,OPERASIONAL,,300000.0,Internet dan pulsa toko,sintetis
+30718,2026-07-12,LAUNDRY,TND-06,96000.0,"Laundry tenda setelah dipakai, TND-06",sintetis
+30719,2026-07-14,OPERASIONAL,,42000.0,Galon air dan kebutuhan toko,sintetis
+30720,2026-07-21,LAUNDRY,TND-06,81000.0,"Laundry tenda setelah dipakai, TND-06",sintetis
+179,2026-07-27,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30721,2026-07-31,OPERASIONAL,,29000.0,Galon air dan kebutuhan toko,sintetis
+30722,2026-07-31,LAUNDRY,TND-03,88000.0,"Laundry tenda setelah dipakai, TND-03",sintetis
+180,2026-08-02,PERBAIKAN,CAR-02,40000.0,Servis ganti frame / pasang resleting perbaikan CAR-02,sintetis
+181,2026-08-03,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+182,2026-08-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30723,2026-08-05,OPERASIONAL,,210000.0,Listrik bulanan toko dan gudang,sintetis
+30724,2026-08-06,OPERASIONAL,,38000.0,Galon air dan kebutuhan toko,sintetis
+30725,2026-08-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30726,2026-08-09,OPERASIONAL,,33000.0,ATK dan nota sewa,sintetis
+183,2026-08-10,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30727,2026-08-10,LAUNDRY,TDR-03,53000.0,"Laundry alat tidur setelah dipakai, TDR-03",sintetis
+30728,2026-08-10,LAUNDRY,TND-04,91000.0,"Laundry tenda setelah dipakai, TND-04",sintetis
+30729,2026-08-11,PEMBELIAN_ALAT,SLT-04,320000.0,"Ganti unit rusak yang tidak bisa diperbaiki, SLT-04",sintetis
+30730,2026-08-14,PEMBELIAN_ALAT,SLT-04,114000.0,"Ganti unit rusak yang tidak bisa diperbaiki, SLT-04",sintetis
+30731,2026-08-16,OPERASIONAL,,43000.0,Pewangi dan pembersih gudang,sintetis
+184,2026-08-17,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30732,2026-08-18,PERBAIKAN,PKN-04,36000.0,"Servis kompor dan selang gas, PKN-04",sintetis
+185,2026-08-24,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+186,2026-08-24,PERBAIKAN,TND-01,50000.0,Servis ganti frame / pasang resleting perbaikan TND-01,sintetis
+30733,2026-08-30,PERBAIKAN,PKN-02,38000.0,"Perbaikan kait dan buckle, PKN-02",sintetis
+187,2026-08-31,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+188,2026-09-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30734,2026-09-05,OPERASIONAL,,195000.0,Listrik bulanan toko dan gudang,sintetis
+30735,2026-09-06,LAINNYA,,75000.0,Konsumsi bantu pegawai musiman,sintetis
+189,2026-09-07,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30736,2026-09-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30737,2026-09-08,LAUNDRY,TND-03,88000.0,"Laundry tenda setelah dipakai, TND-03",sintetis
+30738,2026-09-11,OPERASIONAL,,29000.0,ATK dan nota sewa,sintetis
+30739,2026-09-11,PEMBELIAN_ALAT,TDR-03,278000.0,"Ganti unit rusak yang tidak bisa diperbaiki, TDR-03",sintetis
+190,2026-09-14,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30740,2026-09-15,PERBAIKAN,MSK-05,44000.0,"Ganti pasak dan tali, MSK-05",sintetis
+191,2026-09-20,PERBAIKAN,TND-04,50000.0,Servis ganti frame / pasang resleting perbaikan TND-04,sintetis
+192,2026-09-21,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30741,2026-09-21,OPERASIONAL,,31000.0,Galon air dan kebutuhan toko,sintetis
+30742,2026-09-23,PERBAIKAN,CAR-03,35000.0,"Servis kompor dan selang gas, CAR-03",sintetis
+30743,2026-09-26,PEMBELIAN_ALAT,CAR-04,99000.0,"Ganti unit rusak yang tidak bisa diperbaiki, CAR-04",sintetis
+193,2026-09-28,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30744,2026-09-28,LAUNDRY,PKN-06,75000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-06",sintetis
+30745,2026-09-28,LAUNDRY,SLT-02,33000.0,"Laundry shelter & camp setelah dipakai, SLT-02",sintetis
+30746,2026-09-30,LAUNDRY,TND-02,82000.0,"Laundry tenda setelah dipakai, TND-02",sintetis
+30747,2026-10-01,LAINNYA,,58000.0,Konsumsi bantu pegawai musiman,sintetis
+30748,2026-10-02,PERBAIKAN,MSK-02,86000.0,"Perbaikan kait dan buckle, MSK-02",sintetis
+194,2026-10-05,LAUNDRY,TND-04,75000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+195,2026-10-05,PEMBELIAN_ALAT,MSK-11,240000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30749,2026-10-05,OPERASIONAL,,150000.0,Listrik bulanan toko dan gudang,sintetis
+30750,2026-10-08,OPERASIONAL,,275000.0,Internet dan pulsa toko,sintetis
+30751,2026-10-11,LAUNDRY,PKN-04,108000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-04",sintetis
+30752,2026-10-16,OPERASIONAL,,64000.0,Bensin antar jemput barang,sintetis
+30753,2026-10-18,LAUNDRY,PKN-02,88000.0,"Laundry sepatu & pakaian setelah dipakai, PKN-02",sintetis
+196,2026-10-19,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30754,2026-10-20,OPERASIONAL,,47000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+197,2026-10-26,LAUNDRY,TND-04,90000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30755,2026-10-29,PERBAIKAN,MSK-05,77000.0,"Servis kompor dan selang gas, MSK-05",sintetis
+30756,2026-10-31,OPERASIONAL,,38000.0,Plastik kemasan dan kantong barang sewa,sintetis
+198,2026-11-02,LAUNDRY,TND-04,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30757,2026-11-02,OPERASIONAL,,22000.0,Galon air dan kebutuhan toko,sintetis
+30758,2026-11-03,LAINNYA,,110000.0,Konsumsi bantu pegawai musiman,sintetis
+199,2026-11-05,PEMBELIAN_ALAT,MSK-11,320000.0,Kulakan gas kaleng baru dan perlengkapan habis pakai,sintetis
+30759,2026-11-05,OPERASIONAL,,230000.0,Listrik bulanan toko dan gudang,sintetis
+30760,2026-11-06,OPERASIONAL,,47000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30761,2026-11-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30762,2026-11-11,OPERASIONAL,,38000.0,"Lakban, tali, dan karabiner pengganti",sintetis
+30763,2026-11-13,OPERASIONAL,,41000.0,Galon air dan kebutuhan toko,sintetis
