@@ -1,0 +1,22 @@
+# Lingkungan
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Hasil besar / arsip lokal
+data/raw/*.csv.bak
+docs/referensi_jurnal/
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
