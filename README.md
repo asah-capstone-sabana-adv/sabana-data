@@ -49,4 +49,4 @@ sabana-docs/integration/ds-outputs/ dengan skema yang disepakati.
 
 ## Pemilik
 
-Data Science: Muhammad Akbar Pradana, Naufal Atmaja F.
+Data Science: Muhammad Akbar Pradana, Naufal Atmaja Faadihilah
