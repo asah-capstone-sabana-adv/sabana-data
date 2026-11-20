@@ -10,6 +10,7 @@ mengekspor 5 berkas CSV bersih ke data/cleaned/.
 from __future__ import annotations
 
 import argparse
+import re
 import os
 from pathlib import Path
 
@@ -204,14 +205,27 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
     }
 
 
-def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
+def clean_data(raw: dict[str, pd.DataFrame]) -> tuple[dict[str, pd.DataFrame], pd.DataFrame]:
     """Standarisasi tipe data, teks, format tanggal ISO 8601, dan label sumber_data."""
     print("\n=== 2. DATA CLEANING & STANDARDISASI ===")
 
     df_pelanggan = raw["pelanggan"].copy()
     df_pelanggan["id_pelanggan"] = df_pelanggan["id_pelanggan"].astype(str).str.strip()
     df_pelanggan["nama_pelanggan"] = df_pelanggan["nama_pelanggan"].astype(str).str.strip()
-    df_pelanggan["no_whatsapp"] = df_pelanggan["no_whatsapp"].astype(str).str.strip()
+
+    # Nomor WA di DB tersimpan tanpa awalan 0 (mis. 813...). Kembalikan ke format 08...
+    wa_sebelum = df_pelanggan["no_whatsapp"].astype(str).str.strip()
+
+    def _norm_wa(v: object) -> str:
+        d = re.sub(r"\D", "", str(v))
+        if d.startswith("62"):
+            d = "0" + d[2:]
+        elif d.startswith("8"):
+            d = "0" + d
+        return d
+
+    df_pelanggan["no_whatsapp"] = wa_sebelum.map(_norm_wa)
+    wa_diperbaiki = int((wa_sebelum != df_pelanggan["no_whatsapp"]).sum())
     df_pelanggan["asal_wilayah"] = df_pelanggan["asal_wilayah"].astype(str).str.strip()
     df_pelanggan["sumber_data"] = "sintetis"
 
@@ -249,6 +263,7 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     df_item["nama_alat"] = df_item["nama_alat"].astype(str).str.strip()
     df_item["kategori"] = df_item["kategori"].astype(str).str.strip()
     df_item["jumlah_sewa"] = df_item["jumlah_sewa"].astype(int)
+    ukuran_kosong = int(df_item["ukuran"].isna().sum() + (df_item["ukuran"].astype(str).str.strip() == "").sum())
     df_item["ukuran"] = df_item["ukuran"].fillna("ALL").astype(str).str.strip().replace("", "ALL")
     df_item["subtotal"] = df_item["subtotal"].astype(float).round(2)
     df_item["jumlah_kotor"] = df_item["jumlah_kotor"].astype(int)
@@ -278,7 +293,28 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     df_pengeluaran["keterangan"] = df_pengeluaran["keterangan"].fillna("").astype(str).str.strip()
     df_pengeluaran["sumber_data"] = "sintetis"
 
+    varian_nama = int(df_item.groupby("id_alat")["nama_alat"].nunique().gt(1).sum())
+    baris_ganda = int(sum(df.duplicated().sum() for df in raw.values()))
+    tanggal_salah = int((pd.to_datetime(df_pesanan["tanggal_kembali"])
+                         < pd.to_datetime(df_pesanan["tanggal_ambil"])).sum())
+    laporan = pd.DataFrame([
+        {"masalah": "Baris ganda", "ditemukan": baris_ganda, "diperbaiki": 0,
+         "contoh": "tidak ada" if baris_ganda == 0 else "perlu tinjauan"},
+        {"masalah": "Tanggal kembali lebih awal dari tanggal ambil", "ditemukan": tanggal_salah,
+         "diperbaiki": 0, "contoh": "tidak ada" if tanggal_salah == 0 else "perlu tinjauan"},
+        {"masalah": "Nomor WhatsApp tanpa awalan 0", "ditemukan": wa_diperbaiki,
+         "diperbaiki": wa_diperbaiki,
+         "contoh": f'{wa_sebelum[wa_sebelum != df_pelanggan["no_whatsapp"]].head(1).iloc[0]} -> '
+                   f'{df_pelanggan["no_whatsapp"][wa_sebelum != df_pelanggan["no_whatsapp"]].head(1).iloc[0]}'
+         if wa_diperbaiki else "-"},
+        {"masalah": "Ukuran item kosong", "ditemukan": ukuran_kosong,
+         "diperbaiki": ukuran_kosong, "contoh": "kosong -> ALL" if ukuran_kosong else "-"},
+        {"masalah": "Nama alat beda ejaan per id_alat", "ditemukan": varian_nama,
+         "diperbaiki": 0, "contoh": "nama ditarik dari katalog lewat id_alat" if varian_nama == 0 else "perlu tinjauan"},
+    ])
+
     cleaned = {
+        "laporan_cleaning.csv": laporan,
         "clean_transaksi_pelanggan.csv": df_pelanggan,
         "clean_transaksi_pesanan.csv": df_pesanan,
         "clean_transaksi_item_pesanan.csv": df_item,
@@ -287,13 +323,13 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     }
     for fname, cdf in cleaned.items():
         print(f"  [Clean] {fname:<34}: {len(cdf):>5} baris, {cdf.shape[1]:>2} kolom")
-    return cleaned
+    return cleaned, laporan
 
 
 def run_pipeline(out_dir: Path) -> dict[str, pd.DataFrame]:
     raw = gather_from_tidb()
     assess_data(raw)
-    cleaned = clean_data(raw)
+    cleaned, _ = clean_data(raw)
     out_dir.mkdir(parents=True, exist_ok=True)
     for fname, cdf in cleaned.items():
         cdf.to_csv(out_dir / fname, index=False, encoding="utf-8")

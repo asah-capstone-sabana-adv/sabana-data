@@ -231,7 +231,7 @@ def generate_dataset(seed: int = 42):
                 chosen_alats.add(rng.choices(cat_keys, weights=cat_weights)[0])
 
             total_order_cost = 0.0
-            for id_alat in chosen_alats:
+            for id_alat in sorted(chosen_alats):  # sorted: urutan set bergantung PYTHONHASHSEED
                 nama, kat, _, _, _, _ = CATALOG[id_alat]
                 if id_alat.startswith("TND"):
                     qty = rng.choices([1, 2], weights=[0.90, 0.10])[0]
