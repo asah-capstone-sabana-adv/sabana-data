@@ -1,9 +1,4 @@
-"""Skrip Generator Data Transaksi Rental Sintetis Terkalibrasi (Sub-fitur 3.1).
-
-Mitra: Sabana Adventure Jombor (Sleman, D.I. Yogyakarta)
-Proyek: Capstone Asah Dicoding 2026 - Tim A26-CS204
-Penyusun: Muhammad Akbar Pradana (Data Science Specialist)
-
+"""
 Catatan: Dataset transaksi kanonik telah dikalibrasi dan disimpan di database
 TiDB Cloud sabana_db. Skrip ini mendokumentasikan logika kalibrasi sintetis
 (tarif 48 alat toko, pengali durasi 2H1M/3H2M/4H3M, lonjakan akhir pekan,
