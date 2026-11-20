@@ -30,7 +30,7 @@ Tidak ada data pribadi pelanggan di repo ini. Data bersifat anonim atau sintetis
 
 ## Notebook dan keluaran
 
-- `notebooks/01_wrangling_data_transaksi.ipynb`: assessing dan cleaning 5 tabel transaksi, termasuk laporan perbaikan (`data/cleaned/laporan_cleaning.csv`).
+- `notebooks/01_wrangling_data_transaksi.ipynb`: assessing dan cleaning 5 tabel transaksi.
 - `notebooks/02_rekap_pendapatan.ipynb`: rekap pendapatan dari pesanan `DIKEMBALIKAN` per bulan, kategori, dan alat.
 - `notebooks/03_forecasting_peramalan_mingguan.ipynb`: peramalan jumlah unit dan pendapatan mingguan.
 - `outputs/forecast.json`: ramalan 4 minggu untuk dibaca backend.
