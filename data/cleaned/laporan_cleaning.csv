@@ -1,0 +1,6 @@
+masalah,ditemukan,diperbaiki,contoh
+Baris ganda,0,0,tidak ada
+Tanggal kembali lebih awal dari tanggal ambil,0,0,tidak ada
+Nomor WhatsApp tanpa awalan 0,400,400,81339958838 -> 081339958838
+Ukuran item kosong,0,0,-
+Nama alat beda ejaan per id_alat,0,0,nama ditarik dari katalog lewat id_alat
