@@ -1,6 +1,6 @@
 # Kamus Data Teknis
 
-Digenerate dari `information_schema` pada 2026-11-19 19:39 SE Asia Standard Time. 10 tabel, 65 kolom, 7 foreign key.
+Digenerate dari `information_schema` pada 2026-11-20 21:26 SE Asia Standard Time. 10 tabel, 66 kolom, 7 foreign key.
 
 Dokumen ini murni cermin teknis database live `sabana_db`. Catatan: `riwayat_status.id_pesanan` memiliki index `fk_riwayat_pesanan` namun tanpa foreign key constraint pada DDL.
 
@@ -124,6 +124,7 @@ Baris: 6
 |---|---|---|---|---|---|
 | `id_pegawai` | int | NO | - | PRI | auto_increment |
 | `email` | varchar(100) | NO | - | UNI | - |
+| `nama` | varchar(50) | NO | '' | - | - |
 | `password_hash` | varchar(255) | NO | - | - | - |
 
 ## `riwayat_status`
