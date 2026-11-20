@@ -289,29 +289,51 @@ def build_tool_matching_rows(catalog: dict[str, dict[str, str]]) -> list[dict[st
     return rows
 
 
+PREFIX_SEWA = ("sewa ", "mau sewa ", "ready ", "ada ", "booking ")
+
+
+def _core_phrase(text: str) -> str:
+    """Buang awalan kalimat sewa supaya 'sewa X' dan 'X' dianggap satu contoh."""
+    t = " ".join(str(text).lower().split())
+    changed = True
+    while changed:
+        changed = False
+        for pref in PREFIX_SEWA:
+            if t.startswith(pref):
+                t = t[len(pref):]
+                changed = True
+    return t.strip()
+
+
 def split_tool_matching(rows: list[dict[str, object]]) -> tuple[list[dict[str, object]], list[dict[str, object]]]:
-    """Bagi pasangan pencocokan nama alat secara stratified per id_alat (80:20)."""
+    """Bagi pasangan pencocokan nama alat per inti frasa, stratified per id_alat (80:20).
+
+    Frasa yang sama dengan awalan berbeda ('X' dan 'sewa X') harus berada di sisi
+    yang sama, kalau tidak model diuji dengan kalimat yang sudah dilihat.
+    """
     rng = random.Random(42)
-    by_alat: dict[str, list[dict[str, object]]] = defaultdict(list)
+    groups: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
     for row in rows:
-        by_alat[str(row["id_alat"])].append(row)
+        groups[(str(row["id_alat"]), _core_phrase(row["teks_mentah_chat"]))].append(row)
+
+    by_alat: dict[str, set[str]] = defaultdict(set)
+    for (id_alat, core) in groups:
+        by_alat[id_alat].add(core)
 
     train_rows: list[dict[str, object]] = []
     test_rows: list[dict[str, object]] = []
     for id_alat in sorted(by_alat.keys()):
-        group = list(by_alat[id_alat])
-        n_test = round(len(group) * 0.2)
-        indices = list(range(len(group)))
-        rng.shuffle(indices)
-        test_idx = set(indices[:n_test])
-        for idx, item in enumerate(group):
-            copy_item = dict(item)
-            if idx in test_idx:
-                copy_item["split"] = "test"
-                test_rows.append(copy_item)
-            else:
-                copy_item["split"] = "train"
-                train_rows.append(copy_item)
+        cores = sorted(by_alat[id_alat])
+        rng.shuffle(cores)
+        n_test = round(len(cores) * 0.2)
+        test_cores = set(cores[:n_test])
+        for core in cores:
+            target_rows = test_rows if core in test_cores else train_rows
+            split_name = "test" if core in test_cores else "train"
+            for item in groups[(id_alat, core)]:
+                copy_item = dict(item)
+                copy_item["split"] = split_name
+                target_rows.append(copy_item)
 
     train_rows.sort(key=lambda r: int(r["id_pasangan"]))
     test_rows.sort(key=lambda r: int(r["id_pasangan"]))
@@ -388,14 +410,20 @@ def audit_splits(
 
     # 2. Audit CSV pencocokan nama alat
     assert len(all_rows) == 864, f"expected 864 ground truth rows, got {len(all_rows)}"
-    assert len(csv_train) == 687, f"expected 687 train csv rows, got {len(csv_train)}"
-    assert len(csv_test) == 177, f"expected 177 test csv rows, got {len(csv_test)}"
+    assert len(csv_train) + len(csv_test) == 864, "total baris pasangan harus 864"
+    assert len(csv_test) >= 150, f"test terlalu kecil: {len(csv_test)} baris"
 
     csv_train_phrases = {r["teks_mentah_chat"] for r in csv_train}
     csv_test_phrases = {r["teks_mentah_chat"] for r in csv_test}
-    assert len(csv_train_phrases) == 687, "Duplikasi teks di dataset_chat_train.csv"
-    assert len(csv_test_phrases) == 177, "Duplikasi teks di dataset_chat_test.csv"
+    assert len(csv_train_phrases) == len(csv_train), "Duplikasi teks di dataset_chat_train.csv"
+    assert len(csv_test_phrases) == len(csv_test), "Duplikasi teks di dataset_chat_test.csv"
     assert not (csv_train_phrases & csv_test_phrases), "Teks overlap antara train dan test CSV"
+    core_train = {(r["id_alat"], _core_phrase(r["teks_mentah_chat"])) for r in csv_train}
+    core_test = {(r["id_alat"], _core_phrase(r["teks_mentah_chat"])) for r in csv_test}
+    assert not (core_train & core_test), "Inti frasa yang sama muncul di train dan test"
+    core_train = {(r["id_alat"], _core_phrase(r["teks_mentah_chat"])) for r in csv_train}
+    core_test = {(r["id_alat"], _core_phrase(r["teks_mentah_chat"])) for r in csv_test}
+    assert not (core_train & core_test), "Inti frasa yang sama muncul di train dan test"
 
     assert len({r["id_alat"] for r in csv_train}) == 48
     assert len({r["id_alat"] for r in csv_test}) == 48

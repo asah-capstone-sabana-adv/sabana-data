@@ -5,22 +5,22 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 4,sewa trekpole,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 5,treking pole,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 6,ready treking pole,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
+7,tongkat gunung,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 8,mau sewa tongkat gunung,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 9,tongkat mendaki,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 10,mau sewa tongkat mendaki,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
-12,mau sewa trekpol naturehike,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
-13,treking pole forclaz,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
-14,sewa treking pole forclaz,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 15,tongkat forclaz,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 16,booking tongkat forclaz,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
+17,trekking pole teleskopik,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 18,sewa trekking pole teleskopik,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
+19,sewa tongkat jalan,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 20,booking sewa tongkat jalan,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 21,trekking pole sepasang,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
-23,trekking pol,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
-24,sewa trekking pol,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
+22,ada trekking pole sepasang,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 25,tongkat hiking,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
 26,sewa tongkat hiking,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 27,trek pole,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,nama_informal,train
+28,sewa trek pole,AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,kalimat_sewa,train
 29,sekop lipat,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 30,mau sewa sekop lipat,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
 31,sekop mini,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
@@ -28,81 +28,80 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 33,sekop survival,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 34,booking sekop survival,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
 35,sekop kecil camping,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
+36,booking sekop kecil camping,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
 37,sekop gali tanah,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 38,sewa sekop gali tanah,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
 39,sekop portable,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
+40,booking sekop portable,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
 41,sekop multifungsi,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 42,mau sewa sekop multifungsi,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
-43,sekop lipat mini,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 45,pacul kecil lipat,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 46,ada pacul kecil lipat,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,kalimat_sewa,train
-47,sekop kemah,AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,nama_informal,train
 49,kompas,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 50,ada kompas,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
 51,kompas bidik,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 52,booking kompas bidik,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
-54,ready kompas orienteering,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
+55,kompas saku,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
+56,sewa kompas saku,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
 57,kompas penunjuk arah,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 58,mau sewa kompas penunjuk arah,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
-59,kompas prisma,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
-60,ada kompas prisma,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
 61,kompas militer,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 62,ready kompas militer,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
+63,sewa kompas,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 64,ready sewa kompas,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
 65,kompas navigasi gunung,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 66,mau sewa kompas navigasi gunung,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
 67,kompas manual,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,nama_informal,train
 68,mau sewa kompas manual,AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,kalimat_sewa,train
-69,kacamata outdoor,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
 71,kacamata gorpcore,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
 72,sewa kacamata gorpcore,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
 73,kacamata sepeda,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
 74,sewa kacamata sepeda,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
 75,kacamata uv,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
+76,ada kacamata uv,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
 77,kacamata trail,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
 78,sewa kacamata trail,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
 79,sunglasses outdoor,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
+80,ready sunglasses outdoor,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
 81,kacamata hitam gunung,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
 82,ready kacamata hitam gunung,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
-83,kacamata pelindung uv,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
-84,booking kacamata pelindung uv,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
+85,kacamata lari outdoor,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,nama_informal,train
 86,ready kacamata lari outdoor,AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,kalimat_sewa,train
 87,powerbank,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 88,sewa powerbank,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
 89,power bank outdoor,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 90,ada power bank outdoor,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
+91,pb 10000 mah,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 92,booking pb 10000 mah,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
 93,powerbank 10.000,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 94,sewa powerbank 10.000,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
-95,pb kemping,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
-96,ada pb kemping,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
 97,powerbank cas hp,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 98,sewa powerbank cas hp,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
-99,powerbank anti air,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
-100,booking powerbank anti air,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
 101,power bank gunung,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
+102,ready power bank gunung,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
+103,baterai cadangan hp,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 104,booking baterai cadangan hp,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
+105,pb 10k,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,nama_informal,train
 106,ready pb 10k,AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,kalimat_sewa,train
 107,carrier 70l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
+108,booking carrier 70l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 109,carrier 80 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 110,mau sewa carrier 80 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 111,carrier rei 75l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 112,sewa carrier rei 75l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 113,tas gunung 80 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 114,sewa tas gunung 80 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
-115,tas carrier 85l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
-116,mau sewa tas carrier 85l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
+117,keril rei 70,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
+118,ready keril rei 70,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 119,tas keril 80l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 120,sewa tas keril 80l,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
-121,carrier besar 75 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 123,tas gunung ukuran besar,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 124,sewa tas gunung ukuran besar,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 125,ransel gunung 70 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 126,ada ransel gunung 70 liter,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
-127,carier 75 ltr,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
-128,ready carier 75 ltr,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 129,keril 85 liter rei,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 130,ada keril 85 liter rei,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
+131,carrier rei 80,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,nama_informal,train
 132,ready carrier rei 80,CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,kalimat_sewa,train
 133,carrier 60l,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
 134,mau sewa carrier 60l,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
@@ -110,24 +109,22 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 136,ready keril 60 liter,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 137,tas carier 60l,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
 138,ready tas carier 60l,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
+139,carier consina tarebi,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
+140,mau sewa carier consina tarebi,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 141,tas keril 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
-143,carrier rei admos 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
-144,sewa carrier rei admos 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
+142,ready tas keril 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 145,carier cotrek 60l,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
 146,booking carier cotrek 60l,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 147,tas gunung 60 liter,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
-149,ransel consina 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
-150,booking ransel consina 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
-151,carrier 60 literan,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
-152,mau sewa carrier 60 literan,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
+148,mau sewa tas gunung 60 liter,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 153,keril tarebi,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
 154,mau sewa keril tarebi,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 155,carrier consina 60 liter,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
+156,ada carrier consina 60 liter,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 157,tas carrier 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,nama_informal,train
 158,ada tas carrier 60,CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,kalimat_sewa,train
 159,daypack,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
-161,tas daypack,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
-162,booking tas daypack,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
+160,ready daypack,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
 163,daypack 25l,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
 164,mau sewa daypack 25l,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
 165,hydropack running,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
@@ -137,78 +134,77 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 169,tas punggung 30 liter,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
 170,mau sewa tas punggung 30 liter,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
 171,daypack kecil,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
+172,sewa daypack kecil,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
 173,tas santai outdoor,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
-175,ransel kecil 25l,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
-176,ada ransel kecil 25l,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
+174,ready tas santai outdoor,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
+177,daypack 30l,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
 178,ready daypack 30l,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
 179,tas hydropack,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
-181,daypack summit,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
-182,mau sewa daypack summit,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
+180,sewa tas hydropack,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
 183,tas jalan santai,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,nama_informal,train
 184,booking tas jalan santai,CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,kalimat_sewa,train
+185,raincover,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 186,ready raincover,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
-187,rain cover bag,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 189,rain cover carier,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 190,ada rain cover carier,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
+191,jas hujan tas,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 192,ada jas hujan tas,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
 193,sarung carrier,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 194,ada sarung carrier,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
-195,cover tas gunung,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
-196,mau sewa cover tas gunung,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
 197,pelindung hujan tas,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 198,ready pelindung hujan tas,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
+199,raincover 60l,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 200,mau sewa raincover 60l,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
 201,raincover keril,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 202,mau sewa raincover keril,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
 203,sarung keril,CAR-04,Raincover Tas Carrier,Carrier & Tas,nama_informal,train
 204,booking sarung keril,CAR-04,Raincover Tas Carrier,Carrier & Tas,kalimat_sewa,train
-205,kursi lipat mini,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
-206,booking kursi lipat mini,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
+207,kursi mini portable,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
 208,ready kursi mini portable,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
 209,kursi mancing,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
 210,booking kursi mancing,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
+211,kursi kecil camping,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
 212,ada kursi kecil camping,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
 213,kursi duduk lipat,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
 214,booking kursi duduk lipat,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
-215,kursi lipat tanpa sandaran,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
-216,ada kursi lipat tanpa sandaran,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
 217,kursi kemah mini,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
+218,ready kursi kemah mini,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
 219,kursi mini,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
 220,mau sewa kursi mini,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
 221,dingklik lipat,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,nama_informal,train
+222,mau sewa dingklik lipat,FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,kalimat_sewa,train
 223,kursi lipat sandaran,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
 224,booking kursi lipat sandaran,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
-225,kursi camping sandaran,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
-226,ada kursi camping sandaran,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
 227,kursi santai lipat,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
 228,sewa kursi santai lipat,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
+229,kursi kemping sedang,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
+230,sewa kursi kemping sedang,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
 231,kursi lipat size l,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
 232,sewa kursi lipat size l,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
 233,kursi santai outdoor,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
 234,mau sewa kursi santai outdoor,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
+235,kursi lipat dhaulagiri,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
 236,mau sewa kursi lipat dhaulagiri,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
-237,kursi outdoor rebahan,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
-238,ada kursi outdoor rebahan,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
+239,kursi lipat xxl,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,nama_informal,train
 240,booking kursi lipat xxl,FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,kalimat_sewa,train
 241,meja lipat,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
 242,sewa meja lipat,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
-244,ada meja aluminium,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
+245,meja lipat camping,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
 246,ada meja lipat camping,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
 247,meja portable alu,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
 248,booking meja portable alu,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
 249,meja kemping aluminium,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
 250,ada meja kemping aluminium,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
-251,meja lipat ringan,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
-252,booking meja lipat ringan,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
+253,meja outdoor lipat,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
 254,ready meja outdoor lipat,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
 255,meja gulung aluminium,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
 256,booking meja gulung aluminium,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
 257,meja makan camping,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,nama_informal,train
+258,sewa meja makan camping,FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,kalimat_sewa,train
+259,meja besi lipat,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,nama_informal,train
 260,sewa meja besi lipat,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,kalimat_sewa,train
-261,meja rangka besi,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,nama_informal,train
-262,booking meja rangka besi,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,kalimat_sewa,train
-265,meja lipat besar,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,nama_informal,train
-266,ready meja lipat besar,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,kalimat_sewa,train
+263,meja camping kuat,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,nama_informal,train
+264,ready meja camping kuat,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,kalimat_sewa,train
 267,meja besi outdoor,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,nama_informal,train
 268,sewa meja besi outdoor,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,kalimat_sewa,train
 269,meja lipat kokoh,FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,nama_informal,train
@@ -221,22 +217,22 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 276,ada lampu tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
 277,lentera tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
 278,sewa lentera tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
-281,lentera camping,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
-282,booking lentera camping,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
+279,lampu gantung tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
+280,ready lampu gantung tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
 283,lampu led tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
+284,mau sewa lampu led tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
 285,lampu bohlam tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
 286,booking lampu bohlam tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
+287,lentera led,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
 288,sewa lentera led,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
 289,lampu dalam tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
 290,ready lampu dalam tenda,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
 291,lampu gantung camping,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
 292,booking lampu gantung camping,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
-293,lampu kemah,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,nama_informal,train
-294,booking lampu kemah,LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,kalimat_sewa,train
-295,headlamp,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
-296,mau sewa headlamp,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
 297,senter kepala,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
 298,mau sewa senter kepala,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
+299,head lamp,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
+300,ready head lamp,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
 301,senter jidat,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
 302,mau sewa senter jidat,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
 303,headlamp outdoor,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
@@ -246,24 +242,23 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 307,lampu kepala,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
 308,sewa lampu kepala,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
 309,headlamp hiking,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
-312,ready senter gunung,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
+310,booking headlamp hiking,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
 313,senter dahi,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,nama_informal,train
 314,ada senter dahi,LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,kalimat_sewa,train
 315,nesting ds 200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
 316,sewa nesting ds 200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
 317,nesting ds200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
+318,sewa nesting ds200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
 319,cooking set ds-200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
-321,panci ds 200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
+320,ready cooking set ds-200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
 323,nesting kecil,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
+324,mau sewa nesting kecil,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
 325,cooking set 2 orang,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
 326,sewa cooking set 2 orang,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
 327,panci masak camping ds200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
 328,mau sewa panci masak camping ds200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
-329,nesting isi 2,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
-330,booking nesting isi 2,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
 331,alat masak ds200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,nama_informal,train
 332,sewa alat masak ds200,MSK-01,Cooking Set Nesting DS-200,Masak & Makan,kalimat_sewa,train
-334,sewa nesting ds 300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,kalimat_sewa,train
 335,nesting ds300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,nama_informal,train
 336,ada nesting ds300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,kalimat_sewa,train
 337,cooking set ds-300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,nama_informal,train
@@ -275,64 +270,65 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 343,alat masak ds300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,nama_informal,train
 344,mau sewa alat masak ds300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,kalimat_sewa,train
 345,cooking set 4 orang,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,nama_informal,train
+346,ada cooking set 4 orang,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,kalimat_sewa,train
 347,panci camping ds300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,nama_informal,train
 348,booking panci camping ds300,MSK-02,Cooking Set Nesting DS-300,Masak & Makan,kalimat_sewa,train
 351,nesting ds 308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
 352,ready nesting ds 308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
+353,cooking set ds308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
+354,booking cooking set ds308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
 355,panci ketel ds 308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
 356,booking panci ketel ds 308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
-357,nesting ada teko,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
-358,ada nesting ada teko,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
 359,cooking set lengkap teko,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
-361,nesting ds-308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
-362,booking nesting ds-308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
+360,mau sewa cooking set lengkap teko,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
 363,panci teko camping,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
 364,mau sewa panci teko camping,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
 365,alat masak ds308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,nama_informal,train
 366,ready alat masak ds308,MSK-03,Cooking Set Nesting DS-308,Masak & Makan,kalimat_sewa,train
+367,kompor mini,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
 368,ada kompor mini,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
-369,kompor portable,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
-370,ready kompor portable,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
-371,kompor kovar,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
-372,ada kompor kovar,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
 373,kompor gasmate,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
 374,booking kompor gasmate,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
 375,kompor mawar,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
 376,ada kompor mawar,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
+377,kompor kotak mini,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
+378,sewa kompor kotak mini,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
+379,kompor camping kecil,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
 380,mau sewa kompor camping kecil,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
 381,kompor ultralight,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
 382,mau sewa kompor ultralight,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
 383,kompor gas mini,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,nama_informal,train
 384,sewa kompor gas mini,MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,kalimat_sewa,train
+385,kompor kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
 386,ready kompor kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
-387,kompor sedang 25x25,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
-388,sewa kompor sedang 25x25,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
 389,kompor winngas,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
+390,booking kompor winngas,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
 391,kompor camping kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
 392,booking kompor camping kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
-393,kompor koper kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
-394,mau sewa kompor koper kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
 395,kompor gas kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
 396,booking kompor gas kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
 397,kompor panggangan kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
 398,mau sewa kompor panggangan kotak,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
 399,kompor miyako camping,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,nama_informal,train
-401,grill pan,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
-402,sewa grill pan,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
+400,sewa kompor miyako camping,MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,kalimat_sewa,train
 403,panggangan bbq,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
+404,sewa panggangan bbq,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 405,pan grill,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
+406,mau sewa pan grill,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 407,wajan panggangan,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
 408,sewa wajan panggangan,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 409,alat bakar daging,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
+410,sewa alat bakar daging,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 411,grill pan bulat,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
 412,ready grill pan bulat,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
-413,panggangan sosis,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
-414,sewa panggangan sosis,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 415,pan bbq camping,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
 416,booking pan bbq camping,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 417,wajan grill,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,nama_informal,train
+418,mau sewa wajan grill,MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,kalimat_sewa,train
 419,paket grill,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,nama_informal,train
 420,ready paket grill,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,kalimat_sewa,train
+421,paket grill pan,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,nama_informal,train
+422,ada paket grill pan,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,kalimat_sewa,train
 423,paket bbq camping,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,nama_informal,train
 424,mau sewa paket bbq camping,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,kalimat_sewa,train
 425,sewa paket panggangan,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,nama_informal,train
@@ -341,23 +337,24 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 428,mau sewa paket kompor plus pan grill,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,kalimat_sewa,train
 429,set grill pan lengkap,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,nama_informal,train
 430,booking set grill pan lengkap,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,kalimat_sewa,train
-432,booking paket bakar bakar,MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,kalimat_sewa,train
 433,alat kukus,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,nama_informal,train
 434,ada alat kukus,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
 435,kukusan nesting,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,nama_informal,train
+436,mau sewa kukusan nesting,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
 437,dandang mini,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,nama_informal,train
 438,ada dandang mini,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
 439,alat kukus nasi outdoor,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,nama_informal,train
 440,ada alat kukus nasi outdoor,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
 441,kukusan camping,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,nama_informal,train
 442,mau sewa kukusan camping,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
-444,sewa alat nanak nasi nesting,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
+445,steamer nesting,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,nama_informal,train
 446,sewa steamer nesting,MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,kalimat_sewa,train
 447,alat makan set,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,nama_informal,train
 448,ada alat makan set,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,kalimat_sewa,train
-449,sendok garpu camping,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,nama_informal,train
-450,ready sendok garpu camping,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,kalimat_sewa,train
+451,set alat makan,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,nama_informal,train
+452,ada set alat makan,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,kalimat_sewa,train
 453,sendok lipat,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,nama_informal,train
+454,ada sendok lipat,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,kalimat_sewa,train
 455,cutlery set outdoor,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,nama_informal,train
 456,ada cutlery set outdoor,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,kalimat_sewa,train
 457,sendok garpu outdoor,MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,nama_informal,train
@@ -369,21 +366,23 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 463,isi ulang gas kaleng,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,nama_informal,train
 464,ada isi ulang gas kaleng,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,kalimat_sewa,train
 465,refill gas hicook,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,nama_informal,train
+466,ready refill gas hicook,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,kalimat_sewa,train
 467,gas kaleng isi ulang,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,nama_informal,train
 468,sewa gas kaleng isi ulang,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,kalimat_sewa,train
-470,mau sewa gas portable refill,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,kalimat_sewa,train
 471,beli gas refill,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,nama_informal,train
 472,mau sewa beli gas refill,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,kalimat_sewa,train
 473,gas kaleng 230g refill,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,nama_informal,train
+474,mau sewa gas kaleng 230g refill,MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,kalimat_sewa,train
 475,gas baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,nama_informal,train
+476,booking gas baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
 477,gas kaleng baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,nama_informal,train
 478,ada gas kaleng baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
 479,gas kaleng segel,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,nama_informal,train
 480,mau sewa gas kaleng segel,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
 481,gas hicook baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,nama_informal,train
 482,ada gas hicook baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
-484,mau sewa gas kaleng portable baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
 485,gas kaleng baru isi penuh,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,nama_informal,train
+486,ready gas kaleng baru isi penuh,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
 487,tabung gas kaleng baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,nama_informal,train
 488,ada tabung gas kaleng baru,MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,kalimat_sewa,train
 489,jaket polar,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
@@ -391,73 +390,76 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 491,jaket gunung waterproof,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
 492,sewa jaket gunung waterproof,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,kalimat_sewa,train
 493,jaket puffer,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
-495,jaket hangat gunung,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
+494,ada jaket puffer,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,kalimat_sewa,train
+497,jaket winter gunung,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
 498,sewa jaket winter gunung,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,kalimat_sewa,train
-499,jaket polar tebal,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
-500,sewa jaket polar tebal,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,kalimat_sewa,train
 501,sewa jaket gunung,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
 502,booking sewa jaket gunung,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,kalimat_sewa,train
 503,jaket midlayer,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,nama_informal,train
 504,sewa jaket midlayer,PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,kalimat_sewa,train
 505,jaket windbreaker,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
 506,sewa jaket windbreaker,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
-507,jaket cewek gunung,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
-508,mau sewa jaket cewek gunung,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
 509,jaket scuba,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
+510,mau sewa jaket scuba,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
 511,jaket anak gunung,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
+512,ada jaket anak gunung,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
 513,jaket cewe outdoor,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
 514,ada jaket cewe outdoor,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
 515,jaket windproof wanita,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
+516,ada jaket windproof wanita,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
 517,jaket parasut cewek,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,nama_informal,train
 518,mau sewa jaket parasut cewek,PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,kalimat_sewa,train
+519,celana gunung,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
 520,ada celana gunung,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
 521,celana quickdry,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
 522,sewa celana quickdry,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
-523,celana outdoor,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
-524,mau sewa celana outdoor,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
 525,celana cargo gunung,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
 526,ada celana cargo gunung,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
 527,celana tracking,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
 528,sewa celana tracking,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
-529,celana cepat kering,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
-530,ada celana cepat kering,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
 531,celana hiking pria,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
+532,ready celana hiking pria,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
+533,celana sambung,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,nama_informal,train
 534,ada celana sambung,PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,kalimat_sewa,train
 535,gaiter,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
+536,ready gaiter,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
 537,gaiter gunung,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
+538,ada gaiter gunung,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
 539,pelindung sepatu pasir,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
-541,gaiter cover,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
-542,ada gaiter cover,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
+540,booking pelindung sepatu pasir,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
 543,sarung sepatu pasir,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
 544,mau sewa sarung sepatu pasir,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
 545,pelindung kerikil sepatu,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
 546,mau sewa pelindung kerikil sepatu,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
 547,gaiters outdoor,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,nama_informal,train
 548,ready gaiters outdoor,PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,kalimat_sewa,train
+549,sarung tangan gunung,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
 550,mau sewa sarung tangan gunung,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
+551,glove polar,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
 552,sewa glove polar,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
+553,sarung tangan polar,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
 554,booking sarung tangan polar,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
-555,sarung tangan anget,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
-556,booking sarung tangan anget,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
 557,sarung tangan windproof,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
 558,sewa sarung tangan windproof,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
 559,glove outdoor,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
 560,ready glove outdoor,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
 561,sarung tangan dingin,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,nama_informal,train
 562,sewa sarung tangan dingin,PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,kalimat_sewa,train
+563,topi rimba,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
 564,sewa topi rimba,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
 565,topi gunung,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
+566,booking topi gunung,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
 567,topi bundar,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
 568,ada topi bundar,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
-569,topi trail running,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
-570,booking topi trail running,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
 571,topi mancing rimba,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
 572,booking topi mancing rimba,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
 573,topi outdoor lebar,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
+574,mau sewa topi outdoor lebar,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
 575,topi lapangan,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,nama_informal,train
 576,sewa topi lapangan,PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,kalimat_sewa,train
 577,flysheet 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
 578,booking flysheet 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
+579,flysheet 3 x 3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
 580,sewa flysheet 3 x 3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
 583,terpal 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
 584,sewa terpal 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
@@ -465,14 +467,14 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 586,booking flysheet kotak 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
 587,bivak 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
 588,sewa bivak 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
-589,flysit 3 meter,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
-590,mau sewa flysit 3 meter,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
 591,tenda terpal 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
 592,ada tenda terpal 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
 593,canopy 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,nama_informal,train
+594,sewa canopy 3x3,SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,kalimat_sewa,train
 595,flysheet 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
-597,flysheet 3 x 4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
-598,mau sewa flysheet 3 x 4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
+596,booking flysheet 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
+599,flaysit 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
+600,booking flaysit 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
 601,terpal 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
 602,booking terpal 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
 603,flysheet ukuran 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
@@ -481,93 +483,90 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 606,booking flysit 3x4 meter,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
 607,kanopi 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
 608,sewa kanopi 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
+609,atap terpal 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
 610,ada atap terpal 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
-611,flysheet sedang 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,nama_informal,train
-612,booking flysheet sedang 3x4,SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,kalimat_sewa,train
+613,flysheet hexagonal,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
+614,booking flysheet hexagonal,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
 615,flysheet 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
 616,booking flysheet 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
+617,flysheet heksa 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
 618,ready flysheet heksa 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
 619,terpal hexagonal,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
 620,ready terpal hexagonal,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
 621,flysheet besar 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
 622,mau sewa flysheet besar 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
-623,flaysit hexagonal 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
-624,ready flaysit hexagonal 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
-625,flysheet jumbo 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
-626,mau sewa flysheet jumbo 4x6,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
 627,bivak hexagonal,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,nama_informal,train
 628,ready bivak hexagonal,SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,kalimat_sewa,train
 629,tiang flysheet,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
 630,ada tiang flysheet,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
-631,tiang terpal,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
-632,mau sewa tiang terpal,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
 633,tiang canopy,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
-635,tiang flysit 2 meter,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
-636,ada tiang flysit 2 meter,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
+634,ready tiang canopy,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
+637,tongkat flysheet sepasang,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
 638,ready tongkat flysheet sepasang,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
 639,tiang tarp tent,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
 640,sewa tiang tarp tent,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
 641,tiang penyangga flysheet,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
 642,sewa tiang penyangga flysheet,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
+643,pole flysheet,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,nama_informal,train
 644,ada pole flysheet,SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,kalimat_sewa,train
 645,hammock,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
 646,booking hammock,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
-648,booking hamok,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
 649,ayunan gantung,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
 650,sewa ayunan gantung,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
 651,tempat tidur gantung,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
 652,sewa tempat tidur gantung,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
 653,hammock parasut,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
+654,booking hammock parasut,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
+655,hamok single,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
 656,mau sewa hamok single,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
-657,hammock kemping,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
-658,booking hammock kemping,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
 659,tempat tidur pohon,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
+660,ready tempat tidur pohon,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
 661,hammock santai,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,nama_informal,train
 662,mau sewa hammock santai,SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,kalimat_sewa,train
 663,sepatu gunung,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 664,ready sepatu gunung,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
 665,sepatu hiking,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 666,sewa sepatu hiking,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
-667,sepatu karrimor,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 669,sepatu rei,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 670,ready sepatu rei,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
 671,sepatu cotrek,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 672,ready sepatu cotrek,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
 673,sepatu trekking,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 674,mau sewa sepatu trekking,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
-675,sepatu gunung waterproof,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
-676,ada sepatu gunung waterproof,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
+677,sepatu boot hiking,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 678,booking sepatu boot hiking,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
+679,sepatu gunung pria,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
+680,ready sepatu gunung pria,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
 681,sepatu outdoor,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,nama_informal,train
 682,booking sepatu outdoor,SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,kalimat_sewa,train
 683,sleeping bag,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
 684,booking sleeping bag,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
+685,sb polar,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
 686,sewa sb polar,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 687,sliping bag,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
 688,booking sliping bag,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
-689,sleping bag,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
-690,ready sleping bag,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 691,kantung tidur,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
 692,sewa kantung tidur,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 693,sb standar,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
-695,sleeping bag tipis,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
+694,mau sewa sb standar,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 697,sb camping,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
+698,sewa sb camping,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 699,sleepingbag polar,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
 700,sewa sleepingbag polar,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 701,sb 1 orang,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,nama_informal,train
 702,booking sb 1 orang,TDR-01,Sleeping Bag Polar Standar,Alat Tidur,kalimat_sewa,train
 703,sb bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
 704,mau sewa sb bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
+705,sleeping bag bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
 706,ready sleeping bag bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
 707,sb polar bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
 708,ready sb polar bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
 709,sleeping bag tebal,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
+710,booking sleeping bag tebal,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
 711,sb anget,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
-713,sleeping bag polar tebel,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
-714,ready sleeping bag polar tebel,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
+712,mau sewa sb anget,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
 715,sb bulu tebal,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
-717,kantung tidur bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
-718,ready kantung tidur bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
+716,mau sewa sb bulu tebal,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
 719,sb anti dingin,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
 720,booking sb anti dingin,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,kalimat_sewa,train
 721,sliping bag bulu,TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,nama_informal,train
@@ -577,15 +576,15 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 725,matras spon,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
 726,sewa matras spon,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
 727,matras foil,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
+728,sewa matras foil,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
 729,matras gulung,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
 730,ada matras gulung,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
 731,matras cacing,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
 732,ready matras cacing,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
 733,matras tenda,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
 734,sewa matras tenda,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
+735,alas tidur tenda,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
 736,sewa alas tidur tenda,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
-739,matras camping,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
-740,mau sewa matras camping,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
 741,karpet spon,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,nama_informal,train
 742,ready karpet spon,TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,kalimat_sewa,train
 743,tenda molucas 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,nama_informal,train
@@ -596,18 +595,16 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 748,booking tenda molucas,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,kalimat_sewa,train
 749,wild shell mandala 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,nama_informal,train
 750,ada wild shell mandala 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,kalimat_sewa,train
-752,booking tenda 6 orang,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,kalimat_sewa,train
+753,tenda dome kapasitas 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,nama_informal,train
 754,sewa tenda dome kapasitas 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,kalimat_sewa,train
 755,tenda besar molucas 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,nama_informal,train
 756,sewa tenda besar molucas 6,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,kalimat_sewa,train
-758,sewa tenda mandala 6 orang,TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,kalimat_sewa,train
-759,tenda borneo 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,nama_informal,train
-760,mau sewa tenda borneo 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,kalimat_sewa,train
 761,tenda java 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,nama_informal,train
 762,booking tenda java 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,kalimat_sewa,train
 763,tenda go java 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,nama_informal,train
+764,sewa tenda go java 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,kalimat_sewa,train
 765,tenda great outdoor 6 orang,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,nama_informal,train
-768,booking tenda kapasitas 6 borneo,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,kalimat_sewa,train
+766,ready tenda great outdoor 6 orang,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,kalimat_sewa,train
 769,tenda dome borneo 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,nama_informal,train
 770,booking tenda dome borneo 6,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,kalimat_sewa,train
 771,tenda 6 orang java,TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,nama_informal,train
@@ -618,71 +615,69 @@ id_pasangan,teks_mentah_chat,id_alat,nama_alat_resmi,kategori,tipe_variasi,split
 776,mau sewa tenda malano,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
 777,tenda malano 4.1,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
 778,sewa tenda malano 4.1,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
-779,tenda keluarga,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
-780,ready tenda keluarga,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
 781,tenda hitam malano,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
 782,ready tenda hitam malano,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
 783,tenda arpenaz 4.1,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
+784,sewa tenda arpenaz 4.1,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
+785,tenda ruang tamu,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
 786,ready tenda ruang tamu,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
 787,tenda keluarga 4 orang,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
 788,mau sewa tenda keluarga 4 orang,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,kalimat_sewa,train
-789,tenda malano hitam,TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,nama_informal,train
 791,tenda borneo 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
+792,sewa tenda borneo 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 793,tenda java 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 794,ready tenda java 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
+795,tenda kapasitas 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 796,booking tenda kapasitas 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 797,tenda tendaki 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 798,ada tenda tendaki 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
-799,tenda 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
-800,booking tenda 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 801,tenda dome 4p,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 802,mau sewa tenda dome 4p,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 803,tenda borneo 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 804,mau sewa tenda borneo 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 805,tenda tendaki borneo 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 806,mau sewa tenda tendaki borneo 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
+807,tenda java 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 808,mau sewa tenda java 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 809,tenda camping 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
-811,tenda go borneo 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
-812,sewa tenda go borneo 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
+810,ada tenda camping 4 orang,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
+813,sewa tenda 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,nama_informal,train
 814,mau sewa sewa tenda 4,TND-04,Tenda Tendaki Borneo / Java 4,Tenda,kalimat_sewa,train
 815,tenda monodome 2,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
 816,ready tenda monodome 2,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
+817,tenda single layer,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
 818,ada tenda single layer,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
 819,tenda kapasitas 2,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
 820,mau sewa tenda kapasitas 2,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
-822,ready tenda monodome,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
 823,tenda go monodome,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
 824,mau sewa tenda go monodome,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
 825,tenda 2 orang single layer,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
 826,sewa tenda 2 orang single layer,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
-827,tenda kecil 2 orang,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
-828,ada tenda kecil 2 orang,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
+829,tenda mini 2p,TND-05,Tenda Single Layer GO Monodome 2,Tenda,nama_informal,train
 830,sewa tenda mini 2p,TND-05,Tenda Single Layer GO Monodome 2,Tenda,kalimat_sewa,train
 831,tenda poluxx 2,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
 832,ada tenda poluxx 2,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
 833,tenda java 2,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
 834,mau sewa tenda java 2,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
-835,tenda double layer 2,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
-836,mau sewa tenda double layer 2,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
+837,tenda frame alloy,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
 838,ada tenda frame alloy,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
+839,tenda kapasitas 2 orang,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
 840,ready tenda kapasitas 2 orang,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
-841,tenda 2 orang double layer,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
-842,ready tenda 2 orang double layer,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
 843,tenda poluxx alloy,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
 844,mau sewa tenda poluxx alloy,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
+845,tenda tendaki 2p,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,nama_informal,train
 846,mau sewa tenda tendaki 2p,TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,kalimat_sewa,train
 847,tenda prisma,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 848,sewa tenda prisma,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
-849,tenda pramuka,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 851,tenda regu,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 852,ada tenda regu,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
 853,tenda prisma pramuka,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 854,ready tenda prisma pramuka,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
-855,tenda pleton mini,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
+857,tenda kapasitas 8 orang,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 858,sewa tenda kapasitas 8 orang,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
 859,tenda kemah pramuka,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 860,ready tenda kemah pramuka,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
+861,tenda prisma 8-10 orang,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 862,ready tenda prisma 8-10 orang,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
 863,tenda segitiga besar,TND-07,Tenda Prisma Pramuka,Tenda,nama_informal,train
 864,booking tenda segitiga besar,TND-07,Tenda Prisma Pramuka,Tenda,kalimat_sewa,train
