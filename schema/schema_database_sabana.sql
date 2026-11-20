@@ -110,6 +110,7 @@ CREATE TABLE `rekap_harian_stok` (
 CREATE TABLE `pegawai` (
   `id_pegawai` int NOT NULL AUTO_INCREMENT,
   `email` varchar(100) NOT NULL,
+  `nama` varchar(50) NOT NULL DEFAULT '',
   `password_hash` varchar(255) NOT NULL,
   PRIMARY KEY (`id_pegawai`) /*T![clustered_index] CLUSTERED */,
   UNIQUE KEY `uq_pegawai_email` (`email`)
