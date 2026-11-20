@@ -1,52 +1,80 @@
 # sabana-data
 
-Data dan analisis untuk Sabana Adventure: data berlabel untuk pencocokan
-nama alat, serta analisis bisnis (forecasting sewa, pendapatan, pengeluaran).
+Data dan analisis untuk **Sabana Adventure Jombor**, usaha persewaan alat camping di Sleman. Repo ini berisi bagian Data Science dari capstone Asah 2026, tim A26-CS204.
 
-## Aturan data
+Seluruh data bersifat sintetis. Tidak ada data pribadi pelanggan di repo ini.
 
-Tidak ada data pribadi pelanggan di repo ini. Data bersifat anonim atau sintetis.
+## Yang ada di repo ini
+
+| Sub-fitur | Isi | Lokasi |
+|---|---|---|
+| 1.1 Skema relasional | DDL 10 tabel, ERD, kamus teknis | `schema/`, `docs/` |
+| 2.1 Data mentah untuk LP AI | 750 chat WhatsApp sintetis | `data/raw/chat_whatsapp_sintetis.jsonl` |
+| 2.3 Data berlabel dan split | 864 pasangan frasa ke alat, train/test | `data/processed/`, `data/raw/istilah_alat.csv` |
+| 3.1 Pembuatan data sintetis | Simulasi transaksi dari 48 alat | `scripts/generate_synthetic_transactions.py` |
+| 3.2 Wrangling | Pemeriksaan dan pembersihan 5 tabel | `notebooks/01_wrangling_data_transaksi.ipynb`, `data/cleaned/` |
+
+Rekap pendapatan (6.1), forecasting (5.1-5.2), dashboard (4.x), dan folder `outputs/` belum ada di repo ini. Kamus data bisnis (1.2), kamus dataset (2.2), dan rekap pengeluaran (6.2) adalah porsi Naufal.
+
+## Sumber data
+
+- **Basis data dev:** TiDB `sabana_db`, khusus pengembangan, berisi data sintetis. Semua skrip analitik memakai batas `tanggal_ambil <= 2026-11-16` agar pesanan pengajuan dan pengujian tidak ikut terhitung.
+- **Chat:** 750 baris sintetis, 500 mengikuti format booking toko dan 250 casual, dibagi 375 per anggota.
+- **Nomor WhatsApp:** disimpan dengan kode negara, misalnya `6281339958838`, bukan `08...`. Format tampilan diatur di sisi aplikasi.
+
+Kredensial basis data tidak disimpan di repo. Salin `.env.example` menjadi `.env` lalu isi nilainya.
 
 ## Struktur
 
-- data/ : data mentah dan hasil pembersihan
-- notebooks/ : analisis
-- outputs/ : file hasil yang dipakai backend
+```
+sabana-data/
+├─ data/
+│  ├─ raw/           chat sintetis, istilah alat
+│  ├─ processed/     pasangan frasa dan split train/test
+│  └─ cleaned/       lima tabel transaksi hasil wrangling
+├─ notebooks/        analisis dan pemeriksaan data
+├─ schema/           DDL dari SHOW CREATE TABLE
+├─ docs/             ERD dan kamus teknis
+├─ scripts/          generator, wrangling, split
+├─ .env.example
+├─ requirements.txt
+└─ README.md
+```
 
-## Cara menjalankan notebook
+## Cara menjalankan
 
-    python -m venv .venv
-    source .venv/bin/activate
-    pip install -r requirements.txt
-    pip install jupyter
-    jupyter notebook
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+pip install jupyter
+jupyter notebook
+```
 
-## Skema dan dataset
+Skrip yang membaca basis data butuh `.env`:
 
-- `schema/schema_database_sabana.sql`: DDL 10 tabel hasil `SHOW CREATE TABLE` dari TiDB dev (`sabana_db`).
-- `docs/erd_sabana.md`: diagram relasi antartabel (Mermaid).
-- `docs/schema_kamus_teknis.md`: daftar 10 tabel, 65 kolom, tipe data, dan kunci dari `information_schema`.
-- `data/raw/chat_whatsapp_sintetis.jsonl`: dataset 750 chat WhatsApp sintetis (500 format toko, 250 casual) untuk ekstraksi pesanan LP AI.
+```bash
+cp .env.example .env
+python scripts/wrangle_transactions.py
+```
 
-## Notebook dan keluaran
+Generator dan split tidak menulis ke basis data. Keluarannya file CSV atau JSONL di folder yang ditentukan lewat `--out-dir`.
 
-- `notebooks/01_wrangling_data_transaksi.ipynb`: assessing dan cleaning 5 tabel transaksi.
-- `notebooks/02_rekap_pendapatan.ipynb`: rekap pendapatan dari pesanan `DIKEMBALIKAN` per bulan, kategori, dan alat.
-- `notebooks/03_forecasting_peramalan_mingguan.ipynb`: peramalan jumlah unit dan pendapatan mingguan.
-- `outputs/forecast.json`: ramalan 4 minggu untuk dibaca backend.
-- `outputs/rekap_pendapatan_*.csv`, `ringkasan_rekap_pendapatan.json`, `metrik_holdout_forecasting.csv`, `ramalan_4minggu.csv`: tabel hasil.
+## Angka kunci
 
-## Menyerahkan hasil ke backend
+Angka di bawah berasal dari basis data dev pada 20 November 2026, bukan dari rekaman transaksi asli.
 
-File hasil final disalin lewat pull request ke
-sabana-docs/integration/ds-outputs/ dengan skema yang disepakati.
+- 2.564 pesanan historis, 6.089 item, 2.461 jaminan, 400 pelanggan
+- Omset pesanan tidak batal: Rp 116.229.500
+- 0 duplikat, 0 orphan antartabel, 0 selisih `total_biaya` terhadap `SUM(subtotal)`
+- 750 chat, 864 pasangan frasa, 48 alat
 
-## Keterbatasan data
+## Keterbatasan
 
-- Data transaksi di database pengembangan bersifat sintetis, mencakup 48 alat katalog, 400 pelanggan, 2.564 pesanan historis (1 Januari 2024 sampai awal November 2026) ditambah pesanan pengajuan, pengujian, dan skenario stok, serta 580 catatan pengeluaran.
-- Pola hari dan musim mengikuti parameter generator terkalibrasi toko, bukan rekam transaksi pelanggan riil.
-- Dataset chat berjumlah 750 baris sintetis (500 format toko, 250 casual).
+- Data transaksi sintetis mengikuti parameter toko: tarif 2H1M/3H2M/4H3M, keramaian Jumat sampai Minggu, musim pendakian Juni sampai September. Polanya masuk akal, tetapi bukan perilaku pelanggan sungguhan.
+- `scripts/generate_synthetic_transactions.py` mensimulasikan pola tersebut dan **bukan** sumber isi basis data. Menjalankannya menghasilkan 2.507 pesanan, sementara basis data berisi 2.564 karena pernah ditambah pesanan pengajuan, pengujian, dan penyesuaian stok.
+- Chat sintetis dibuat untuk melatih ekstraksi pesanan. Pelabelan dan evaluasi model dilakukan tim LP AI, bukan di repo ini.
 
 ## Pemilik
 
-Data Science: Muhammad Akbar Pradana, Naufal Atmaja Faadihilah
+Data Science: Muhammad Akbar Pradana, Naufal Atmaja Faadihilah.
