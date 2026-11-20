@@ -1,9 +1,13 @@
-"""
-Catatan: Dataset transaksi kanonik telah dikalibrasi dan disimpan di database
-TiDB Cloud sabana_db. Skrip ini mendokumentasikan logika kalibrasi sintetis
-(tarif 48 alat toko, pengali durasi 2H1M/3H2M/4H3M, lonjakan akhir pekan,
-musim pendakian Juni-September, libur nasional 2024-2026, serta 5 kategori
-pengeluaran) dan dapat menulis pratinjau CSV ke folder lokal bila dijalankan.
+"""Simulasi transaksi sewa Sabana Adventure (Sub-fitur 3.1).
+
+Membangkitkan pesanan sintetis dari 48 alat katalog dengan tarif 2H1M, 3H2M,
+4H3M, lonjakan akhir pekan, musim pendakian Juni-September, dan libur nasional
+2024-2026. Hasilnya pratinjau CSV di folder yang ditentukan.
+
+Data yang dipakai notebook berasal dari database dev sabana_db, bukan dari
+keluaran skrip ini. Database sudah terisi lebih dulu dan pernah disesuaikan
+(stok harian, pesanan pengajuan, pengeluaran), jadi menjalankan skrip ini
+menghasilkan simulasi baru dengan pola yang sama, bukan salinan isi database.
 """
 
 from __future__ import annotations
@@ -130,7 +134,11 @@ def generate_customers(rng: random.Random, n: int = 400) -> list[dict[str, str]]
 
 
 def get_daily_order_intensity(rng: random.Random, cur_date: date) -> int:
-    """Hitung intensitas jumlah transaksi harian berdasarkan hari, musim, dan libur."""
+    """Perkirakan jumlah pesanan harian dari hari, musim, dan libur.
+
+    Bobot Jumat-Minggu dan musim pendakian mengikuti pola laporan toko, bukan
+    hitungan statistik dari data historis.
+    """
     weekday = cur_date.weekday()
     month = cur_date.month
     base = 1.2

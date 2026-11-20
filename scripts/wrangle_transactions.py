@@ -1,10 +1,7 @@
-"""Pipeline Data Gathering, Assessing, dan Cleaning dari TiDB Live (Sub-fitur 3.2).
+"""Tarik, periksa, dan bersihkan lima tabel transaksi dari TiDB (Sub-fitur 3.2).
 
-Menarik data transaksi historis secara read-only dari TiDB sabana_db
-(tanggal_ambil <= 2026-11-16 agar pesanan pengajuan/uji masa depan terpisah),
-menjalankan audit kualitas data (missing values, duplikasi, rentang tanggal,
-foreign key, rekonsiliasi subtotal, nilai enum), menstandarkan format, dan
-mengekspor 5 berkas CSV bersih ke data/cleaned/.
+Hanya membaca data dengan `tanggal_ambil <= 2026-11-16`, memeriksa kualitas dan
+relasi antartabel, lalu menulis CSV bersih ke `data/cleaned/`.
 """
 
 from __future__ import annotations
@@ -31,6 +28,7 @@ VALID_JENIS_PENGELUARAN = {"LAUNDRY", "PERBAIKAN", "PEMBELIAN_ALAT", "OPERASIONA
 
 
 def connect_tidb() -> pymysql.connections.Connection:
+    """Buka koneksi baca ke TiDB memakai kredensial dari .env."""
     load_dotenv(ROOT / ".env")
     return pymysql.connect(
         host=os.environ["DB_HOST"],
@@ -44,7 +42,7 @@ def connect_tidb() -> pymysql.connections.Connection:
 
 
 def gather_from_tidb() -> dict[str, pd.DataFrame]:
-    """Tarik data katalog dan 5 tabel transaksi historis secara read-only."""
+    """Tarik katalog dan lima tabel transaksi sampai batas tanggal_ambil."""
     conn = connect_tidb()
     try:
         with conn.cursor() as cur:
@@ -113,7 +111,7 @@ def gather_from_tidb() -> dict[str, pd.DataFrame]:
 
 
 def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
-    """Jalankan seluruh pemeriksaan kualitas data dan integritas relasional."""
+    """Periksa kelengkapan, duplikasi, tanggal, relasi, enum, dan rekonsiliasi biaya."""
     df_alat = raw["alat"]
     df_pelanggan = raw["pelanggan"]
     df_pesanan = raw["pesanan"]
@@ -180,7 +178,7 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
     diff_count = int((diff_series > 0.01).sum())
     assert diff_count == 0, f"Selisih total_biaya vs SUM(subtotal): {diff_count} kasus"
 
-    # Validasi enum dan nilai non-negatif
+    # Validasi enum dan nilai nonnegatif
     assert set(df_pesanan["status_sewa"]).issubset(VALID_STATUS_SEWA)
     assert set(df_pesanan["sumber_pesanan"]).issubset(VALID_SUMBER_PESANAN)
     assert set(df_pesanan["metode_bayar"]).issubset(VALID_METODE_BAYAR)
@@ -205,27 +203,27 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
     }
 
 
-def clean_data(raw: dict[str, pd.DataFrame]) -> tuple[dict[str, pd.DataFrame], pd.DataFrame]:
-    """Standarisasi tipe data, teks, format tanggal ISO 8601, dan label sumber_data."""
+def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
+    """Samakan tipe, teks, tanggal ISO, dan label sumber_data pada 5 tabel."""
     print("\n=== 2. DATA CLEANING & STANDARDISASI ===")
 
     df_pelanggan = raw["pelanggan"].copy()
     df_pelanggan["id_pelanggan"] = df_pelanggan["id_pelanggan"].astype(str).str.strip()
     df_pelanggan["nama_pelanggan"] = df_pelanggan["nama_pelanggan"].astype(str).str.strip()
 
-    # Nomor WA di DB tersimpan tanpa awalan 0 (mis. 813...). Kembalikan ke format 08...
-    wa_sebelum = df_pelanggan["no_whatsapp"].astype(str).str.strip()
+    # Nomor WA disimpan dalam format 62 (kode negara), bukan 08.
+    wa_mentah = df_pelanggan["no_whatsapp"].astype(str).str.strip()
 
     def _norm_wa(v: object) -> str:
+        """Samakan nomor ke format 62xxx."""
         d = re.sub(r"\D", "", str(v))
-        if d.startswith("62"):
-            d = "0" + d[2:]
+        if d.startswith("08"):
+            d = "62" + d[2:]
         elif d.startswith("8"):
-            d = "0" + d
+            d = "62" + d
         return d
 
-    df_pelanggan["no_whatsapp"] = wa_sebelum.map(_norm_wa)
-    wa_diperbaiki = int((wa_sebelum != df_pelanggan["no_whatsapp"]).sum())
+    df_pelanggan["no_whatsapp"] = wa_mentah.map(_norm_wa)
     df_pelanggan["asal_wilayah"] = df_pelanggan["asal_wilayah"].astype(str).str.strip()
     df_pelanggan["sumber_data"] = "sintetis"
 
@@ -263,7 +261,6 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> tuple[dict[str, pd.DataFrame], p
     df_item["nama_alat"] = df_item["nama_alat"].astype(str).str.strip()
     df_item["kategori"] = df_item["kategori"].astype(str).str.strip()
     df_item["jumlah_sewa"] = df_item["jumlah_sewa"].astype(int)
-    ukuran_kosong = int(df_item["ukuran"].isna().sum() + (df_item["ukuran"].astype(str).str.strip() == "").sum())
     df_item["ukuran"] = df_item["ukuran"].fillna("ALL").astype(str).str.strip().replace("", "ALL")
     df_item["subtotal"] = df_item["subtotal"].astype(float).round(2)
     df_item["jumlah_kotor"] = df_item["jumlah_kotor"].astype(int)
@@ -293,28 +290,7 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> tuple[dict[str, pd.DataFrame], p
     df_pengeluaran["keterangan"] = df_pengeluaran["keterangan"].fillna("").astype(str).str.strip()
     df_pengeluaran["sumber_data"] = "sintetis"
 
-    varian_nama = int(df_item.groupby("id_alat")["nama_alat"].nunique().gt(1).sum())
-    baris_ganda = int(sum(df.duplicated().sum() for df in raw.values()))
-    tanggal_salah = int((pd.to_datetime(df_pesanan["tanggal_kembali"])
-                         < pd.to_datetime(df_pesanan["tanggal_ambil"])).sum())
-    laporan = pd.DataFrame([
-        {"masalah": "Baris ganda", "ditemukan": baris_ganda, "diperbaiki": 0,
-         "contoh": "tidak ada" if baris_ganda == 0 else "perlu tinjauan"},
-        {"masalah": "Tanggal kembali lebih awal dari tanggal ambil", "ditemukan": tanggal_salah,
-         "diperbaiki": 0, "contoh": "tidak ada" if tanggal_salah == 0 else "perlu tinjauan"},
-        {"masalah": "Nomor WhatsApp tanpa awalan 0", "ditemukan": wa_diperbaiki,
-         "diperbaiki": wa_diperbaiki,
-         "contoh": f'{wa_sebelum[wa_sebelum != df_pelanggan["no_whatsapp"]].head(1).iloc[0]} -> '
-                   f'{df_pelanggan["no_whatsapp"][wa_sebelum != df_pelanggan["no_whatsapp"]].head(1).iloc[0]}'
-         if wa_diperbaiki else "-"},
-        {"masalah": "Ukuran item kosong", "ditemukan": ukuran_kosong,
-         "diperbaiki": ukuran_kosong, "contoh": "kosong -> ALL" if ukuran_kosong else "-"},
-        {"masalah": "Nama alat beda ejaan per id_alat", "ditemukan": varian_nama,
-         "diperbaiki": 0, "contoh": "nama ditarik dari katalog lewat id_alat" if varian_nama == 0 else "perlu tinjauan"},
-    ])
-
     cleaned = {
-        "laporan_cleaning.csv": laporan,
         "clean_transaksi_pelanggan.csv": df_pelanggan,
         "clean_transaksi_pesanan.csv": df_pesanan,
         "clean_transaksi_item_pesanan.csv": df_item,
@@ -323,13 +299,14 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> tuple[dict[str, pd.DataFrame], p
     }
     for fname, cdf in cleaned.items():
         print(f"  [Clean] {fname:<34}: {len(cdf):>5} baris, {cdf.shape[1]:>2} kolom")
-    return cleaned, laporan
+    return cleaned
 
 
 def run_pipeline(out_dir: Path) -> dict[str, pd.DataFrame]:
+    """Tarik, periksa, bersihkan, lalu tulis lima CSV ke out_dir."""
     raw = gather_from_tidb()
     assess_data(raw)
-    cleaned, _ = clean_data(raw)
+    cleaned = clean_data(raw)
     out_dir.mkdir(parents=True, exist_ok=True)
     for fname, cdf in cleaned.items():
         cdf.to_csv(out_dir / fname, index=False, encoding="utf-8")
