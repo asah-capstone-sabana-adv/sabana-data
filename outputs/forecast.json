@@ -1,76 +1,77 @@
 {
   "skema_versi": 1,
-  "dibuat_pada": "2026-11-19T20:18:20.435836+07:00",
+  "dibuat_pada": "2026-11-20T19:05:44.234077+07:00",
   "sumber_data": "sintetis",
   "model_unit": "Huber (kalender + level)",
   "model_pendapatan": "Huber (kalender + level)",
   "metrik_holdout": [
     {
       "Model": "Huber (kalender + level)",
-      "MAE (Rp)": 198694,
-      "MAPE (%)": 26.3,
-      "Bias (Rp)": -1532,
-      "MASE": 0.726,
+      "MAE (Rp)": 189428,
+      "MAPE (%)": 22.6,
+      "Bias (Rp)": -14849,
+      "MASE": 0.705,
       "Peringkat": 1
     },
     {
       "Model": "Ridge (kalender + level)",
-      "MAE (Rp)": 215995,
-      "MAPE (%)": 29.2,
-      "Bias (Rp)": 53521,
-      "MASE": 0.79,
+      "MAE (Rp)": 207948,
+      "MAPE (%)": 25.9,
+      "Bias (Rp)": 40859,
+      "MASE": 0.773,
       "Peringkat": 2
     },
     {
       "Model": "Seasonal Naive (t-52)",
-      "MAE (Rp)": 264650,
-      "MAPE (%)": 37.0,
-      "Bias (Rp)": 21150,
+      "MAE (Rp)": 244333,
+      "MAPE (%)": 29.2,
+      "Bias (Rp)": -5667,
       "MASE": 1.0,
       "Peringkat": 3
     }
   ],
   "minggu": [
     {
+      "minggu": "2026-11-02",
+      "unit": 41,
+      "unit_bawah": 20,
+      "unit_atas": 56,
+      "pendapatan": 624240,
+      "pendapatan_bawah": 283699,
+      "pendapatan_atas": 1165225
+    },
+    {
       "minggu": "2026-11-09",
-      "unit": 40,
-      "unit_bawah": 16,
-      "unit_atas": 53,
-      "pendapatan": 623191,
-      "pendapatan_bawah": 272829,
-      "pendapatan_atas": 1164176
+      "unit": 41,
+      "unit_bawah": 18,
+      "unit_atas": 54,
+      "pendapatan": 613361,
+      "pendapatan_bawah": 272820,
+      "pendapatan_atas": 1154346
     },
     {
       "minggu": "2026-11-16",
       "unit": 40,
-      "unit_bawah": 16,
-      "unit_atas": 51,
-      "pendapatan": 611306,
-      "pendapatan_bawah": 260944,
-      "pendapatan_atas": 1152291
+      "unit_bawah": 17,
+      "unit_atas": 53,
+      "pendapatan": 613188,
+      "pendapatan_bawah": 272647,
+      "pendapatan_atas": 1154173
     },
     {
       "minggu": "2026-11-23",
-      "unit": 39,
-      "unit_bawah": 14,
-      "unit_atas": 51,
-      "pendapatan": 596599,
-      "pendapatan_bawah": 246237,
-      "pendapatan_atas": 1137584
-    },
-    {
-      "minggu": "2026-11-30",
       "unit": 38,
-      "unit_bawah": 13,
-      "unit_atas": 50,
-      "pendapatan": 584762,
-      "pendapatan_bawah": 234400,
-      "pendapatan_atas": 1125747
+      "unit_bawah": 15,
+      "unit_atas": 51,
+      "pendapatan": 597510,
+      "pendapatan_bawah": 256969,
+      "pendapatan_atas": 1138495
     }
   ],
   "catatan": [
     "Seluruh angka berasal dari transaksi sintetis, bukan nota riil.",
     "Interval 90% dihitung dari kuantil residual holdout, bukan asumsi normal.",
+    "Model final dipilih sebelum holdout (Huber, lebih tahan terhadap pekan ekstrem). Angka holdout tetap dilaporkan apa adanya, termasuk Ridge yang sedikit lebih rendah MAE-nya.",
     "Pendapatan adalah nilai sewa, tanpa denda dan tanpa pengeluaran."
   ]
 }

@@ -3,7 +3,9 @@
 Mengambil transaksi sah non-batal dari basis data TiDB sabana_db
 (batas historis tanggal_ambil <= 2026-11-16), menggabungkan ke grid
 kalender mingguan penuh berbasis hari Senin (Senin-Minggu), lalu
-menambahkan fitur kalender resmi dan indikator puncak 17 Agustus.
+menambahkan fitur kalender resmi, indikator puncak 17 Agustus, proporsi
+pengambilan akhir pekan, dan rata-rata lama sewa. Minggu yang belum genap
+tujuh hari (data berhenti di tengah minggu) tidak disertakan.
 """
 
 from __future__ import annotations
@@ -66,7 +68,7 @@ def fetch_historical_records(conn: pymysql.connections.Connection) -> tuple[list
     with conn.cursor() as cur:
         cur.execute(
             """
-            SELECT id_pesanan, tanggal_ambil, total_biaya, status_sewa
+            SELECT id_pesanan, tanggal_ambil, tanggal_kembali, total_biaya, status_sewa
             FROM pesanan
             WHERE status_sewa IN ('DISIAPKAN', 'DIAMBIL', 'DIKEMBALIKAN')
               AND tanggal_ambil <= %s
@@ -101,6 +103,8 @@ def build_weekly_dataframe(orders: list[dict], items: list[dict]) -> pd.DataFram
             "target_total_transaksi": 0,
             "target_unit_alat_disewa": 0,
             "target_pendapatan_sewa": 0.0,
+            "n_akhir_pekan": 0,
+            "total_hari_sewa": 0,
             "unit_tenda": 0,
             "unit_carrier": 0,
             "unit_alat_masak": 0,
@@ -123,6 +127,16 @@ def build_weekly_dataframe(orders: list[dict], items: list[dict]) -> pd.DataFram
         bucket = weekly[monday]
         bucket["target_total_transaksi"] += 1
         bucket["target_pendapatan_sewa"] += float(order["total_biaya"])
+        if dt_ambil.weekday() >= 4:  # Jumat, Sabtu, Minggu
+            bucket["n_akhir_pekan"] += 1
+
+        dt_kembali = order.get("tanggal_kembali")
+        if isinstance(dt_kembali, str):
+            dt_kembali = date.fromisoformat(dt_kembali[:10])
+        elif hasattr(dt_kembali, "date"):
+            dt_kembali = dt_kembali.date()
+        if dt_kembali is not None:
+            bucket["total_hari_sewa"] += (dt_kembali - dt_ambil).days + 1
 
         for item in items_by_order[order["id_pesanan"]]:
             qty = int(item["jumlah_sewa"])
@@ -132,7 +146,19 @@ def build_weekly_dataframe(orders: list[dict], items: list[dict]) -> pd.DataFram
                 bucket[col] += qty
 
     first_monday = min(weekly.keys())
+    # Minggu terakhir hanya dipakai kalau tujuh harinya sudah lewat semua.
+    # Data berhenti di tengah minggu membuat pekan itu terlihat anjlok.
+    def _as_date(v):
+        if isinstance(v, str):
+            return date.fromisoformat(v[:10])
+        if hasattr(v, "date"):
+            return v.date()
+        return v
+
+    last_pickup = max(_as_date(o["tanggal_ambil"]) for o in orders)
     last_monday = max(weekly.keys())
+    while last_monday + timedelta(days=6) > last_pickup:
+        last_monday -= timedelta(weeks=1)
 
     rows = []
     cur_monday = first_monday
@@ -158,6 +184,12 @@ def build_weekly_dataframe(orders: list[dict], items: list[dict]) -> pd.DataFram
                 "is_minggu_17_agustus": has_aug17,
                 "target_total_transaksi": stat["target_total_transaksi"],
                 "target_unit_alat_disewa": stat["target_unit_alat_disewa"],
+                "proporsi_akhir_pekan": round(
+                    stat["n_akhir_pekan"] / stat["target_total_transaksi"], 4
+                ) if stat["target_total_transaksi"] else 0.0,
+                "rata_lama_sewa_hari": round(
+                    stat["total_hari_sewa"] / stat["target_total_transaksi"], 2
+                ) if stat["target_total_transaksi"] else 0.0,
                 "target_pendapatan_sewa": round(stat["target_pendapatan_sewa"], 2),
                 "unit_tenda": stat["unit_tenda"],
                 "unit_carrier": stat["unit_carrier"],
