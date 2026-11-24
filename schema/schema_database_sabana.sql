@@ -1,6 +1,6 @@
 -- Skema sabana_db, digenerate dari database live TiDB
--- Waktu ekspor: 2026-11-19 19:39 SE Asia Standard Time
--- Cakupan: 10 tabel, 65 kolom, 7 foreign key
+-- Waktu ekspor: 2026-11-22 02:12 SE Asia Standard Time
+-- Cakupan: 11 tabel, 74 kolom, 7 foreign key
 -- Sumber: SHOW CREATE TABLE, bukan tulisan tangan.
 -- Jangan dijalankan ke database berisi data tanpa backup lebih dulu.
 
@@ -16,6 +16,7 @@ CREATE TABLE `alat` (
   `id_alat` varchar(20) NOT NULL,
   `id_kategori` int NOT NULL,
   `nama_alat` varchar(100) NOT NULL,
+  `gambar_url` varchar(255) DEFAULT NULL,
   `kapasitas_unit` varchar(30) DEFAULT NULL,
   `harga_per_hari` decimal(10,2) NOT NULL,
   `harga_3hari` decimal(10,2) DEFAULT NULL,
@@ -72,7 +73,7 @@ CREATE TABLE `item_pesanan` (
   UNIQUE KEY `uq_pesanan_alat_ukuran` (`id_pesanan`,`id_alat`,`ukuran`),
   CONSTRAINT `fk_1` FOREIGN KEY (`id_pesanan`) REFERENCES `pesanan` (`id_pesanan`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `fk_2` FOREIGN KEY (`id_alat`) REFERENCES `alat` (`id_alat`) ON UPDATE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=90002;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=150002;
 
 CREATE TABLE `jaminan` (
   `id_jaminan` int NOT NULL AUTO_INCREMENT,
@@ -83,7 +84,7 @@ CREATE TABLE `jaminan` (
   PRIMARY KEY (`id_jaminan`) /*T![clustered_index] CLUSTERED */,
   UNIQUE KEY `id_pesanan` (`id_pesanan`),
   CONSTRAINT `fk_1` FOREIGN KEY (`id_pesanan`) REFERENCES `pesanan` (`id_pesanan`) ON DELETE CASCADE ON UPDATE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=60002;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=150002;
 
 CREATE TABLE `pengeluaran` (
   `id_pengeluaran` int NOT NULL AUTO_INCREMENT,
@@ -125,4 +126,16 @@ CREATE TABLE `riwayat_status` (
   `note` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id_riwayat`) /*T![clustered_index] CLUSTERED */,
   KEY `fk_riwayat_pesanan` (`id_pesanan`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=30001;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=210001;
+
+CREATE TABLE `riwayat_kondisi_stok` (
+  `id_riwayat` int NOT NULL AUTO_INCREMENT,
+  `id_alat` varchar(20) NOT NULL,
+  `from_condition` varchar(20) NOT NULL,
+  `to_condition` varchar(20) NOT NULL,
+  `quantity` int NOT NULL,
+  `note` varchar(255) DEFAULT NULL,
+  `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id_riwayat`) /*T![clustered_index] CLUSTERED */,
+  KEY `idx_riwayat_kondisi_alat` (`id_alat`,`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;

@@ -1,6 +1,6 @@
 # Kamus Data Teknis
 
-Digenerate dari `information_schema` pada 2026-11-20 21:26 SE Asia Standard Time. 10 tabel, 66 kolom, 7 foreign key.
+Digenerate dari `information_schema` pada 2026-11-22 02:12 SE Asia Standard Time. 11 tabel, 74 kolom, 7 foreign key.
 
 Dokumen ini murni cermin teknis database live `sabana_db`. Catatan: `riwayat_status.id_pesanan` memiliki index `fk_riwayat_pesanan` namun tanpa foreign key constraint pada DDL.
 
@@ -23,6 +23,7 @@ Baris: 48
 | `id_alat` | varchar(20) | NO | - | PRI | - |
 | `id_kategori` | int | NO | - | - | - |
 | `nama_alat` | varchar(100) | NO | - | - | - |
+| `gambar_url` | varchar(255) | YES | - | - | - |
 | `kapasitas_unit` | varchar(30) | YES | - | - | - |
 | `harga_per_hari` | decimal(10,2) | NO | - | - | - |
 | `harga_3hari` | decimal(10,2) | YES | - | - | - |
@@ -38,7 +39,7 @@ Baris: 48
 
 ## `pelanggan`
 
-Baris: 400
+Baris: 402
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -49,7 +50,7 @@ Baris: 400
 
 ## `pesanan`
 
-Baris: 2598
+Baris: 2601
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -66,7 +67,7 @@ Baris: 2598
 
 ## `item_pesanan`
 
-Baris: 6190
+Baris: 6194
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -82,7 +83,7 @@ Baris: 6190
 
 ## `jaminan`
 
-Baris: 2462
+Baris: 2466
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -124,12 +125,12 @@ Baris: 6
 |---|---|---|---|---|---|
 | `id_pegawai` | int | NO | - | PRI | auto_increment |
 | `email` | varchar(100) | NO | - | UNI | - |
-| `nama` | varchar(50) | NO | '' | - | - |
+| `nama` | varchar(50) | NO | - | - | - |
 | `password_hash` | varchar(255) | NO | - | - | - |
 
 ## `riwayat_status`
 
-Baris: 1
+Baris: 18
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -139,3 +140,17 @@ Baris: 1
 | `changed_at` | datetime | NO | CURRENT_TIMESTAMP | - | - |
 | `changed_by` | varchar(50) | YES | pegawai1 | - | - |
 | `note` | varchar(255) | YES | - | - | - |
+
+## `riwayat_kondisi_stok`
+
+Baris: 0
+
+| Kolom | Tipe | Null | Default | Kunci | Extra |
+|---|---|---|---|---|---|
+| `id_riwayat` | int | NO | - | PRI | auto_increment |
+| `id_alat` | varchar(20) | NO | - | MUL | - |
+| `from_condition` | varchar(20) | NO | - | - | - |
+| `to_condition` | varchar(20) | NO | - | - | - |
+| `quantity` | int | NO | - | - | - |
+| `note` | varchar(255) | YES | - | - | - |
+| `created_at` | timestamp | NO | CURRENT_TIMESTAMP | - | - |
