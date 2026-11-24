@@ -1,8 +1,7 @@
 -- Skema sabana_db, digenerate dari database live TiDB
--- Waktu ekspor: 2026-11-22 02:12 SE Asia Standard Time
--- Cakupan: 11 tabel, 74 kolom, 7 foreign key
--- Sumber: SHOW CREATE TABLE, bukan tulisan tangan.
--- Jangan dijalankan ke database berisi data tanpa backup lebih dulu.
+-- Waktu ekspor: 2026-11-24 21:41 SE Asia Standard Time
+-- Cakupan: 12 tabel, 83 kolom, 8 foreign key
+-- Sumber: SHOW
 
 CREATE TABLE `kategori` (
   `id_kategori` int NOT NULL AUTO_INCREMENT,
@@ -139,3 +138,20 @@ CREATE TABLE `riwayat_kondisi_stok` (
   PRIMARY KEY (`id_riwayat`) /*T![clustered_index] CLUSTERED */,
   KEY `idx_riwayat_kondisi_alat` (`id_alat`,`created_at`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
+
+CREATE TABLE `riwayat_ekstraksi_ai` (
+  `id_ekstraksi` int NOT NULL AUTO_INCREMENT,
+  `request_id` varchar(36) NOT NULL,
+  `id_pegawai` int DEFAULT NULL,
+  `chat_text` text NOT NULL,
+  `status` enum('SUCCESS','FAILED') NOT NULL,
+  `error_code` varchar(50) DEFAULT NULL,
+  `error_message` text DEFAULT NULL,
+  `extracted_draft` json DEFAULT NULL,
+  `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id_ekstraksi`) /*T![clustered_index] CLUSTERED */,
+  UNIQUE KEY `uq_ekstraksi_request` (`request_id`),
+  KEY `idx_ekstraksi_ai_created` (`created_at`),
+  KEY `idx_ekstraksi_ai_pegawai` (`id_pegawai`),
+  CONSTRAINT `fk_ekstraksi_pegawai` FOREIGN KEY (`id_pegawai`) REFERENCES `pegawai` (`id_pegawai`) ON DELETE SET NULL ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=30001;

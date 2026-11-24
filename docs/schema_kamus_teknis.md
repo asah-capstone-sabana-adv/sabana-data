@@ -1,6 +1,6 @@
 # Kamus Data Teknis
 
-Digenerate dari `information_schema` pada 2026-11-22 02:12 SE Asia Standard Time. 11 tabel, 74 kolom, 7 foreign key.
+Digenerate dari `information_schema` pada 2026-11-24 21:41 SE Asia Standard Time. 12 tabel, 83 kolom, 8 foreign key.
 
 Dokumen ini murni cermin teknis database live `sabana_db`. Catatan: `riwayat_status.id_pesanan` memiliki index `fk_riwayat_pesanan` namun tanpa foreign key constraint pada DDL.
 
@@ -154,3 +154,19 @@ Baris: 0
 | `quantity` | int | NO | - | - | - |
 | `note` | varchar(255) | YES | - | - | - |
 | `created_at` | timestamp | NO | CURRENT_TIMESTAMP | - | - |
+
+## `riwayat_ekstraksi_ai`
+
+Baris: 0
+
+| Kolom | Tipe | Null | Default | Kunci | Extra |
+|---|---|---|---|---|---|
+| `id_ekstraksi` | int | NO | - | PRI | auto_increment |
+| `request_id` | varchar(36) | NO | - | UNI | - |
+| `id_pegawai` | int | YES | - | MUL | - |
+| `chat_text` | text | NO | - | - | - |
+| `status` | enum('SUCCESS','FAILED') | NO | - | - | - |
+| `error_code` | varchar(50) | YES | - | - | - |
+| `error_message` | text | YES | - | - | - |
+| `extracted_draft` | json | YES | - | - | - |
+| `created_at` | timestamp | NO | CURRENT_TIMESTAMP | MUL | - |
