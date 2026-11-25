@@ -5,7 +5,7 @@ nama alat, serta analisis bisnis (forecasting sewa, pendapatan, pengeluaran).
 
 ## Aturan data
 
-Tidak ada data pribadi pelanggan di repo ini. Data bersifat anonim atau sintetis.
+Seluruh data pelanggan di repo ini sintetis, bukan data pelanggan asli.
 
 ## Struktur
 
@@ -23,9 +23,9 @@ Tidak ada data pribadi pelanggan di repo ini. Data bersifat anonim atau sintetis
 
 ## Skema dan dataset
 
-- `schema/schema_database_sabana.sql`: DDL 10 tabel hasil `SHOW CREATE TABLE` dari TiDB dev (`sabana_db`).
+- `schema/schema_database_sabana.sql`: DDL 12 tabel hasil `SHOW CREATE TABLE` dari TiDB dev (`sabana_db`).
 - `docs/erd_sabana.md`: diagram relasi antartabel (Mermaid).
-- `docs/schema_kamus_teknis.md`: daftar 10 tabel, 65 kolom, tipe data, dan kunci dari `information_schema`.
+- `docs/schema_kamus_teknis.md`: daftar 12 tabel, 84 kolom, tipe data, dan kunci dari `information_schema`.
 - `data/raw/chat_whatsapp_sintetis.jsonl`: dataset 750 chat WhatsApp sintetis (500 format toko, 250 casual) untuk ekstraksi pesanan LP AI.
 
 ## Notebook dan keluaran
@@ -43,10 +43,10 @@ sabana-docs/integration/ds-outputs/ dengan skema yang disepakati.
 
 ## Keterbatasan data
 
-- Data transaksi di database pengembangan bersifat sintetis, mencakup 48 alat katalog, 400 pelanggan, 2.564 pesanan historis (1 Januari 2024 sampai awal November 2026) ditambah pesanan pengajuan, pengujian, dan skenario stok, serta 580 catatan pengeluaran.
-- Pola hari dan musim mengikuti parameter generator terkalibrasi toko, bukan rekam transaksi pelanggan riil.
+- Data transaksi di basis data pengembangan bersifat sintetis, mencakup 48 alat katalog, 402 pelanggan, 2.564 pesanan historis (1 Januari 2024 sampai awal November 2026) ditambah pesanan pengajuan, pengujian, dan skenario stok, serta 580 catatan pengeluaran.
+- Pola hari dan musim mengikuti parameter generator toko, bukan rekam transaksi pelanggan riil.
 - Dataset chat berjumlah 750 baris sintetis (500 format toko, 250 casual).
 
 ## Pemilik
 
-Data Science: Muhammad Akbar Pradana, Naufal Atmaja Faadihilah
+Tim: Sains Data A26-CS204

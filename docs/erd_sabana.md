@@ -1,8 +1,8 @@
 # ERD Sabana Adventure
 
-Digenerate dari 7 foreign key constraint di database live `sabana_db`, 2026-11-19 19:39 SE Asia Standard Time.
+Digenerate dari 9 foreign key constraint di database live `sabana_db`, 2026-11-25 14:19 SE Asia Standard Time.
 
-Catatan: Tabel `riwayat_status` juga memiliki index `fk_riwayat_pesanan` pada kolom `id_pesanan` yang merujuk secara logis ke `pesanan.id_pesanan`, namun belum memiliki foreign key constraint pada DDL live.
+Catatan: Tabel `riwayat_status` memiliki index `fk_riwayat_pesanan` pada kolom `id_pesanan` yang merujuk secara logis ke `pesanan.id_pesanan`, namun belum ada foreign key constraint pada DDL live. Tabel `riwayat_kondisi_stok` juga hanya memiliki index `idx_riwayat_kondisi_alat` tanpa constraint.
 
 ```mermaid
 erDiagram
@@ -13,4 +13,6 @@ erDiagram
     alat ||--o{ pengeluaran : "id_alat ke id_alat"
     pelanggan ||--o{ pesanan : "id_pelanggan ke id_pelanggan"
     alat ||--o{ rekap_harian_stok : "id_alat ke id_alat"
+    pegawai ||--o{ riwayat_ekstraksi_ai : "id_pegawai ke id_pegawai"
+    pesanan ||--o{ riwayat_ekstraksi_ai : "id_pesanan ke id_pesanan"
 ```
