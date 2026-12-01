@@ -55,7 +55,10 @@ def gather_from_tidb() -> dict[str, pd.DataFrame]:
 
             cur.execute(
                 "SELECT id_pelanggan, nama_pelanggan, no_whatsapp, asal_wilayah "
-                "FROM pelanggan WHERE id_pelanggan <= 'CUST-0400' ORDER BY id_pelanggan"
+                "FROM pelanggan WHERE id_pelanggan IN ("
+                "  SELECT id_pelanggan FROM pesanan WHERE tanggal_ambil <= %s"
+                ") ORDER BY id_pelanggan",
+                (HISTORICAL_CUTOFF,),
             )
             df_pelanggan = pd.DataFrame(cur.fetchall())
 

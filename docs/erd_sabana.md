@@ -1,6 +1,6 @@
 # ERD Sabana Adventure
 
-Digenerate dari 9 foreign key constraint di database live `sabana_db`, 2026-11-25 14:19 SE Asia Standard Time.
+Digenerate dari 9 foreign key constraint di database live `sabana_db`, 2026-12-01 14:22 SE Asia Standard Time.
 
 Catatan: Tabel `riwayat_status` memiliki index `fk_riwayat_pesanan` pada kolom `id_pesanan` yang merujuk secara logis ke `pesanan.id_pesanan`, namun belum ada foreign key constraint pada DDL live. Tabel `riwayat_kondisi_stok` juga hanya memiliki index `idx_riwayat_kondisi_alat` tanpa constraint.
 

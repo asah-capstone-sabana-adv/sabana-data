@@ -1,6 +1,6 @@
 -- Skema sabana_db, digenerate dari database live TiDB
--- Waktu ekspor: 2026-11-25 14:19 SE Asia Standard Time
--- Cakupan: 12 tabel, 84 kolom, 9 foreign key
+-- Waktu ekspor: 2026-12-01 14:22 SE Asia Standard Time
+-- Cakupan: 13 tabel, 97 kolom, 9 foreign key
 -- Sumber: SHOW CREATE TABLE, bukan tulisan tangan.
 -- Jangan dijalankan ke database berisi data tanpa backup lebih dulu.
 
@@ -73,7 +73,7 @@ CREATE TABLE `item_pesanan` (
   UNIQUE KEY `uq_pesanan_alat_ukuran` (`id_pesanan`,`id_alat`,`ukuran`),
   CONSTRAINT `fk_1` FOREIGN KEY (`id_pesanan`) REFERENCES `pesanan` (`id_pesanan`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `fk_2` FOREIGN KEY (`id_alat`) REFERENCES `alat` (`id_alat`) ON UPDATE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=150002;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=240002;
 
 CREATE TABLE `jaminan` (
   `id_jaminan` int NOT NULL AUTO_INCREMENT,
@@ -84,7 +84,7 @@ CREATE TABLE `jaminan` (
   PRIMARY KEY (`id_jaminan`) /*T![clustered_index] CLUSTERED */,
   UNIQUE KEY `id_pesanan` (`id_pesanan`),
   CONSTRAINT `fk_1` FOREIGN KEY (`id_pesanan`) REFERENCES `pesanan` (`id_pesanan`) ON DELETE CASCADE ON UPDATE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=150002;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=210002;
 
 CREATE TABLE `pengeluaran` (
   `id_pengeluaran` int NOT NULL AUTO_INCREMENT,
@@ -126,7 +126,7 @@ CREATE TABLE `riwayat_status` (
   `note` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id_riwayat`) /*T![clustered_index] CLUSTERED */,
   KEY `fk_riwayat_pesanan` (`id_pesanan`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=210001;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=390001;
 
 CREATE TABLE `riwayat_kondisi_stok` (
   `id_riwayat` int NOT NULL AUTO_INCREMENT,
@@ -138,7 +138,7 @@ CREATE TABLE `riwayat_kondisi_stok` (
   `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id_riwayat`) /*T![clustered_index] CLUSTERED */,
   KEY `idx_riwayat_kondisi_alat` (`id_alat`,`created_at`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=90001;
 
 CREATE TABLE `riwayat_ekstraksi_ai` (
   `id_ekstraksi` int NOT NULL AUTO_INCREMENT,
@@ -159,4 +159,23 @@ CREATE TABLE `riwayat_ekstraksi_ai` (
   KEY `fk_ekstraksi_pesanan` (`id_pesanan`),
   CONSTRAINT `fk_ekstraksi_pegawai` FOREIGN KEY (`id_pegawai`) REFERENCES `pegawai` (`id_pegawai`) ON DELETE SET NULL ON UPDATE CASCADE,
   CONSTRAINT `fk_ekstraksi_pesanan` FOREIGN KEY (`id_pesanan`) REFERENCES `pesanan` (`id_pesanan`) ON DELETE SET NULL ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=180001;
+
+CREATE TABLE `forecast_mingguan` (
+  `id_forecast` int NOT NULL AUTO_INCREMENT,
+  `versi_skema` smallint NOT NULL DEFAULT '1',
+  `model` varchar(40) NOT NULL,
+  `horizon` tinyint NOT NULL,
+  `pekan_mulai` date NOT NULL,
+  `pekan_selesai` date NOT NULL,
+  `unit_ramalan` decimal(8,2) NOT NULL,
+  `unit_bawah` decimal(8,2) NOT NULL,
+  `unit_atas` decimal(8,2) NOT NULL,
+  `pendapatan_ramalan` decimal(14,2) NOT NULL,
+  `pendapatan_bawah` decimal(14,2) NOT NULL,
+  `pendapatan_atas` decimal(14,2) NOT NULL,
+  `dihitung_pada` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id_forecast`) /*T![clustered_index] CLUSTERED */,
+  UNIQUE KEY `uq_forecast_model_pekan` (`model`,`pekan_mulai`),
+  KEY `idx_forecast_pekan` (`pekan_mulai`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin AUTO_INCREMENT=30001;
