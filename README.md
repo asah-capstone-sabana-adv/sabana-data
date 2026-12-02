@@ -1,72 +1,215 @@
 # sabana-data
 
-Data dan analisis untuk Sabana Adventure: data berlabel untuk pencocokan
-nama alat, serta analisis bisnis (forecasting sewa, pendapatan, pengeluaran).
+Repositori Data Science untuk Capstone Asah Dicoding tim A26-CS204 bersama mitra
+Sabana Adventure Jombor, penyedia sewa alat outdoor di Sleman. Isinya mencakup
+skema basis data, data sintetis yang mengikuti katalog 48 alat, pipeline pengolahan harian, analisis
+pendapatan, dan model peramalan permintaan mingguan yang diserahkan ke tim Full-Stack.
 
-## Aturan data
+Seluruh transaksi pada repositori ini sintetis dan diberi label `sumber_data = 'sintetis'`.
+Angka pada dokumen ini diambil dari berkas hasil yang ada di repositori, bukan perkiraan.
 
-Seluruh data pelanggan di repo ini sintetis, bukan data pelanggan asli.
+## Ringkasan hasil
 
-## Struktur
+| Aspek | Hasil | Berkas sumber |
+|---|---|---|
+| Skema basis data | 13 tabel, 97 kolom, 9 foreign key | `schema/schema_database_sabana.sql`, `docs/schema_kamus_teknis.md` |
+| Pesanan historis bersih | 2.565 pesanan, 400 pelanggan, 6.090 item | `data/cleaned/` |
+| Pendapatan pesanan dikembalikan | Rp115.972.500 dari 2.455 pesanan, 7.705 unit | `outputs/ringkasan_rekap_pendapatan.json` |
+| Dataset chat | 750 chat, 432 frasa istilah alat, 864 pasangan berlabel | `data/raw/`, `data/processed/` |
+| Model peramalan unit | Huber, MAE 9,04 unit, MASE 0,595 | `outputs/metrik_holdout_forecasting.csv` |
+| Model peramalan pendapatan | Huber, MAE Rp189.428, MAPE 22,6% | `outputs/forecast.json` |
+| Cakupan interval 90% | 86,7% pada holdout | notebook 03, bagian 6 |
 
-- data/ : data mentah dan hasil pembersihan
-- notebooks/ : analisis
-- outputs/ : file hasil yang dipakai backend
+## Peran dalam tim
 
-## Cara menjalankan notebook
+| Peran | Kontribusi di repositori ini |
+|---|---|
+| Data Engineer | Skema 13 tabel, kamus teknis, ERD, pipeline harian tiga langkah, CI, kontrak data untuk backend |
+| Data Analyst | Rekap pendapatan bulanan, kategori, alat, dan segmen; rekomendasi operasional dari pola musim |
+| Data Scientist | Dataset deret waktu mingguan, pemilihan model, evaluasi holdout, uji signifikansi, ablasi fitur, ekspor model |
 
-    python -m venv .venv
-    source .venv/bin/activate
-    pip install -r requirements.txt
-    pip install jupyter
-    jupyter notebook
+## Struktur repositori
 
-## Skema dan dataset
+```
+sabana-data/
+├── data/
+│   ├── raw/            chat sintetis dan daftar istilah alat
+│   ├── processed/      dataset latih/uji chat dan dataset deret waktu
+│   └── cleaned/        lima tabel transaksi hasil wrangling
+├── docs/               ERD, kamus teknis, kontrak ramalan untuk backend
+├── notebooks/          tiga notebook analisis
+├── outputs/            tabel hasil, gambar, dan model final
+├── schema/             DDL hasil SHOW CREATE TABLE dari basis data live
+├── scripts/            pembangkit data, wrangling, pipeline, prediksi
+├── .github/workflows/  pipeline harian dan pemeriksaan pull request
+├── CHANGELOG.md
+└── requirements.txt
+```
 
-- `schema/schema_database_sabana.sql`: DDL 13 tabel hasil `SHOW CREATE TABLE` dari TiDB dev (`sabana_db`).
-- `docs/erd_sabana.md`: diagram relasi antartabel (Mermaid).
-- `docs/schema_kamus_teknis.md`: daftar 13 tabel, 97 kolom, tipe data, dan kunci dari `information_schema`.
-- `data/raw/chat_whatsapp_sintetis.jsonl`: dataset 750 chat WhatsApp sintetis (500 format toko, 250 casual) untuk ekstraksi pesanan LP AI.
+## Sumber data dan batas historis
 
-## Notebook dan keluaran
+Data transaksi berasal dari basis data pengembangan TiDB `sabana_db`, bukan dari nota
+riil mitra. Pembangkit transaksi meniru katalog 48 alat, tarif sewa, pola hari, dan
+kalender libur toko. Rincian yang perlu diketahui sebelum memakai data:
 
-- `notebooks/01_wrangling_data_transaksi.ipynb`: assessing dan cleaning 5 tabel transaksi.
-- `notebooks/02_rekap_pendapatan.ipynb`: rekap pendapatan dari pesanan `DIKEMBALIKAN` per bulan, kategori, dan alat.
-- `notebooks/03_forecasting_peramalan_mingguan.ipynb`: peramalan jumlah unit dan pendapatan mingguan.
-- `outputs/forecast.json`: ramalan 4 minggu untuk dibaca backend.
-- `outputs/rekap_pendapatan_*.csv`, `ringkasan_rekap_pendapatan.json`, `metrik_holdout_forecasting.csv`, `ramalan_4minggu.csv`: tabel hasil.
-- `outputs/ablasi_fitur_forecasting.csv`: pengaruh tiap kelompok fitur pada model Huber (bagian 10 notebook 03).
+- Batas historis pengolahan `2026-11-16`. Pesanan setelah tanggal itu tidak dipakai pada rekap dan peramalan.
+- Rentang tanggal ambil pada rekap pendapatan: 2024-01-01 sampai 2026-11-06.
+- Nomor WhatsApp pelanggan disimpan dalam format `62` tanpa tanda `+`, mengikuti standar E.164 untuk basis data dan tautan `wa.me`. Format tampilan `08` menjadi tanggung jawab antarmuka.
+- Status pesanan yang dihitung sebagai transaksi berjalan: `DISIAPKAN`, `DIAMBIL`, `DIKEMBALIKAN`. Pesanan `BATAL` dipisahkan dan tidak masuk pendapatan.
+
+## Skema basis data
+
+- `schema/schema_database_sabana.sql`: DDL 13 tabel dari `SHOW CREATE TABLE` basis data live.
+- `docs/schema_kamus_teknis.md`: 13 tabel, 97 kolom, 9 foreign key, diambil dari `information_schema` pada 2026-12-01.
+- `docs/erd_sabana.md`: diagram relasi antartabel dalam format Mermaid, 9 relasi.
+- `riwayat_status.id_pesanan` memiliki indeks tanpa foreign key constraint. Perbedaan ini dicatat sebagai temuan untuk tim Full-Stack, bukan diubah diam-diam.
+
+Tabel `forecast_mingguan` menyimpan empat pekan ramalan beserta interval 90%. Struktur kolom dan contoh query ada di `docs/integrasi_forecast.md`.
+
+## Dataset
+
+| Berkas | Isi | Jumlah baris |
+|---|---|---|
+| `data/raw/chat_whatsapp_sintetis.jsonl` | Chat mentah untuk ekstraksi pesanan LP AI, 500 format toko dan 250 casual | 750 |
+| `data/raw/istilah_alat.csv` | Frasa istilah alat sebagai bahan pelabelan | 432 |
+| `data/processed/dataset_chat_train.csv` | Pasangan frasa dan alat untuk latih | 682 |
+| `data/processed/dataset_chat_test.csv` | Pasangan frasa dan alat untuk uji | 182 |
+| `data/processed/dataset_ground_truth_chat_sabana.csv` | Keseluruhan pasangan berlabel | 864 |
+| `data/processed/dataset_forecasting_mingguan_sabana.csv` | Deret mingguan 2024-01-01 sampai 2026-10-26 | 148 pekan |
+| `data/cleaned/clean_transaksi_pesanan.csv` | Pesanan bersih | 2.565 |
+| `data/cleaned/clean_transaksi_item_pesanan.csv` | Rincian item pesanan | 6.090 |
+| `data/cleaned/clean_transaksi_jaminan.csv` | Jaminan sewa | 2.461 |
+| `data/cleaned/clean_transaksi_pelanggan.csv` | Pelanggan | 400 |
+| `data/cleaned/clean_transaksi_pengeluaran.csv` | Pengeluaran operasional | 580 |
+
+Pembagian latih dan uji chat dilakukan per frasa inti sehingga tidak ada frasa yang
+muncul di kedua sisi. Dataset peramalan memakai pemisahan kronologis: 114 pekan
+development dan 30 pekan holdout.
+
+## Notebook
+
+| Notebook | Isi | Keluaran |
+|---|---|---|
+| `01_wrangling_data_transaksi.ipynb` | Data gathering, profiling, assessing, cleaning lima tabel transaksi | `data/cleaned/` |
+| `02_rekap_pendapatan.ipynb` | Rekap pendapatan per bulan, kategori, alat, segmen, dan metode bayar | `outputs/rekap_pendapatan_*.csv`, `outputs/ringkasan_rekap_pendapatan.json` |
+| `03_forecasting_peramalan_mingguan.ipynb` | Uji stasioneritas, feature engineering, tuning, rolling-origin, holdout, interval, ablasi, ekspor model | `outputs/forecast.json`, `outputs/ramalan_4minggu.csv`, `outputs/metrik_holdout_forecasting.csv`, `outputs/ablasi_fitur_forecasting.csv`, `outputs/model/` |
+
+## Pipeline otomatis
+
+`scripts/pipeline_cleansing_automation.py` menjalankan tiga langkah berurutan:
+
+1. Wrangling lima tabel transaksi ke `data/cleaned/`.
+2. Agregasi stok harian ke `rekap_harian_stok` untuk tanggal yang belum terisi.
+3. Publikasi `outputs/forecast.json` ke tabel `forecast_mingguan`.
+
+Tanpa argumen `--apply`, skrip hanya melaporkan rencana. Penulisan ke basis data bersifat
+idempoten: penulisan ulang tanggal yang sama tidak menambah baris. Jadwal berjalan lewat
+`.github/workflows/pipeline_harian.yml` setiap 00:00 WIB (cron `0 17 * * *` UTC) dan dapat
+dipicu manual lewat `workflow_dispatch`.
+
+Kredensial dibaca dari repository secrets `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`,
+dan `DB_NAME`. Berkas `.env` hanya dipakai untuk menjalankan skrip dari mesin lokal dan
+tidak pernah masuk repositori.
+
+## Model peramalan
+
+Model final adalah Huber dengan fitur kalender, Fourier harmonics mingguan, dan moving
+average empat pekan. Model dipilih sebelum holdout karena lebih tahan terhadap pekan
+ekstrem. Ridge memiliki MAE sedikit lebih rendah pada holdout, tetapi selisihnya tidak
+signifikan (uji Diebold-Mariano p 0,9636).
+
+| Model | MAE (unit) | RMSE | MAPE (%) | MASE | Bias |
+|---|---|---|---|---|---|
+| Ridge (kalender dan level) | 8,82 | 10,91 | 17,71 | 0,581 | 1,87 |
+| Huber (kalender dan level) | 9,04 | 10,93 | 17,81 | 0,595 | 1,10 |
+| MA4 (empat pekan) | 12,94 | 15,25 | 25,72 | 0,852 | 1,03 |
+| Seasonal Naive (t-52) | 15,33 | 19,94 | 29,31 | 1,009 | 3,87 |
+
+Puncak musim 17 Agustus tertangkap pada minggu yang tepat (offset 0). Interval prediksi
+90% dihitung dari kuantil residual holdout dan mencakup 86,7% observasi.
+
+Ramalan empat pekan ke depan:
+
+| Minggu | Unit | Bawah 90% | Atas 90% | Pendapatan (Rp) | Bawah 90% (Rp) | Atas 90% (Rp) |
+|---|---|---|---|---|---|---|
+| 2026-11-02 | 41 | 20 | 56 | 624.240 | 283.699 | 1.165.225 |
+| 2026-11-09 | 41 | 18 | 54 | 613.361 | 272.820 | 1.154.346 |
+| 2026-11-16 | 40 | 17 | 53 | 613.188 | 272.647 | 1.154.173 |
+| 2026-11-23 | 38 | 15 | 51 | 597.510 | 256.969 | 1.138.495 |
+
+Nilai pada tabel mengikuti `outputs/forecast.json` yang dibaca backend. Nilai desimal sebelum pembulatan tersedia di `outputs/ramalan_4minggu.csv`.
+
+### Ablasi fitur
+
+Model Huber diuji ulang dengan satu kelompok fitur dicopot per konfigurasi, memakai
+hyperparameter yang sama dan 30 pekan holdout yang sama. Tidak ada kelompok fitur yang
+terbukti signifikan; seluruh interval bootstrap memuat nol.
+
+| Konfigurasi | Fitur | MAE | Delta MAE | p-value DM | Interval 95% |
+|---|---|---|---|---|---|
+| Penuh (acuan) | 14 | 9,036 | 0,000 | | |
+| Tanpa Fourier harmonics | 6 | 8,525 | -0,511 | 0,852 | [-1,68; +0,57] |
+| Tanpa kalender dan libur | 11 | 10,181 | +1,145 | 0,202 | [-0,77; +3,46] |
+| Tanpa perilaku sewa | 12 | 9,150 | +0,114 | 0,209 | [-0,50; +1,21] |
+| Tanpa moving average | 13 | 8,981 | -0,055 | 0,380 | [-0,15; +0,01] |
+
+Pemilihan fitur karena itu dipertahankan atas pertimbangan domain, bukan klaim
+peningkatan akurasi yang terbukti secara statistik.
 
 ## Pemeriksaan otomatis
 
-- `.github/workflows/ci.yml` berjalan pada pull request dan pada push ke branch mana pun selain `main`: kompilasi semua skrip, mencocokkan `outputs/model/model_forecast.json` dengan `outputs/forecast.json`, memeriksa YAML workflow, dan menolak `.env` atau kredensial yang ikut ter-commit.
-- Riwayat rilis dan perubahan hasil ada di `CHANGELOG.md`.
+`.github/workflows/ci.yml` berjalan pada setiap pull request dan pada push ke branch
+selain `main`. Empat pemeriksaan:
 
-## Otomatisasi pipeline
+1. Seluruh skrip di `scripts/` lolos kompilasi.
+2. `outputs/model/model_forecast.json` menghasilkan ramalan yang sama dengan `outputs/forecast.json`.
+3. Seluruh YAML pada `.github/workflows/` dapat diparse.
+4. Tidak ada `.env` atau kredensial yang ikut ter-commit.
 
-`scripts/pipeline_cleansing_automation.py` menjalankan tiga langkah:
+Riwayat perubahan hasil dan perbaikan ada di `CHANGELOG.md`.
 
-1. Wrangling lima tabel transaksi ke `data/cleaned/`.
-2. Agregasi stok harian ke `rekap_harian_stok` untuk tanggal yang belum ada.
-3. Publikasi `outputs/forecast.json` ke tabel `forecast_mingguan`.
+## Cara menjalankan
 
-Tanpa `--apply` skrip hanya melaporkan rencananya. Jadwal GitHub Actions ada di `.github/workflows/pipeline_harian.yml`, jalan tiap 00:00 WIB dan bisa dipicu manual. Kredensial database dibaca dari repository secrets `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`.
+Windows:
 
-## Ramalan untuk backend
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m ipykernel install --user --name sabana-ds --display-name "Python (Sabana DS)"
+jupyter notebook
+```
 
-Hasil peramalan tersedia di tabel `forecast_mingguan`: empat pekan ke depan, beserta interval 90% dan waktu penghitungan. Kontrak kolom dan contoh query ada di `docs/integrasi_forecast.md`. Model final (JSON dan joblib) ada di `outputs/model/`, contoh pemakaian di `scripts/predict_forecast.py`.
+Linux atau macOS:
 
-## Menyerahkan hasil ke backend
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter notebook
+```
 
-File hasil final disalin lewat pull request ke
-sabana-docs/integration/ds-outputs/ dengan skema yang disepakati.
+Skrip yang membaca basis data memerlukan `.env` di akar repositori. Salin `.env.example`
+lalu isi lima variabel. Untuk memeriksa ulang model tanpa basis data:
 
-## Keterbatasan data
+```
+python scripts/predict_forecast.py --cek
+```
 
-- Data transaksi di basis data pengembangan bersifat sintetis, mencakup 48 alat katalog, 406 pelanggan, 2.564 pesanan historis (1 Januari 2024 sampai awal November 2026) ditambah pesanan pengajuan, pengujian, dan skenario stok, serta 580 catatan pengeluaran.
-- Pola hari dan musim mengikuti parameter generator toko, bukan rekam transaksi pelanggan riil.
-- Dataset chat berjumlah 750 baris sintetis (500 format toko, 250 casual).
+## Serah terima ke backend
+
+Hasil akhir disalin lewat pull request ke `sabana-docs/integration/ds-outputs/`. Kontrak
+kolom, contoh query, dan aturan pemakaian model ada di `docs/integrasi_forecast.md`.
+Model tersedia dalam dua bentuk: `model_forecast.json` untuk runtime tanpa scikit-learn
+dan `model_forecast.joblib` untuk Python dengan scikit-learn 1.9.1.
+
+## Keterbatasan
+
+- Seluruh angka berasal dari transaksi sintetis. Sebelum dipakai sebagai sistem keputusan riil, model perlu dilatih ulang pada nota transaksi aktual mitra.
+- Model dilatih sampai pekan 2026-10-26 dan tidak maju otomatis mengikuti tanggal. Memajukan ramalan menuntut pembangunan ulang dataset dan notebook 03, yang mengubah seluruh metrik.
+- Ablasi fitur tidak memisahkan kontribusi tiap kelompok secara signifikan sehingga besaran pengaruh fitur belum dapat dikuantifikasi.
+- Fitur eksogen seperti prakiraan cuaca dan jadwal promosi belum tersedia. Variasi mingguan yang tersisa berada di luar jangkauan model.
 
 ## Pemilik
 
-Tim: Sains Data A26-CS204
+Tim Sains Data A26-CS204.
