@@ -1,5 +1,4 @@
 # Pipeline harian: bersihkan transaksi, isi stok harian, terbitkan ramalan.
-# Tanpa --apply skrip hanya melaporkan rencananya.
 
 from __future__ import annotations
 
@@ -14,8 +13,8 @@ import pymysql
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[1]
-WIB = timezone(timedelta(hours=7))  # runner GitHub memakai UTC, jadwal dihitung dalam WIB
-# sama dengan baris historis rekap_harian_stok (cocok 240/240 pada uji sampel)
+WIB = timezone(timedelta(hours=7))  # runner GitHub memakai UTC
+# tiga status ini yang cocok dengan baris historis rekap_harian_stok
 STATUS_STOK = ("DISIAPKAN", "DIAMBIL", "DIKEMBALIKAN")
 
 

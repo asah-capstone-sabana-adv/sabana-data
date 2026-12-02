@@ -1,14 +1,4 @@
-"""Simulasi transaksi sewa Sabana Adventure (Sub-fitur 3.1).
-
-Membangkitkan pesanan sintetis dari 48 alat katalog dengan tarif 2H1M, 3H2M,
-4H3M, lonjakan akhir pekan, musim pendakian Juni-September, dan libur nasional
-2024-2026. Hasilnya pratinjau CSV di folder yang ditentukan.
-
-Data yang dipakai notebook berasal dari database dev sabana_db, bukan dari
-keluaran skrip ini. Database sudah terisi lebih dulu dan pernah disesuaikan
-(stok harian, pesanan pengajuan, pengeluaran), jadi menjalankan skrip ini
-menghasilkan simulasi baru dengan pola yang sama, bukan salinan isi database.
-"""
+"""Bangkitkan pratinjau transaksi sewa sintetis Sabana (sub-fitur 3.1)."""
 
 from __future__ import annotations
 
@@ -113,7 +103,6 @@ LAST_NAMES = [
 
 
 def generate_customers(rng: random.Random, n: int = 400) -> list[dict[str, str]]:
-    """Bangkitkan profil pelanggan sintetis berdistribusi 70% Jogja dan 30% luar Jogja."""
     customers = []
     used_names: set[str] = set()
     for i in range(1, n + 1):
@@ -134,13 +123,9 @@ def generate_customers(rng: random.Random, n: int = 400) -> list[dict[str, str]]
 
 
 def get_daily_order_intensity(rng: random.Random, cur_date: date) -> int:
-    """Perkirakan jumlah pesanan harian dari hari, musim, dan libur.
-
-    Bobot Jumat-Minggu dan musim pendakian mengikuti pola laporan toko, bukan
-    hitungan statistik dari data historis.
-    """
     weekday = cur_date.weekday()
     month = cur_date.month
+    # bobot hari dan musim mengikuti laporan toko, bukan hitungan statistik
     base = 1.2
 
     if weekday == 4:
@@ -169,7 +154,6 @@ def get_daily_order_intensity(rng: random.Random, cur_date: date) -> int:
 
 
 def compute_item_subtotal(id_alat: str, dur_days: int, qty: int) -> float:
-    """Hitung subtotal sewa sesuai aturan tarif toko Sabana (2H1M, 3H2M, 4H3M)."""
     _, _, price_1d, price_3d, _, _ = CATALOG[id_alat]
     if id_alat in CONSUMABLE_IDS:
         return round(price_1d * qty, 2)
@@ -182,7 +166,6 @@ def compute_item_subtotal(id_alat: str, dur_days: int, qty: int) -> float:
 
 
 def generate_dataset(seed: int = 42):
-    """Bangkitkan seluruh tabel transaksi sintetis beserta 5 jenis pengeluaran."""
     rng = random.Random(seed)
     customers = generate_customers(rng, n=400)
 
@@ -309,7 +292,6 @@ def generate_dataset(seed: int = 42):
 
             order_seq += 1
 
-        # 5 jenis pengeluaran toko (LAUNDRY, PEMBELIAN_ALAT, PERBAIKAN, OPERASIONAL, LAINNYA)
         if cur_date.weekday() == 0 and rng.random() < 0.85:
             expenses.append({
                 "id_pengeluaran": expense_seq,
@@ -377,7 +359,6 @@ def generate_dataset(seed: int = 42):
 
 
 def build_daily_stock_rekap(orders: list[dict], order_items: list[dict]) -> list[dict]:
-    """Hitung snapshot sewa harian per alat untuk tabel rekap_harian_stok."""
     active_rentals: dict[date, dict[str, int]] = defaultdict(lambda: defaultdict(int))
     valid_orders = {
         o["id_pesanan"]: (

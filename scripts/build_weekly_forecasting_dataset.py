@@ -1,12 +1,4 @@
-"""Sub-fitur 5.1: Bangun dataset time-series mingguan untuk peramalan Sabana Adventure.
-
-Mengambil transaksi sah non-batal dari basis data TiDB sabana_db
-(batas historis tanggal_ambil <= 2026-11-16), menggabungkan ke grid
-kalender mingguan penuh berbasis hari Senin (Senin-Minggu), lalu
-menambahkan fitur kalender resmi, indikator puncak 17 Agustus, proporsi
-pengambilan akhir pekan, dan rata-rata lama sewa. Minggu yang belum genap
-tujuh hari (data berhenti di tengah minggu) tidak disertakan.
-"""
+"""Bangun dataset deret waktu mingguan untuk peramalan (sub-fitur 5.1)."""
 
 from __future__ import annotations
 
@@ -50,7 +42,6 @@ CATEGORY_COL_MAP = {
 
 
 def get_connection(root_dir: Path) -> pymysql.connections.Connection:
-    """Buka koneksi baca ke basis data TiDB sabana_db."""
     load_dotenv(root_dir / ".env")
     return pymysql.connect(
         host=os.environ["DB_HOST"],
@@ -64,7 +55,6 @@ def get_connection(root_dir: Path) -> pymysql.connections.Connection:
 
 
 def fetch_historical_records(conn: pymysql.connections.Connection) -> tuple[list[dict], list[dict]]:
-    """Ambil pesanan sah yang tidak dibatalkan beserta rincian item hingga batas historis."""
     with conn.cursor() as cur:
         cur.execute(
             """
@@ -97,7 +87,6 @@ def fetch_historical_records(conn: pymysql.connections.Connection) -> tuple[list
 
 
 def build_weekly_dataframe(orders: list[dict], items: list[dict]) -> pd.DataFrame:
-    """Agregasi transaksi menjadi deret waktu mingguan utuh berbasis Senin."""
     weekly = defaultdict(
         lambda: {
             "target_total_transaksi": 0,
@@ -146,8 +135,7 @@ def build_weekly_dataframe(orders: list[dict], items: list[dict]) -> pd.DataFram
                 bucket[col] += qty
 
     first_monday = min(weekly.keys())
-    # Minggu terakhir hanya dipakai kalau tujuh harinya sudah lewat semua.
-    # Data berhenti di tengah minggu membuat pekan itu terlihat anjlok.
+    # pekan yang belum genap tujuh hari dibuang supaya tidak terlihat anjlok
     def _as_date(v):
         if isinstance(v, str):
             return date.fromisoformat(v[:10])
