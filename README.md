@@ -35,6 +35,12 @@ Seluruh data pelanggan di repo ini sintetis, bukan data pelanggan asli.
 - `notebooks/03_forecasting_peramalan_mingguan.ipynb`: peramalan jumlah unit dan pendapatan mingguan.
 - `outputs/forecast.json`: ramalan 4 minggu untuk dibaca backend.
 - `outputs/rekap_pendapatan_*.csv`, `ringkasan_rekap_pendapatan.json`, `metrik_holdout_forecasting.csv`, `ramalan_4minggu.csv`: tabel hasil.
+- `outputs/ablasi_fitur_forecasting.csv`: pengaruh tiap kelompok fitur pada model Huber (bagian 10 notebook 03).
+
+## Pemeriksaan otomatis
+
+- `.github/workflows/ci.yml` berjalan pada pull request dan pada push ke branch mana pun selain `main`: kompilasi semua skrip, mencocokkan `outputs/model/model_forecast.json` dengan `outputs/forecast.json`, memeriksa YAML workflow, dan menolak `.env` atau kredensial yang ikut ter-commit.
+- Riwayat rilis dan perubahan hasil ada di `CHANGELOG.md`.
 
 ## Otomatisasi pipeline
 

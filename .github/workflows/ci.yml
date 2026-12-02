@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Pasang dependensi
+        run: pip install -r requirements.txt pyyaml
+      - name: Kompilasi skrip
+        run: python -m py_compile scripts/*.py
+      - name: Model JSON sama dengan forecast.json
+        run: python scripts/predict_forecast.py --cek > /dev/null
+      - name: Parse workflow
+        run: python -c "import glob, yaml; [yaml.safe_load(open(f, encoding='utf-8')) for f in glob.glob('.github/workflows/*.yml')]"
+      - name: Tidak ada kredensial atau .env di repo
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$'; then echo ".env ter-track"; exit 1; fi
+          if git grep -nE 'DB_PASSWORD *= *[^ $]' -- ':!.env.example' ':!*.md' ':!.github'; then echo "kredensial hardcoded"; exit 1; fi
