@@ -52,3 +52,19 @@ GET /api/forecast
 - Interval 90% bersifat nominal. Pada data uji, cakupan aktualnya 86,7%, jadi jangan ditampilkan sebagai jaminan.
 - Tabel ini diperbarui oleh `scripts/pipeline_cleansing_automation.py`, dijadwalkan tiap 00:00 WIB.
 - Kalau tabel kosong, artinya pipeline belum pernah jalan setelah model terakhir dilatih. Jalankan `python scripts/publish_forecast.py --apply` dari repo `sabana-data`.
+
+## Model untuk dijalankan di backend
+
+Kalau backend ingin menghitung sendiri, model final tersedia di `outputs/model/`:
+
+| Berkas | Isi | Dipakai untuk |
+|---|---|---|
+| `model_forecast.json` | koefisien, scaler, interval 90%, tabel kalender bulanan, riwayat 4 pekan terakhir | runtime apa pun, tanpa scikit-learn |
+| `model_forecast.joblib` | pipeline scikit-learn untuk unit dan pendapatan | Python dengan scikit-learn 1.9.1 |
+
+Aturan pemakaian:
+
+- JSON adalah format yang dianjurkan. File `joblib` hanya terbaca pada versi scikit-learn yang sama (tertulis di JSON, kunci `sklearn`).
+- `scripts/predict_forecast.py` memperlihatkan cara menghitung ramalan dari JSON dengan Python standar. Jalankan `python scripts/predict_forecast.py --cek` untuk memastikan hasilnya sama dengan `forecast.json`.
+- Model dilatih sampai pekan `pekan_terakhir_data` pada JSON. Ramalannya empat pekan setelah itu. Model tidak otomatis maju mengikuti tanggal hari ini.
+- Untuk memajukan ramalan, batas historis di `scripts/build_weekly_forecasting_dataset.py` dan notebook 03 harus dijalankan ulang. Itu mengubah semua metrik, jadi dilakukan sebagai keputusan, bukan otomatis oleh pipeline harian.

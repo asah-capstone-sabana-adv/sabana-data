@@ -48,7 +48,7 @@ Tanpa `--apply` skrip hanya melaporkan rencananya. Jadwal GitHub Actions ada di 
 
 ## Ramalan untuk backend
 
-Hasil peramalan tersedia di tabel `forecast_mingguan`: empat pekan ke depan, beserta interval 90% dan waktu penghitungan. Kontrak kolom dan contoh query ada di `docs/integrasi_forecast.md`.
+Hasil peramalan tersedia di tabel `forecast_mingguan`: empat pekan ke depan, beserta interval 90% dan waktu penghitungan. Kontrak kolom dan contoh query ada di `docs/integrasi_forecast.md`. Model final (JSON dan joblib) ada di `outputs/model/`, contoh pemakaian di `scripts/predict_forecast.py`.
 
 ## Menyerahkan hasil ke backend
 
