@@ -1,4 +1,4 @@
-"""Bagi dataset berlabel menjadi train/test (sub-fitur 2.3)."""
+# Bagi dataset berlabel menjadi train/test (sub-fitur 2.3).
 
 from __future__ import annotations
 
@@ -51,7 +51,7 @@ def load_phrases(catalog: dict[str, dict[str, str]]) -> dict[str, list[str]]:
 
 
 def core_phrase(text: str) -> str:
-    """Buang awalan kalimat sewa supaya 'sewa X' dan 'X' dihitung satu contoh."""
+    # buang awalan "sewa" supaya "sewa X" dan "X" dihitung satu contoh
     t = " ".join(str(text).lower().split())
     changed = True
     while changed:
@@ -83,7 +83,7 @@ def build_pairs(phrases: dict[str, list[str]], catalog: dict[str, dict[str, str]
 
 
 def split_pairs(rows: list[dict]) -> tuple[list[dict], list[dict]]:
-    """80:20, stratified per alat, satu inti frasa utuh di satu sisi."""
+    # 80:20 per alat, satu inti frasa utuh hanya di satu sisi
     rng = random.Random(42)
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for row in rows:
@@ -108,7 +108,7 @@ def split_pairs(rows: list[dict]) -> tuple[list[dict], list[dict]]:
 
 
 def split_chats(chats: list[dict], valid_names: set[str]) -> tuple[list[dict], list[dict]]:
-    """80:20, stratifikasi per kind dan paruh id."""
+    # 80:20, stratifikasi per kind dan paruh id
     for c in chats:
         for item in c.get("order", {}).get("items", []):
             if item.get("catatan") == "tidak_ada":

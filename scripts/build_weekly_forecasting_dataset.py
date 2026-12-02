@@ -1,4 +1,4 @@
-"""Bangun dataset deret waktu mingguan untuk peramalan (sub-fitur 5.1)."""
+# Bangun dataset deret waktu mingguan untuk peramalan (sub-fitur 5.1).
 
 from __future__ import annotations
 

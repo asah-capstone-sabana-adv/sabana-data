@@ -1,4 +1,4 @@
-"""Bangkitkan pratinjau transaksi sewa sintetis Sabana (sub-fitur 3.1)."""
+# Bangkitkan pratinjau transaksi sewa sintetis Sabana (sub-fitur 3.1).
 
 from __future__ import annotations
 
