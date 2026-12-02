@@ -7,13 +7,14 @@ import argparse
 import os
 import subprocess
 import sys
-from datetime import date, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pymysql
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[1]
+WIB = timezone(timedelta(hours=7))  # runner GitHub memakai UTC, jadwal dihitung dalam WIB
 # sama dengan baris historis rekap_harian_stok (cocok 240/240 pada uji sampel)
 STATUS_STOK = ("DISIAPKAN", "DIAMBIL", "DIKEMBALIKAN")
 
@@ -41,7 +42,7 @@ def agregasi_stok(conn, hari: int) -> int:
     with conn.cursor() as cur:
         cur.execute("SELECT MAX(tanggal) FROM rekap_harian_stok")
         terakhir = cur.fetchone()[0]
-    sampai = date.today() - timedelta(days=1)
+    sampai = datetime.now(WIB).date() - timedelta(days=1)
     mulai = (terakhir or sampai - timedelta(days=1)) + timedelta(days=1)
     # tulis ulang `hari` terakhir, karena status pesanan bisa berubah setelah snapshot
     mulai = min(mulai, sampai - timedelta(days=hari - 1))
