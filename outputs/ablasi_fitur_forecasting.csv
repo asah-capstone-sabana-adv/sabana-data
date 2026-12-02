@@ -1,6 +1,6 @@
 Konfigurasi,Fitur,MAE,MASE,Delta MAE,DM p-value,CI 95% Bootstrap
-Penuh (acuan),14,9.0363,0.5947,0.0,,
-Tanpa Fourier harmonics,6,8.5253,0.5611,-0.511,0.8525,"[-1.68, +0.57]"
-Tanpa Kalender dan libur,11,10.1811,0.6701,1.1449,0.2015,"[-0.77, +3.46]"
-Tanpa Perilaku sewa,12,9.15,0.6022,0.1137,0.209,"[-0.50, +1.21]"
-Tanpa Moving average (ma4),13,8.981,0.5911,-0.0553,0.3804,"[-0.15, +0.01]"
+Penuh (acuan),14,9.6944,0.6381,0.0,,
+Tanpa Fourier harmonics,6,8.5356,0.5618,-1.1588,0.2746,"[-2.51, +0.11]"
+Tanpa Kalender dan libur,11,10.4262,0.6862,0.7317,0.4336,"[-1.61, +3.14]"
+Tanpa Perilaku sewa,12,9.15,0.6022,-0.5445,0.3668,"[-1.11, +0.06]"
+Tanpa Moving average (ma4),13,9.7034,0.6387,0.009,0.7434,"[-0.08, +0.07]"

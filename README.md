@@ -16,9 +16,9 @@ Angka pada dokumen ini diambil dari berkas hasil yang ada di repositori, bukan p
 | Pesanan historis bersih | 2.565 pesanan, 400 pelanggan, 6.090 item | `data/cleaned/` |
 | Pendapatan pesanan dikembalikan | Rp115.972.500 dari 2.455 pesanan, 7.705 unit | `outputs/ringkasan_rekap_pendapatan.json` |
 | Dataset chat | 750 chat, 432 frasa istilah alat, 864 pasangan berlabel | `data/raw/`, `data/processed/` |
-| Model peramalan unit | Huber, MAE 9,04 unit, MASE 0,595 | `outputs/metrik_holdout_forecasting.csv` |
+| Model peramalan unit | Huber, MAE 9,69 unit, MASE 0,638 (ex-ante) | `outputs/metrik_holdout_forecasting.csv` |
 | Model peramalan pendapatan | Huber, MAE Rp189.428, MAPE 22,6% | `outputs/forecast.json` |
-| Cakupan interval 90% | 86,7% pada holdout | notebook 03, bagian 6 |
+| Cakupan interval 90% | 83,3% pada holdout | notebook 03, bagian 6 |
 
 ## Peran dalam tim
 
@@ -115,27 +115,36 @@ tidak pernah masuk repositori.
 
 Model final adalah Huber dengan fitur kalender, Fourier harmonics mingguan, dan moving
 average empat pekan. Model dipilih sebelum holdout karena lebih tahan terhadap pekan
-ekstrem. Ridge memiliki MAE sedikit lebih rendah pada holdout, tetapi selisihnya tidak
-signifikan (uji Diebold-Mariano p 0,9636).
+ekstrem. Pada holdout Huber memperoleh MAE terendah, tetapi selisihnya dengan Ridge tidak
+signifikan (uji Diebold-Mariano p 0,53).
+
+Evaluasi holdout bersifat ex-ante: `proporsi_akhir_pekan` dan `rata_lama_sewa_hari` baru
+diketahui setelah pekan berjalan, jadi pada holdout keduanya diisi rata-rata bulan yang sama
+dari data latih, sama seperti saat meramal ke depan. Versi sebelumnya memakai nilai aktual
+pekan uji (ex-post) sehingga MAE tercatat 9,04; angka di bawah adalah angka yang realistis.
 
 | Model | MAE (unit) | RMSE | MAPE (%) | MASE | Bias |
 |---|---|---|---|---|---|
-| Ridge (kalender dan level) | 8,82 | 10,91 | 17,71 | 0,581 | 1,87 |
-| Huber (kalender dan level) | 9,04 | 10,93 | 17,81 | 0,595 | 1,10 |
+| Huber (kalender dan level) | 9,69 | 12,14 | 19,27 | 0,638 | 3,15 |
+| Ridge (kalender dan level) | 9,98 | 12,33 | 20,08 | 0,657 | 3,82 |
 | MA4 (empat pekan) | 12,94 | 15,25 | 25,72 | 0,852 | 1,03 |
 | Seasonal Naive (t-52) | 15,33 | 19,94 | 29,31 | 1,009 | 3,87 |
 
-Puncak musim 17 Agustus tertangkap pada minggu yang tepat (offset 0). Interval prediksi
-90% dihitung dari kuantil residual holdout dan mencakup 86,7% observasi.
+Puncak musim 17 Agustus tertangkap pada minggu yang tepat (offset 0). Dibanding MA4, MAE
+Huber lebih rendah 3,25 unit; interval bootstrap selisihnya [+0,07; +5,92] tidak
+memuat nol, tetapi uji Diebold-Mariano berkoreksi Harvey, Leybourne, dan Newbold memberi
+p 0,067. Keunggulan atas MA4 karena itu nyata pada data ini, tetapi belum kuat secara
+statistik. Interval prediksi 90% dihitung dari kuantil residual pekan development
+([-21,9; +15,3] unit untuk satu pekan ke depan) dan mencakup 83,3% observasi holdout.
 
 Ramalan empat pekan ke depan:
 
 | Minggu | Unit | Bawah 90% | Atas 90% | Pendapatan (Rp) | Bawah 90% (Rp) | Atas 90% (Rp) |
 |---|---|---|---|---|---|---|
-| 2026-11-02 | 41 | 20 | 56 | 624.240 | 283.699 | 1.165.225 |
-| 2026-11-09 | 41 | 18 | 54 | 613.361 | 272.820 | 1.154.346 |
-| 2026-11-16 | 40 | 17 | 53 | 613.188 | 272.647 | 1.154.173 |
-| 2026-11-23 | 38 | 15 | 51 | 597.510 | 256.969 | 1.138.495 |
+| 2026-11-02 | 41 | 20 | 57 | 624.240 | 283.699 | 1.165.225 |
+| 2026-11-09 | 41 | 17 | 56 | 613.361 | 272.820 | 1.154.346 |
+| 2026-11-16 | 40 | 15 | 54 | 613.188 | 272.647 | 1.154.173 |
+| 2026-11-23 | 38 | 13 | 53 | 597.510 | 256.969 | 1.138.495 |
 
 Nilai pada tabel mengikuti `outputs/forecast.json` yang dibaca backend. Nilai desimal sebelum pembulatan tersedia di `outputs/ramalan_4minggu.csv`.
 
@@ -147,14 +156,16 @@ terbukti signifikan; seluruh interval bootstrap memuat nol.
 
 | Konfigurasi | Fitur | MAE | Delta MAE | p-value DM | Interval 95% |
 |---|---|---|---|---|---|
-| Penuh (acuan) | 14 | 9,036 | 0,000 | | |
-| Tanpa Fourier harmonics | 6 | 8,525 | -0,511 | 0,852 | [-1,68; +0,57] |
-| Tanpa kalender dan libur | 11 | 10,181 | +1,145 | 0,202 | [-0,77; +3,46] |
-| Tanpa perilaku sewa | 12 | 9,150 | +0,114 | 0,209 | [-0,50; +1,21] |
-| Tanpa moving average | 13 | 8,981 | -0,055 | 0,380 | [-0,15; +0,01] |
+| Penuh (acuan) | 14 | 9,694 | 0,000 |  |  |
+| Tanpa Fourier harmonics | 6 | 8,536 | -1,159 | 0,275 | [-2,51; +0,11] |
+| Tanpa kalender dan libur | 11 | 10,426 | +0,732 | 0,434 | [-1,61; +3,14] |
+| Tanpa perilaku sewa | 12 | 9,150 | -0,544 | 0,367 | [-1,11; +0,06] |
+| Tanpa moving average | 13 | 9,703 | +0,009 | 0,743 | [-0,08; +0,07] |
 
 Pemilihan fitur karena itu dipertahankan atas pertimbangan domain, bukan klaim
 peningkatan akurasi yang terbukti secara statistik.
+
+Referensi metode: `docs/referensi_forecasting.md`.
 
 ## Pemeriksaan otomatis
 
