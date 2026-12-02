@@ -1,5 +1,4 @@
 # Tarik, periksa, dan bersihkan lima tabel transaksi dari TiDB (sub-fitur 3.2).
-# Hanya membaca baris dengan tanggal_ambil <= 2026-11-16, lalu menulis CSV ke data/cleaned/.
 
 from __future__ import annotations
 
@@ -116,7 +115,7 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
     df_jaminan = raw["jaminan"]
     df_pengeluaran = raw["pengeluaran"]
 
-    print("=== 1. DATA ASSESSING (TIDB LIVE HISTORIS) ===")
+    print("1. Assessing data (TiDB live historis)")
     missing_report: dict[str, dict[str, int]] = {}
     pk_map = {
         "pelanggan": "id_pelanggan",
@@ -144,13 +143,11 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
         assert dup_pk == 0, f"Duplikasi primary key pada {name}: {dup_pk}"
         print(f"  [{name:<13}] baris={len(df):>5} | dup_pk={dup_pk} | nulls_opsional={null_counts}")
 
-    # Rentang tanggal sewa
     ambil_dt = pd.to_datetime(df_pesanan["tanggal_ambil"])
     kembali_dt = pd.to_datetime(df_pesanan["tanggal_kembali"])
     invalid_dates = int((kembali_dt < ambil_dt).sum())
     assert invalid_dates == 0, f"Tanggal kembali lebih awal dari tanggal ambil: {invalid_dates}"
 
-    # Integritas referensial
     cust_ids = set(df_pelanggan["id_pelanggan"])
     order_ids = set(df_pesanan["id_pesanan"])
     alat_ids = set(df_alat["id_alat"])
@@ -168,14 +165,12 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
     assert orphan_order_jaminan == 0, f"Orphan pesanan pada jaminan: {orphan_order_jaminan}"
     assert orphan_alat_exp == 0, f"Orphan alat pada pengeluaran: {orphan_alat_exp}"
 
-    # Rekonsiliasi finansial pesanan vs item_pesanan
     calc_sub = df_item.groupby("id_pesanan")["subtotal"].sum().astype(float).round(2)
     pesanan_tot = df_pesanan.set_index("id_pesanan")["total_biaya"].astype(float).round(2)
     diff_series = np.abs(pesanan_tot - pesanan_tot.index.map(calc_sub).fillna(0.0))
     diff_count = int((diff_series > 0.01).sum())
     assert diff_count == 0, f"Selisih total_biaya vs SUM(subtotal): {diff_count} kasus"
 
-    # Validasi enum dan nilai nonnegatif
     assert set(df_pesanan["status_sewa"]).issubset(VALID_STATUS_SEWA)
     assert set(df_pesanan["sumber_pesanan"]).issubset(VALID_SUMBER_PESANAN)
     assert set(df_pesanan["metode_bayar"]).issubset(VALID_METODE_BAYAR)
@@ -201,7 +196,7 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
 
 
 def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
-    print("\n=== 2. DATA CLEANING & STANDARDISASI ===")
+    print("\n2. Cleaning dan standardisasi")
 
     df_pelanggan = raw["pelanggan"].copy()
     df_pelanggan["id_pelanggan"] = df_pelanggan["id_pelanggan"].astype(str).str.strip()

@@ -1,5 +1,5 @@
-# Ramalan 4 pekan dari outputs/model/model_forecast.json, tanpa scikit-learn.
-# Dipakai sebagai acuan implementasi backend dan sebagai cek bahwa JSON model sama dengan forecast.json.
+# Ramalan 4 pekan dari model_forecast.json tanpa scikit-learn.
+# Dipakai backend sebagai acuan, dan sebagai cek bahwa JSON model sama dengan forecast.json.
 
 import json
 import math
