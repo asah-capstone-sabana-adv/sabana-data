@@ -1,8 +1,5 @@
-"""Pipeline harian: bersihkan transaksi, agregasi stok harian, terbitkan ramalan.
-
-Dijalankan manual dengan `--apply`, atau otomatis lewat GitHub Actions.
-Tanpa `--apply` skrip hanya melaporkan apa yang akan berubah.
-"""
+# Pipeline harian: bersihkan transaksi, isi stok harian, terbitkan ramalan.
+# Tanpa --apply skrip hanya melaporkan rencananya.
 
 from __future__ import annotations
 
@@ -17,11 +14,11 @@ import pymysql
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[1]
-AKTIF = ("DISIAPKAN", "DIAMBIL")
+# sama dengan baris historis rekap_harian_stok (cocok 240/240 pada uji sampel)
+STATUS_STOK = ("DISIAPKAN", "DIAMBIL", "DIKEMBALIKAN")
 
 
 def connect():
-    """Buka koneksi ke TiDB memakai kredensial dari .env."""
     load_dotenv(ROOT / ".env")
     return pymysql.connect(
         host=os.environ["DB_HOST"],
@@ -35,26 +32,22 @@ def connect():
 
 
 def bersihkan_transaksi() -> None:
-    """Jalankan wrangler 3.2 supaya lima CSV bersih ikut data terbaru."""
     print("[1/3] Wrangling transaksi")
     subprocess.run([sys.executable, str(ROOT / "scripts" / "wrangle_transactions.py")],
                    check=True, cwd=ROOT)
 
 
 def agregasi_stok(conn, hari: int) -> int:
-    """Isi rekap_harian_stok untuk `hari` terakhir, lewati tanggal yang sudah ada."""
     with conn.cursor() as cur:
         cur.execute("SELECT MAX(tanggal) FROM rekap_harian_stok")
         terakhir = cur.fetchone()[0]
-    mulai = (terakhir or date.today() - timedelta(days=1)) + timedelta(days=1)
     sampai = date.today() - timedelta(days=1)
-    if hari:
-        mulai = max(mulai, sampai - timedelta(days=hari - 1))
-    if mulai > sampai:
-        print(f"[2/3] Agregasi stok: tidak ada tanggal baru (terakhir {terakhir})")
-        return 0
+    mulai = (terakhir or sampai - timedelta(days=1)) + timedelta(days=1)
+    # tulis ulang `hari` terakhir, karena status pesanan bisa berubah setelah snapshot
+    mulai = min(mulai, sampai - timedelta(days=hari - 1))
+    marks = ", ".join(["%s"] * len(STATUS_STOK))
 
-    sql = """
+    sql = f"""
         INSERT INTO rekap_harian_stok (tanggal, id_alat, total_disewa, sisa_stok)
         SELECT %s, a.id_alat,
                COALESCE(SUM(CASE WHEN p.id_pesanan IS NOT NULL THEN ip.jumlah_sewa ELSE 0 END), 0),
@@ -62,7 +55,7 @@ def agregasi_stok(conn, hari: int) -> int:
         FROM alat a
         LEFT JOIN item_pesanan ip ON ip.id_alat = a.id_alat
         LEFT JOIN pesanan p ON p.id_pesanan = ip.id_pesanan
-             AND p.status_sewa IN (%s, %s)
+             AND p.status_sewa IN ({marks})
              AND %s BETWEEN p.tanggal_ambil AND p.tanggal_kembali
         GROUP BY a.id_alat, a.total_stok
         ON DUPLICATE KEY UPDATE
@@ -72,7 +65,7 @@ def agregasi_stok(conn, hari: int) -> int:
     with conn.cursor() as cur:
         t = mulai
         while t <= sampai:
-            cur.execute(sql, (t, *AKTIF, t))
+            cur.execute(sql, (t, *STATUS_STOK, t))
             total += cur.rowcount
             t += timedelta(days=1)
     print(f"[2/3] Agregasi stok: {total} baris untuk {mulai} s/d {sampai}")
@@ -80,7 +73,6 @@ def agregasi_stok(conn, hari: int) -> int:
 
 
 def terbitkan_ramalan() -> None:
-    """Kirim outputs/forecast.json ke tabel forecast_mingguan."""
     print("[3/3] Publikasi ramalan")
     subprocess.run([sys.executable, str(ROOT / "scripts" / "publish_forecast.py"), "--apply"],
                    check=True, cwd=ROOT)
@@ -89,14 +81,16 @@ def terbitkan_ramalan() -> None:
 def main() -> None:
     p = argparse.ArgumentParser(description="Pipeline harian data Sabana")
     p.add_argument("--apply", action="store_true", help="tulis ke database dan CSV")
-    p.add_argument("--hari-stok", type=int, default=2, help="jumlah hari agregasi stok (default 2)")
+    p.add_argument("--hari-stok", type=int, default=2, help="hari terakhir yang ditulis ulang (default 2)")
     p.add_argument("--tanpa-ramalan", action="store_true", help="lewati publikasi ramalan")
     args = p.parse_args()
+    if args.hari_stok < 1:
+        p.error("--hari-stok minimal 1")
 
     if not args.apply:
         print("DRY_RUN: langkah tulis tidak dijalankan")
-        print("  - wrangling lima CSV (tulis ke data/cleaned/)")
-        print(f"  - agregasi rekap_harian_stok {args.hari_stok} hari terakhir")
+        print("  - wrangling lima CSV ke data/cleaned/")
+        print(f"  - agregasi rekap_harian_stok, {args.hari_stok} hari terakhir")
         print("  - publikasi outputs/forecast.json ke forecast_mingguan" if not args.tanpa_ramalan else "  - ramalan dilewati")
         return
 

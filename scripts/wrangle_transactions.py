@@ -1,8 +1,5 @@
-"""Tarik, periksa, dan bersihkan lima tabel transaksi dari TiDB (Sub-fitur 3.2).
-
-Hanya membaca data dengan `tanggal_ambil <= 2026-11-16`, memeriksa kualitas dan
-relasi antartabel, lalu menulis CSV bersih ke `data/cleaned/`.
-"""
+# Tarik, periksa, dan bersihkan lima tabel transaksi dari TiDB (sub-fitur 3.2).
+# Hanya membaca baris dengan tanggal_ambil <= 2026-11-16, lalu menulis CSV ke data/cleaned/.
 
 from __future__ import annotations
 
@@ -28,7 +25,6 @@ VALID_JENIS_PENGELUARAN = {"LAUNDRY", "PERBAIKAN", "PEMBELIAN_ALAT", "OPERASIONA
 
 
 def connect_tidb() -> pymysql.connections.Connection:
-    """Buka koneksi baca ke TiDB memakai kredensial dari .env."""
     load_dotenv(ROOT / ".env")
     return pymysql.connect(
         host=os.environ["DB_HOST"],
@@ -42,7 +38,6 @@ def connect_tidb() -> pymysql.connections.Connection:
 
 
 def gather_from_tidb() -> dict[str, pd.DataFrame]:
-    """Tarik katalog dan lima tabel transaksi sampai batas tanggal_ambil."""
     conn = connect_tidb()
     try:
         with conn.cursor() as cur:
@@ -114,7 +109,6 @@ def gather_from_tidb() -> dict[str, pd.DataFrame]:
 
 
 def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
-    """Periksa kelengkapan, duplikasi, tanggal, relasi, enum, dan rekonsiliasi biaya."""
     df_alat = raw["alat"]
     df_pelanggan = raw["pelanggan"]
     df_pesanan = raw["pesanan"]
@@ -207,7 +201,6 @@ def assess_data(raw: dict[str, pd.DataFrame]) -> dict[str, object]:
 
 
 def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
-    """Samakan tipe, teks, tanggal ISO, dan label sumber_data pada 5 tabel."""
     print("\n=== 2. DATA CLEANING & STANDARDISASI ===")
 
     df_pelanggan = raw["pelanggan"].copy()
@@ -218,7 +211,6 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
     wa_mentah = df_pelanggan["no_whatsapp"].astype(str).str.strip()
 
     def _norm_wa(v: object) -> str:
-        """Samakan nomor ke format 62xxx."""
         d = re.sub(r"\D", "", str(v))
         if d.startswith("08"):
             d = "62" + d[2:]
@@ -306,7 +298,6 @@ def clean_data(raw: dict[str, pd.DataFrame]) -> dict[str, pd.DataFrame]:
 
 
 def run_pipeline(out_dir: Path) -> dict[str, pd.DataFrame]:
-    """Tarik, periksa, bersihkan, lalu tulis lima CSV ke out_dir."""
     raw = gather_from_tidb()
     assess_data(raw)
     cleaned = clean_data(raw)

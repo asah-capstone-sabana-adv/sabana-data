@@ -1,4 +1,4 @@
-"""Terbitkan ramalan dari outputs/forecast.json ke tabel forecast_mingguan."""
+# Terbitkan outputs/forecast.json ke tabel forecast_mingguan.
 
 from __future__ import annotations
 
@@ -15,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def connect():
-    """Buka koneksi ke TiDB memakai kredensial dari .env."""
     load_dotenv(ROOT / ".env")
     return pymysql.connect(
         host=os.environ["DB_HOST"],
@@ -29,7 +28,6 @@ def connect():
 
 
 def baca(path: Path) -> dict:
-    """Muat berkas ramalan dan periksa kolom wajibnya."""
     data = json.loads(path.read_text(encoding="utf-8"))
     wajib = {"skema_versi", "model_unit", "minggu"}
     assert wajib <= data.keys(), f"kunci hilang: {wajib - data.keys()}"
@@ -85,6 +83,7 @@ def main() -> None:
                      dihitung_pada=VALUES(dihitung_pada)""",
                 rows,
             )
+            # buang pekan lama milik model yang sama, supaya tabel hanya berisi ramalan terbaru
             pekan = tuple(r[3] for r in rows)
             cur.execute(
                 "DELETE FROM forecast_mingguan WHERE model=%s AND pekan_mulai NOT IN (%s,%s,%s,%s)",
