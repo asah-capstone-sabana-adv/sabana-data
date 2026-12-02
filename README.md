@@ -1,4 +1,4 @@
-# Sabana - Data Science Specialist
+# sabana-data
 
 Repositori Data Science untuk Capstone Asah Dicoding tim A26-CS204 bersama mitra
 Sabana Adventure Jombor, penyedia sewa alat outdoor di Sleman. Isinya mencakup
