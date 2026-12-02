@@ -1,6 +1,6 @@
 # Kamus Data Teknis
 
-Digenerate dari `information_schema` pada 2026-11-25 14:19 SE Asia Standard Time. 12 tabel, 84 kolom, 9 foreign key.
+Digenerate dari `information_schema` pada 2026-12-01 14:22 SE Asia Standard Time. 13 tabel, 97 kolom, 9 foreign key.
 
 Dokumen ini murni cermin teknis database live `sabana_db`. Catatan: `riwayat_status.id_pesanan` memiliki index `fk_riwayat_pesanan` namun tanpa foreign key constraint pada DDL.
 
@@ -39,7 +39,7 @@ Baris: 48
 
 ## `pelanggan`
 
-Baris: 402
+Baris: 406
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Baris: 402
 
 ## `pesanan`
 
-Baris: 2601
+Baris: 2605
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Baris: 2601
 
 ## `item_pesanan`
 
-Baris: 6194
+Baris: 6207
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Baris: 6194
 
 ## `jaminan`
 
-Baris: 2466
+Baris: 2469
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@ Baris: 580
 
 ## `rekap_harian_stok`
 
-Baris: 50448
+Baris: 50544
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -130,7 +130,7 @@ Baris: 6
 
 ## `riwayat_status`
 
-Baris: 18
+Baris: 33
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -143,7 +143,7 @@ Baris: 18
 
 ## `riwayat_kondisi_stok`
 
-Baris: 0
+Baris: 12
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -157,7 +157,7 @@ Baris: 0
 
 ## `riwayat_ekstraksi_ai`
 
-Baris: 0
+Baris: 5
 
 | Kolom | Tipe | Null | Default | Kunci | Extra |
 |---|---|---|---|---|---|
@@ -171,3 +171,23 @@ Baris: 0
 | `error_message` | text | YES | - | - | - |
 | `extracted_draft` | json | YES | - | - | - |
 | `created_at` | datetime | NO | CURRENT_TIMESTAMP | MUL | - |
+
+## `forecast_mingguan`
+
+Baris: 4
+
+| Kolom | Tipe | Null | Default | Kunci | Extra |
+|---|---|---|---|---|---|
+| `id_forecast` | int | NO | - | PRI | auto_increment |
+| `versi_skema` | smallint | NO | 1 | - | - |
+| `model` | varchar(40) | NO | - | MUL | - |
+| `horizon` | tinyint | NO | - | - | - |
+| `pekan_mulai` | date | NO | - | MUL | - |
+| `pekan_selesai` | date | NO | - | - | - |
+| `unit_ramalan` | decimal(8,2) | NO | - | - | - |
+| `unit_bawah` | decimal(8,2) | NO | - | - | - |
+| `unit_atas` | decimal(8,2) | NO | - | - | - |
+| `pendapatan_ramalan` | decimal(14,2) | NO | - | - | - |
+| `pendapatan_bawah` | decimal(14,2) | NO | - | - | - |
+| `pendapatan_atas` | decimal(14,2) | NO | - | - | - |
+| `dihitung_pada` | datetime | NO | CURRENT_TIMESTAMP | - | - |
