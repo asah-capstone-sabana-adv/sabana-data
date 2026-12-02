@@ -40,7 +40,7 @@ GET /api/forecast
   "dihitung_pada": "2026-11-24T12:44:22",
   "model": "Huber (kalender + level)",
   "minggu": [
-    { "pekan": "2026-11-02", "unit": 41, "unit_bawah": 20, "unit_atas": 56,
+    { "pekan": "2026-11-02", "unit": 41, "unit_bawah": 20, "unit_atas": 57,
       "pendapatan": 624240, "pendapatan_bawah": 283699, "pendapatan_atas": 1165225 }
   ]
 }
@@ -49,7 +49,7 @@ GET /api/forecast
 ## Catatan pemakaian
 
 - Angka `unit_*` adalah unit alat yang disewa per pekan, bukan jumlah pesanan.
-- Interval 90% bersifat nominal. Pada data uji, cakupan aktualnya 86,7%, jadi jangan ditampilkan sebagai jaminan.
+- Interval 90% bersifat nominal. Pada data uji, cakupan aktualnya 83,3%, jadi jangan ditampilkan sebagai jaminan.
 - Tabel ini diperbarui oleh `scripts/pipeline_cleansing_automation.py`, dijadwalkan tiap 00:00 WIB.
 - Kalau tabel kosong, artinya pipeline belum pernah jalan setelah model terakhir dilatih. Jalankan `python scripts/publish_forecast.py --apply` dari repo `sabana-data`.
 
