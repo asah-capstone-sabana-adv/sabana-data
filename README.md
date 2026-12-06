@@ -19,13 +19,16 @@ Angka pada dokumen ini diambil dari berkas hasil yang ada di repositori, bukan p
 | Model peramalan unit | Huber, MAE 9,69 unit, MASE 0,638 (ex-ante) | `outputs/metrik_holdout_forecasting.csv` |
 | Model peramalan pendapatan | Huber, MAE Rp189.428, MAPE 22,6% | `outputs/forecast.json` |
 | Cakupan interval 90% | 83,3% pada holdout | notebook 03, bagian 6 |
+| Rekap pengeluaran | Rp55.494.000 dari 580 transaksi; rasio biaya 47,9% dari pendapatan; laba operasional kotor Rp60.478.500 | `outputs/ringkasan_rekap_pengeluaran.json` |
+| Dasbor pemantauan | Endpoint live `GET /api/v1/dashboard/summary` dan panel di Beranda → Insight Bisnis | `docs/integrasi_dasbor.md` |
+| Kamus data | Arti, tipe, aturan 13 tabel; kamus 9 berkas dataset | `docs/kamus_data.md`, `docs/kamus_dataset.md` |
 
 ## Peran dalam tim
 
 | Peran | Kontribusi di repositori ini |
 |---|---|
 | Data Engineer | Skema 13 tabel, kamus teknis, ERD, pipeline harian tiga langkah, CI, kontrak data untuk backend |
-| Data Analyst | Rekap pendapatan bulanan, kategori, alat, dan segmen; rekomendasi operasional dari pola musim |
+| Data Analyst | Rekap pendapatan dan pengeluaran bulanan, kategori, alat, dan segmen; dasbor pemantauan; rekomendasi operasional dari pola musim |
 | Data Scientist | Dataset deret waktu mingguan, pemilihan model, evaluasi holdout, uji signifikansi, ablasi fitur, ekspor model |
 
 ## Struktur repositori
@@ -37,7 +40,7 @@ sabana-data/
 │   ├── processed/      dataset latih/uji chat dan dataset deret waktu
 │   └── cleaned/        lima tabel transaksi hasil wrangling
 ├── docs/               ERD, kamus teknis, kontrak ramalan untuk backend
-├── notebooks/          tiga notebook analisis
+├── notebooks/          empat notebook analisis
 ├── outputs/            tabel hasil, gambar, dan model final
 ├── schema/             DDL hasil SHOW CREATE TABLE dari basis data live
 ├── scripts/            pembangkit data, wrangling, pipeline, prediksi
@@ -62,6 +65,8 @@ kalender libur toko. Rincian yang perlu diketahui sebelum memakai data:
 - `schema/schema_database_sabana.sql`: DDL 13 tabel dari `SHOW CREATE TABLE` basis data live.
 - `docs/schema_kamus_teknis.md`: 13 tabel, 97 kolom, 9 foreign key, diambil dari `information_schema` pada 2026-12-01.
 - `docs/erd_sabana.md`: diagram relasi antartabel dalam format Mermaid, 9 relasi.
+- `docs/kamus_data.md`: arti bisnis, aturan nilai, status pesanan, aturan tarif, dan temuan kualitas tiap kolom.
+- `docs/kamus_dataset.md`: isi kolom setiap berkas dataset dan hasil rekap, cara pembentukan, dan aturan pemakaian latih/uji.
 - `riwayat_status.id_pesanan` memiliki indeks tanpa foreign key constraint. Perbedaan ini dicatat sebagai temuan untuk tim Full-Stack, bukan diubah diam-diam.
 
 Tabel `forecast_mingguan` menyimpan empat pekan ramalan beserta interval 90%. Struktur kolom dan contoh query ada di `docs/integrasi_forecast.md`.
@@ -93,6 +98,22 @@ development dan 30 pekan holdout.
 | `01_wrangling_data_transaksi.ipynb` | Data gathering, profiling, assessing, cleaning lima tabel transaksi | `data/cleaned/` |
 | `02_rekap_pendapatan.ipynb` | Rekap pendapatan per bulan, kategori, alat, segmen, dan metode bayar | `outputs/rekap_pendapatan_*.csv`, `outputs/ringkasan_rekap_pendapatan.json` |
 | `03_forecasting_peramalan_mingguan.ipynb` | Uji stasioneritas, feature engineering, tuning, rolling-origin, holdout, interval, ablasi, ekspor model | `outputs/forecast.json`, `outputs/ramalan_4minggu.csv`, `outputs/metrik_holdout_forecasting.csv`, `outputs/ablasi_fitur_forecasting.csv`, `outputs/model/` |
+| `04_rekap_pengeluaran.ipynb` | Pemeriksaan kualitas tabel pengeluaran, rekap per jenis, bulan, alat, kategori; perbandingan dengan pendapatan; rekomendasi | `outputs/rekap_pengeluaran_*.csv`, `outputs/ringkasan_rekap_pengeluaran.json`, `outputs/rekap_pengeluaran_*.png` |
+
+## Rekap pengeluaran
+
+`scripts/rekap_pengeluaran.py` menghitung rekap dari `data/cleaned/` (bawaan) atau basis data
+(`--sumber db`); `--tulis` menyimpan hasil ke `outputs/`. Notebook 04 memakai skrip yang sama.
+
+| Temuan | Angka |
+|---|---|
+| Pos terbesar | OPERASIONAL 37,2%, LAUNDRY 31,3%, PEMBELIAN_ALAT 20,0% |
+| Pengeluaran per bulan | Datar sekitar Rp1,6 juta, hampir tidak berkorelasi dengan pendapatan (r 0,04) |
+| Rasio biaya | Kemarau (Jun-Sep) sekitar 37%, di luar musim sekitar 55% |
+| Bulan defisit | Februari 2026 (-Rp41.000); Februari berulang kali menjadi bulan dengan rasio tertinggi |
+| Temuan kualitas | 123 laundry gabungan tercatat ke `TND-04`; biaya perawatannya terlihat 78% dari pendapatan, 7,6% tanpa biaya bersama |
+
+Kontrak, definisi angka, dan hasil uji dasbor pemantauan terhadap TiDB ada di `docs/integrasi_dasbor.md`.
 
 ## Pipeline otomatis
 

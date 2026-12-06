@@ -1,0 +1,9 @@
+nama_kategori,jumlah_transaksi,total_biaya_perawatan,pendapatan_sewa,rasio_perawatan_%,sumber_data
+Tenda,189,13364000.0,43018000.0,31.07,sintetis
+Masak & Makan,63,10426000.0,21676000.0,48.1,sintetis
+Sepatu & Pakaian,52,3454000.0,10347500.0,33.38,sintetis
+Shelter & Camp,47,3240000.0,5539000.0,58.49,sintetis
+Alat Tidur,12,957000.0,9015000.0,10.62,sintetis
+Carrier & Tas,16,857000.0,12221500.0,7.01,sintetis
+Furnitur & Aksesori,3,645000.0,12360000.0,5.22,sintetis
+Penerangan,3,604000.0,1795500.0,33.64,sintetis

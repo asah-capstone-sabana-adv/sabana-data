@@ -1,0 +1,83 @@
+{
+  "skema_versi": 1,
+  "dibuat_pada": "2026-12-06T16:22:17+07:00",
+  "sumber_data": "sintetis",
+  "batas_historis": "2026-11-16",
+  "rentang_tanggal": {
+    "mulai": "2024-01-01",
+    "akhir": "2026-11-13"
+  },
+  "dasar_rekap": "tabel pengeluaran berdasarkan tanggal; pendapatan pembanding = pesanan DIKEMBALIKAN berdasarkan tanggal_ambil",
+  "pengeluaran": {
+    "jumlah_transaksi": 580,
+    "total": 55494000.0,
+    "rata_per_bulan": 1597529.41,
+    "terikat_alat": 33547000.0,
+    "biaya_toko_umum": 21947000.0
+  },
+  "per_jenis": [
+    {
+      "jenis": "OPERASIONAL",
+      "jumlah_transaksi": 171,
+      "total": 20624000.0,
+      "porsi_persen": 37.16
+    },
+    {
+      "jenis": "LAUNDRY",
+      "jumlah_transaksi": 233,
+      "total": 17381000.0,
+      "porsi_persen": 31.32
+    },
+    {
+      "jenis": "PEMBELIAN_ALAT",
+      "jumlah_transaksi": 47,
+      "total": 11081000.0,
+      "porsi_persen": 19.97
+    },
+    {
+      "jenis": "PERBAIKAN",
+      "jumlah_transaksi": 105,
+      "total": 5085000.0,
+      "porsi_persen": 9.16
+    },
+    {
+      "jenis": "LAINNYA",
+      "jumlah_transaksi": 24,
+      "total": 1323000.0,
+      "porsi_persen": 2.38
+    }
+  ],
+  "pendapatan_sewa": 115972500.0,
+  "laba_operasional_kotor": 60478500.0,
+  "rasio_biaya_persen": 47.85,
+  "bulan_pengeluaran_tertinggi": {
+    "bulan": "2024-05",
+    "total": 2327000.0
+  },
+  "jumlah_bulan_defisit": 1,
+  "bulan_defisit": [
+    "2026-02"
+  ],
+  "temuan_kualitas": [
+    {
+      "jenis": "laundry_gabungan_ke_satu_alat",
+      "keterangan": "Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan",
+      "id_alat": "TND-04",
+      "jumlah": 123,
+      "total": 9870000.0
+    }
+  ],
+  "alat_biaya_perawatan_tertinggi": {
+    "id_alat": "TND-04",
+    "nama_alat": "Tenda Tendaki Borneo / Java 4",
+    "total_biaya_perawatan": 10934000.0,
+    "rasio_perawatan_persen": 77.99
+  },
+  "catatan": [
+    "Seluruh angka berasal dari transaksi sintetis, bukan nota riil mitra.",
+    "Laba operasional kotor belum dikurangi gaji pegawai, sewa tempat, pajak, dan penyusutan alat.",
+    "Biaya OPERASIONAL dan LAINNYA tidak melekat pada alat sehingga tidak ikut rekap per alat.",
+    "Laundry gabungan 'Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan' (123 transaksi) tercatat seluruhnya ke TND-04; rasio perawatan alat itu terlalu tinggi dan perlu dibaca sebagai biaya bersama.",
+    "Bulan 2026-11 belum lengkap karena batas historis 2026-11-16."
+  ]
+}
