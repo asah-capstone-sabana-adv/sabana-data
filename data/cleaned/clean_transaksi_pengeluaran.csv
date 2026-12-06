@@ -577,5 +577,12 @@ id_pengeluaran,tanggal,jenis,id_alat,nominal,keterangan,sumber_data
 30759,2026-11-05,OPERASIONAL,,230000.0,Listrik bulanan toko dan gudang,sintetis
 30760,2026-11-06,OPERASIONAL,,47000.0,"Lakban, tali, dan karabiner pengganti",sintetis
 30761,2026-11-08,OPERASIONAL,,250000.0,Internet dan pulsa toko,sintetis
+30764,2026-11-10,OPERASIONAL,,100000.0,"Operasional toko (listrik, air cuci, plastik packing)",sintetis
 30762,2026-11-11,OPERASIONAL,,38000.0,"Lakban, tali, dan karabiner pengganti",sintetis
 30763,2026-11-13,OPERASIONAL,,41000.0,Galon air dan kebutuhan toko,sintetis
+30765,2026-11-15,OPERASIONAL,,100000.0,"Operasional toko (listrik, air cuci, plastik packing)",sintetis
+30766,2026-11-16,LAUNDRY,TND-04,45000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30767,2026-11-20,OPERASIONAL,,150000.0,"Operasional toko (listrik, air cuci, plastik packing)",sintetis
+30768,2026-11-25,OPERASIONAL,,80000.0,"Operasional toko (listrik, air cuci, plastik packing)",sintetis
+30769,2026-11-30,LAUNDRY,TDR-01,120000.0,Laundry cuci bersih tenda dan sleeping bag pasca akhir pekan,sintetis
+30770,2026-12-01,OPERASIONAL,,150000.0,"Operasional toko (listrik, air cuci, plastik packing)",sintetis
