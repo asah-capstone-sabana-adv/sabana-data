@@ -20,6 +20,16 @@ Angka pada dokumen ini diambil dari berkas hasil yang ada di repositori, bukan p
 | Model peramalan pendapatan | Huber, MAE Rp189.428, MAPE 22,6% | `outputs/forecast.json` |
 | Cakupan interval 90% | 83,3% pada holdout | notebook 03, bagian 6 |
 
+## Masalah dan pertanyaan bisnis
+
+Mitra mengeluhkan tiga hal saat toko ramai: chat WhatsApp tertunda, barang booking belum siap karena penyewa sebelumnya terlambat atau barang masih dicuci, dan pencatatan ganda dari WhatsApp ke buku lalu nota. Analisis di `docs/insight_bisnis.md` menjawab tiga pertanyaan:
+
+1. Kapan permintaan memuncak dan berapa besar lonjakannya dibanding bulan biasa?
+2. Alat dan kategori mana yang menanggung permintaan itu, dan mana yang menyumbang pendapatan terbesar?
+3. Seberapa mendadak pesanan masuk dan seberapa sering batal?
+
+Jawaban ringkasnya: Agustus menerima 2,38 kali pesanan Februari, Juni sampai September menyerap 45,3% pesanan, 73,5% pengambilan terjadi Kamis sampai Sabtu, 35,0% booking dibuat pada hari pengambilan, dan 4,05% pesanan batal. Rekomendasi operasional beserta angka pendukungnya ada di dokumen tersebut.
+
 ## Peran dalam tim
 
 | Peran | Kontribusi di repositori ini |
