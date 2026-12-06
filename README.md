@@ -20,6 +20,8 @@ Angka pada dokumen ini diambil dari berkas hasil yang ada di repositori, bukan p
 | Model peramalan pendapatan | Huber, MAE Rp189.428, MAPE 22,6% | `outputs/forecast.json` |
 | Cakupan interval 90% | 83,3% pada holdout | notebook 03, bagian 6 |
 
+Laporan lengkap bagian Data Science, termasuk metode, evaluasi, dan batas pembacaan: `docs/laporan_ds.md`.
+
 ## Masalah dan pertanyaan bisnis
 
 Mitra mengeluhkan tiga hal saat toko ramai: chat WhatsApp tertunda, barang booking belum siap karena penyewa sebelumnya terlambat atau barang masih dicuci, dan pencatatan ganda dari WhatsApp ke buku lalu nota. Analisis di `docs/insight_bisnis.md` menjawab tiga pertanyaan:
