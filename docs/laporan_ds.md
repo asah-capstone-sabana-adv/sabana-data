@@ -17,7 +17,7 @@ Angka pokok:
 | Model peramalan | Huber, MAE 9,69 unit, MASE 0,638, cakupan interval 83,3% | `outputs/metrik_holdout_forecasting.csv` |
 | Peramalan 4 pekan | 41, 41, 40, 38 unit mulai 2 November 2026 | `outputs/forecast.json` |
 
-Satu hal yang belum bisa ditutup: validasi ramalan terhadap kenyataan. Data transaksi di repositori berhenti 6 November 2026, sedangkan ramalan mencakup 2 sampai 23 November. Rinciannya di bagian 9.
+Satu hal yang perlu dibaca hati-hati: validasi ramalan. Transaksi 7 November sampai 6 Desember 2026 diisi 59 pesanan sintetis agar dashboard punya data terbaru, dan pesanan itu ditandai di kolom `catatan`. Perbandingan dengan ramalan memakai data sintetis lanjutan, bukan nota riil mitra. Rinciannya di bagian 9.
 
 ## 2. Mitra dan masalah
 
@@ -65,7 +65,7 @@ Dua aturan yang memengaruhi semua angka:
 - Pendapatan dihitung dari pesanan berstatus `DIKEMBALIKAN`, sesuai arti "sudah dikembalikan" pada lembar fitur. Status `BATAL` tidak dihitung, `DIAJUKAN` juga tidak karena belum menjadi pesanan sah.
 - Nomor WhatsApp disimpan dalam format `62...` agar cocok dengan `wa.me`. Tampilan `08...` menjadi urusan frontend.
 
-Batas historis rekap 16 November 2026. Transaksi terakhir yang tercatat 6 November 2026, dan satu pesanan batal bertanggal 12 November.
+Batas historis rekap di repositori 16 November 2026, dengan transaksi terakhir 6 November 2026. Basis data dev sudah dilengkapi 59 pesanan sintetis untuk 7 November sampai 6 Desember 2026, ditandai `catatan = 'backfill sintetis 2026-12-06'`, supaya dashboard dan uji ramalan punya data terbaru. CSV bersih di repositori belum ikut diperbarui karena pipeline belum dijalankan ulang.
 
 ## 5. Wrangling dan otomatisasi
 
@@ -128,22 +128,35 @@ Cakupan interval 90% pada holdout 83,3%, di bawah nominal. Interval layak dibaca
 
 ## 9. Validasi di luar sampel
 
-`scripts/validasi_ramalan.py` membandingkan ramalan dengan aktual di `data/cleaned/`. Hasilnya:
+Ada dua sumber aktual, dan keduanya sintetis:
 
-| Pekan | Hari tercakup | Ramalan | Aktual | Status |
-|---|---|---|---|---|
-| 2026-11-02 | 5 dari 7 | 41 unit | 22 unit | sebagian |
-| 2026-11-09 | 0 | 41 unit | tidak ada | tidak ada data |
-| 2026-11-16 | 0 | 40 unit | tidak ada | tidak ada data |
-| 2026-11-23 | 0 | 38 unit | tidak ada | tidak ada data |
+1. Snapshot repositori, berhenti 6 November 2026. Pekan 2026-11-02 hanya tercatat 5 dari 7 hari.
+2. Basis data dev setelah backfill, mencakup sampai 6 Desember 2026. Pesanan hasil backfill ditandai di kolom `catatan`.
 
-Pekan pertama hanya tercatat sampai Jumat 6 November. Sabtu dan Minggu, dua hari dengan pengambilan terbanyak, tidak ada di data. Karena itu 22 unit bukan pembanding yang adil untuk ramalan 41 unit, dan selisihnya tidak bisa disimpulkan sebagai kesalahan model.
+Perbandingan memakai pesanan backfill saja karena pesanan lama di pekan 11-16 dan 11-23 berasal dari pengujian fitur dengan volume tidak wajar (12 pesanan, 75 unit dalam satu pekan).
 
-Basis data dev juga belum bisa dipakai. Saat diperiksa 6 Desember 2026, isinya 2.608 pesanan dengan tanggal pengambilan sampai 19 Desember, termasuk 10 pesanan `DIAJUKAN` dan 15 `DISIAPKAN` yang berasal dari pengujian fitur, bukan dari operasional toko. Pekan 7 sampai 15 November tetap kosong di kedua sumber.
+| Pekan | Hari | Ramalan | Aktual backfill | Galat | Di dalam interval 90% |
+|---|---|---|---|---|---|
+| 2026-11-02 | 2 | 41 | 16 | tidak dihitung | ya |
+| 2026-11-09 | 7 | 41 | 54 | +13 | ya, batas atas 56 |
+| 2026-11-16 | 7 | 40 | 46 | +6 | ya |
+| 2026-11-23 | 7 | 38 | 30 | -8 | ya |
 
-Kesimpulan: keakuratan ramalan belum terbukti di luar sampel karena transaksi setelah 6 November belum masuk, sementara modelnya sendiri sudah diuji pada 30 pekan holdout. Yang bisa dikatakan sekarang: ramalan pekan pertama masih berada di dalam interval 90% ([20; 57] unit), dan itu saja.
+Tiga pekan lengkap memberi MAE 9,0 unit, dekat dengan MAE holdout 9,69. Semua aktual masuk interval 90%.
 
-Langkah yang perlu diambil sebelum demo: lengkapi transaksi 7 November sampai hari ini, jalankan ulang `scripts/validasi_ramalan.py`, lalu laporkan galat per pekan. Jangan menjalankan ulang notebook 03 hanya untuk mengejar tanggal karena itu menggeser holdout dan mengubah semua metrik yang sudah dilaporkan.
+Angka ini tidak boleh dibaca sebagai bukti akurasi di toko nyata. Pesanan backfill dibangkitkan oleh generator yang sama dengan data latih, jadi yang diukur adalah apakah model mengikuti pola generator, bukan apakah model memprediksi permintaan Sabana. Yang bisa disimpulkan: pipeline berjalan, ramalan konsisten dengan pola yang dipelajari, dan intervalnya menampung aktual.
+
+Untuk akurasi nyata, transaksi harus berasal dari nota mitra. Setelah itu jalankan kueri berikut dan bandingkan dengan `outputs/forecast.json`:
+
+```
+SELECT p.tanggal_ambil, COUNT(DISTINCT p.id_pesanan) pesanan, SUM(i.jumlah_sewa) unit
+FROM pesanan p LEFT JOIN item_pesanan i ON i.id_pesanan = p.id_pesanan
+WHERE p.status_sewa IN ('DISIAPKAN','DIAMBIL','DIKEMBALIKAN')
+  AND p.tanggal_ambil BETWEEN '2026-11-02' AND '2026-11-29'
+GROUP BY p.tanggal_ambil;
+```
+
+Jangan menjalankan ulang notebook 03 hanya untuk mengejar tanggal karena holdout bergeser dan semua metrik yang dilaporkan berubah.
 
 ## 10. Keterbatasan
 
