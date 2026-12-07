@@ -13,8 +13,8 @@ Angka pada dokumen ini diambil dari berkas hasil yang ada di repositori, bukan p
 | Aspek | Hasil | Berkas sumber |
 |---|---|---|
 | Skema basis data | 13 tabel, 97 kolom, 9 foreign key | `schema/schema_database_sabana.sql`, `docs/schema_kamus_teknis.md` |
-| Pesanan historis bersih | 2.565 pesanan, 400 pelanggan, 6.090 item | `data/cleaned/` |
-| Pendapatan pesanan dikembalikan | Rp115.972.500 dari 2.455 pesanan, 7.705 unit | `outputs/ringkasan_rekap_pendapatan.json` |
+| Pesanan historis bersih | 2.588 pesanan, 402 pelanggan, 6.146 item | `data/cleaned/` |
+| Pendapatan pesanan dikembalikan | Rp116.897.500 dari 2.478 pesanan, 7.781 unit | `outputs/ringkasan_rekap_pendapatan.json` |
 | Dataset chat | 750 chat, 432 frasa istilah alat, 864 pasangan berlabel | `data/raw/`, `data/processed/` |
 | Model peramalan unit | Huber, MAE 9,69 unit, MASE 0,638 (ex-ante) | `outputs/metrik_holdout_forecasting.csv` |
 | Model peramalan pendapatan | Huber, MAE Rp189.428, MAPE 22,6% | `outputs/forecast.json` |
@@ -30,7 +30,7 @@ Mitra mengeluhkan tiga hal saat toko ramai: chat WhatsApp tertunda, barang booki
 2. Alat dan kategori mana yang menanggung permintaan itu, dan mana yang menyumbang pendapatan terbesar?
 3. Seberapa mendadak pesanan masuk dan seberapa sering batal?
 
-Jawaban ringkasnya: Agustus menerima 2,38 kali pesanan Februari, Juni sampai September menyerap 45,3% pesanan, 73,5% pengambilan terjadi Kamis sampai Sabtu, 35,0% booking dibuat pada hari pengambilan, dan 4,05% pesanan batal. Rekomendasi operasional beserta angka pendukungnya ada di dokumen tersebut.
+Jawaban ringkasnya: Agustus menerima 2,38 kali pesanan Februari, Juni sampai September menyerap 44,9% pesanan, 73,5% pengambilan terjadi Kamis sampai Sabtu, 34,8% booking dibuat pada hari pengambilan, dan 4,02% pesanan batal. Rekomendasi operasional beserta angka pendukungnya ada di dokumen tersebut.
 
 ## Peran dalam tim
 
