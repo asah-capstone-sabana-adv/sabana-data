@@ -11,8 +11,8 @@ Angka pokok:
 | Aspek | Hasil | Sumber |
 |---|---|---|
 | Skema basis data | 13 tabel, 97 kolom, 9 foreign key | `schema/schema_database_sabana.sql` |
-| Pesanan bersih | 2.565 pesanan, 6.090 item, 400 pelanggan | `data/cleaned/` |
-| Pendapatan pesanan kembali | Rp115.972.500 dari 2.455 pesanan, 7.705 unit | `outputs/ringkasan_rekap_pendapatan.json` |
+| Pesanan bersih | 2.588 pesanan, 6.146 item, 402 pelanggan | `data/cleaned/` |
+| Pendapatan pesanan kembali | Rp116.897.500 dari 2.478 pesanan, 7.781 unit | `outputs/ringkasan_rekap_pendapatan.json` |
 | Dataset bahasa | 750 chat, 432 istilah, 864 pasangan berlabel | `data/raw/`, `data/processed/` |
 | Model peramalan | Huber, MAE 9,69 unit, MASE 0,638, cakupan interval 83,3% | `outputs/metrik_holdout_forecasting.csv` |
 | Peramalan 4 pekan | 41, 41, 40, 38 unit mulai 2 November 2026 | `outputs/forecast.json` |
@@ -54,18 +54,18 @@ Tabel bersih yang dipakai analisis:
 
 | Berkas | Baris |
 |---|---|
-| `clean_transaksi_pesanan.csv` | 2.565 |
-| `clean_transaksi_item_pesanan.csv` | 6.090 |
-| `clean_transaksi_jaminan.csv` | 2.461 |
-| `clean_transaksi_pelanggan.csv` | 400 |
-| `clean_transaksi_pengeluaran.csv` | 580 |
+| `clean_transaksi_pesanan.csv` | 2.588 |
+| `clean_transaksi_item_pesanan.csv` | 6.146 |
+| `clean_transaksi_jaminan.csv` | 2.484 |
+| `clean_transaksi_pelanggan.csv` | 402 |
+| `clean_transaksi_pengeluaran.csv` | 587 |
 
 Dua aturan yang memengaruhi semua angka:
 
 - Pendapatan dihitung dari pesanan berstatus `DIKEMBALIKAN`, sesuai arti "sudah dikembalikan" pada lembar fitur. Status `BATAL` tidak dihitung, `DIAJUKAN` juga tidak karena belum menjadi pesanan sah.
 - Nomor WhatsApp disimpan dalam format `62...` agar cocok dengan `wa.me`. Tampilan `08...` menjadi urusan frontend.
 
-Batas historis rekap di repositori 16 November 2026, dengan transaksi terakhir 6 November 2026. Basis data dev sudah dilengkapi 59 pesanan sintetis untuk 7 November sampai 6 Desember 2026, ditandai `catatan = 'backfill sintetis 2026-12-06'`, supaya dashboard dan uji ramalan punya data terbaru. CSV bersih di repositori belum ikut diperbarui karena pipeline belum dijalankan ulang.
+Batas historis rekap di repositori 16 November 2026, dengan transaksi terakhir 16 November 2026. Basis data dev dilengkapi 59 pesanan sintetis untuk 7 November sampai 6 Desember 2026, ditandai `catatan = 'backfill sintetis 2026-12-06'`. Pipeline harian sudah menariknya sehingga CSV bersih di repositori kini mencakup sampai 16 November 2026.
 
 ## 5. Wrangling dan otomatisasi
 
@@ -84,11 +84,11 @@ CI terpisah berjalan pada setiap pull request: kompilasi semua skrip, pemeriksaa
 
 Tiga pertanyaan dijawab di `docs/insight_bisnis.md`:
 
-1. **Kapan permintaan memuncak?** Agustus menerima 2,38 kali pesanan Februari. Juni sampai September menyerap 45,3% pesanan dan 44,9% pendapatan. Pengambilan menumpuk Kamis sampai Sabtu (73,5%), dengan Jumat sendiri 35,1%.
+1. **Kapan permintaan memuncak?** Agustus menerima 2,38 kali pesanan Februari. Juni sampai September menyerap 44,9% pesanan dan 44,5% pendapatan. Pengambilan menumpuk Kamis sampai Sabtu (73,5%), dengan Jumat sendiri 35,0%.
 2. **Alat apa yang menanggung permintaan?** Tenda 10,1% unit tetapi 37,1% pendapatan. Alat tidur 19,2% unit dan 7,8% nilai. Lima alat teratas menyumbang 36,0% nilai item.
-3. **Seberapa mendadak pesanan masuk?** Median jarak booking ke pengambilan 1 hari. Sebanyak 35,0% dipesan pada hari pengambilan, dan 65,4% dalam 24 jam terakhir. Pembatalan 4,05%, senilai Rp4.885.500.
+3. **Seberapa mendadak pesanan masuk?** Median jarak booking ke pengambilan 1 hari. Sebanyak 34,8% dipesan pada hari pengambilan, dan 65,1% dalam 24 jam terakhir. Pembatalan 4,02%, senilai Rp4.885.500.
 
-Rekomendasi yang diturunkan: stok per musim, penguatan shift Jumat, konfirmasi H-1 tanpa uang muka, cuci sebagai bagian ketersediaan (laundry 31,3% pengeluaran), ketersediaan alat pendamping, dan pemakaian ramalan 4 pekan untuk persiapan.
+Rekomendasi yang diturunkan: stok per musim, penguatan shift Jumat, konfirmasi H-1 tanpa uang muka, cuci sebagai bagian ketersediaan (laundry 31,2% pengeluaran), ketersediaan alat pendamping, dan pemakaian ramalan 4 pekan untuk persiapan.
 
 ## 7. Dataset bahasa untuk tim Gen AI
 
@@ -128,35 +128,25 @@ Cakupan interval 90% pada holdout 83,3%, di bawah nominal. Interval layak dibaca
 
 ## 9. Validasi di luar sampel
 
-Ada dua sumber aktual, dan keduanya sintetis:
+Dua sumber aktual dipakai, dan keduanya sintetis:
 
-1. Snapshot repositori, berhenti 6 November 2026. Pekan 2026-11-02 hanya tercatat 5 dari 7 hari.
-2. Basis data dev setelah backfill, mencakup sampai 6 Desember 2026. Pesanan hasil backfill ditandai di kolom `catatan`.
+1. CSV bersih di repositori, mencakup sampai 16 November 2026. Dua pekan lengkap setelah batas latih: 2 dan 9 November.
+2. Basis data dev setelah backfill, mencakup sampai 6 Desember 2026. Pesanan backfill ditandai di kolom `catatan`.
 
-Perbandingan memakai pesanan backfill saja karena pesanan lama di pekan 11-16 dan 11-23 berasal dari pengujian fitur dengan volume tidak wajar (12 pesanan, 75 unit dalam satu pekan).
-
-| Pekan | Hari | Ramalan | Aktual backfill | Galat | Di dalam interval 90% |
+| Pekan | Hari | Ramalan | Aktual | Galat | Di dalam interval 90% |
 |---|---|---|---|---|---|
-| 2026-11-02 | 2 | 41 | 16 | tidak dihitung | ya |
-| 2026-11-09 | 7 | 41 | 54 | +13 | ya, batas atas 56 |
-| 2026-11-16 | 7 | 40 | 46 | +6 | ya |
-| 2026-11-23 | 7 | 38 | 30 | -8 | ya |
+| 2026-11-02 | 7 | 41 | 38 | -3 | ya, [20; 57] |
+| 2026-11-09 | 7 | 41 | 54 | +13 | ya, [17; 56] |
+| 2026-11-16 | 7 | 40 | 46 | +6 | ya, [15; 54] |
+| 2026-11-23 | 7 | 38 | 30 | -8 | ya, [13; 53] |
 
-Tiga pekan lengkap memberi MAE 9,0 unit, dekat dengan MAE holdout 9,69. Semua aktual masuk interval 90%.
+MAE empat pekan 7,5 unit. Semua aktual masuk interval 90%, meski dua di antaranya mendekati batas.
 
-Angka ini tidak boleh dibaca sebagai bukti akurasi di toko nyata. Pesanan backfill dibangkitkan oleh generator yang sama dengan data latih, jadi yang diukur adalah apakah model mengikuti pola generator, bukan apakah model memprediksi permintaan Sabana. Yang bisa disimpulkan: pipeline berjalan, ramalan konsisten dengan pola yang dipelajari, dan intervalnya menampung aktual.
+Angka ini tidak boleh dibaca sebagai bukti akurasi di toko nyata. Aktual 2 dan 9 November sebagian berasal dari backfill sintetis, dan pekan 16 serta 23 November sepenuhnya dari backfill. Pesanan itu dibangkitkan generator yang sama dengan data latih, jadi yang diukur adalah apakah model mengikuti pola generator, bukan apakah model memprediksi permintaan Sabana.
 
-Untuk akurasi nyata, transaksi harus berasal dari nota mitra. Setelah itu jalankan kueri berikut dan bandingkan dengan `outputs/forecast.json`:
+Yang tetap bisa disimpulkan: ramalan tidak melebar jauh dari pola yang dipelajari, intervalnya menampung aktual, dan pipeline dari basis data sampai berkas hasil berjalan.
 
-```
-SELECT p.tanggal_ambil, COUNT(DISTINCT p.id_pesanan) pesanan, SUM(i.jumlah_sewa) unit
-FROM pesanan p LEFT JOIN item_pesanan i ON i.id_pesanan = p.id_pesanan
-WHERE p.status_sewa IN ('DISIAPKAN','DIAMBIL','DIKEMBALIKAN')
-  AND p.tanggal_ambil BETWEEN '2026-11-02' AND '2026-11-29'
-GROUP BY p.tanggal_ambil;
-```
-
-Jangan menjalankan ulang notebook 03 hanya untuk mengejar tanggal karena holdout bergeser dan semua metrik yang dilaporkan berubah.
+Untuk akurasi nyata, transaksi harus berasal dari nota mitra. Setelah itu jalankan `scripts/validasi_ramalan.py` dan bandingkan hasilnya dengan `outputs/forecast.json`. Jangan menjalankan ulang notebook 03 hanya untuk mengejar tanggal karena holdout bergeser dan semua metrik yang dilaporkan berubah.
 
 ## 10. Keterbatasan
 

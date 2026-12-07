@@ -1,6 +1,6 @@
 # Insight Bisnis Sabana Adventure Jombor
 
-Dokumen ini menjawab Main Quest Data Science: masalah mitra, pertanyaan bisnis, dan rekomendasi dari data. Angka dihitung dari `data/cleaned/` (2.565 pesanan, 1 Januari 2024 sampai batas historis 16 November 2026) dan `data/processed/dataset_forecasting_mingguan_sabana.csv` (148 pekan). Seluruh transaksi sintetis dan berlabel `sintetis` di setiap tabel.
+Dokumen ini menjawab Main Quest Data Science: masalah mitra, pertanyaan bisnis, dan rekomendasi dari data. Angka dihitung dari `data/cleaned/` (2.588 pesanan, 1 Januari 2024 sampai batas historis 16 November 2026) dan `data/processed/dataset_forecasting_mingguan_sabana.csv` (148 pekan). Seluruh transaksi sintetis dan berlabel `sintetis` di setiap tabel.
 
 ## 1. Masalah mitra
 
@@ -24,9 +24,9 @@ Ketiganya soal waktu dan ketersediaan, bukan harga. Pertanyaan di bagian 2 karen
 
 Rata-rata pesanan per bulan pada 2024 dan 2025: Agustus 108,5; Juni 96; Juli 91,5; September 88,5; Maret dan Mei 74,5; Februari 45,5. Agustus menerima 2,38 kali pesanan Februari.
 
-Juni sampai September menyerap 1.113 pesanan (45,3%) dan Rp52.041.000, atau 44,9% dari total pendapatan Rp115.972.500. Hampir separuh pesanan setahun datang dari empat bulan itu.
+Juni sampai September menyerap 1.113 pesanan (44,9%) dan Rp52.041.000, atau 44,5% dari total pendapatan Rp116.897.500. Hampir separuh pesanan setahun datang dari empat bulan itu.
 
-Hari pengambilan menumpuk di sekitar akhir pekan: Jumat 862 pesanan, Sabtu 573, Kamis 369, Minggu 232, Senin 144, Selasa 141, Rabu 134. Kamis sampai Sabtu mencakup 1.804 pesanan (73,5%). Jumat sendirian 35,1%.
+Hari pengambilan menumpuk di sekitar akhir pekan: Jumat 868 pesanan, Sabtu 583, Kamis 371, Minggu 234, Senin 145, Selasa 142, Rabu 135. Kamis sampai Sabtu mencakup 1.822 pesanan (73,5%). Jumat sendirian 35,0%.
 
 Pada level pekan, median 48,5 unit dengan p90 75 unit. Pekan terbesar 126 unit, hampir tiga kali median.
 
@@ -34,24 +34,24 @@ Pada level pekan, median 48,5 unit dengan p90 75 unit. Pekan terbesar 126 unit, 
 
 | Kategori | Unit | Pendapatan | Porsi nilai | Rata-rata per unit |
 |---|---|---|---|---|
-| Tenda | 776 | Rp43.018.000 | 37,1% | Rp55.436 |
-| Masak & Makan | 1.956 | Rp21.676.000 | 18,7% | Rp11.082 |
-| Furnitur & Aksesori | 957 | Rp12.360.000 | 10,7% | Rp12.915 |
-| Carrier & Tas | 658 | Rp12.221.500 | 10,5% | Rp18.574 |
-| Sepatu & Pakaian | 765 | Rp10.347.500 | 8,9% | Rp13.526 |
-| Alat Tidur | 1.479 | Rp9.015.000 | 7,8% | Rp6.095 |
+| Tenda | 784 | Rp43.361.000 | 37,1% | Rp55.307 |
+| Masak & Makan | 1.972 | Rp21.838.500 | 18,7% | Rp11.074 |
+| Furnitur & Aksesori | 965 | Rp12.472.000 | 10,7% | Rp12.924 |
+| Carrier & Tas | 661 | Rp12.264.500 | 10,5% | Rp18.554 |
+| Sepatu & Pakaian | 777 | Rp10.477.000 | 9,0% | Rp13.484 |
+| Alat Tidur | 1.497 | Rp9.099.000 | 7,8% | Rp6.078 |
 
-Tenda hanya 10,1% dari 7.705 unit yang disewa, tetapi menyumbang 37,1% pendapatan. Alat tidur sebaliknya: 19,2% unit, 7,8% nilai. Dua kategori lain, Shelter & Camp dan Penerangan, masing-masing 4,8% dan 1,5% nilai.
+Tenda hanya 10,1% dari 7.781 unit yang disewa, tetapi menyumbang 37,1% pendapatan. Alat tidur sebaliknya: 19,2% unit, 7,8% nilai. Dua kategori lain, Shelter & Camp dan Penerangan, masing-masing 4,8% dan 1,5% nilai.
 
-Lima alat teratas menyumbang 36,0% nilai item. Puncaknya Tenda Tendaki Borneo / Java 4 dengan Rp14.020.000 dari 292 unit, atau 12,1% pendapatan.
+Lima alat teratas menyumbang 36,0% nilai item. Puncaknya Tenda Tendaki Borneo / Java 4 dengan Rp14.260.000 dari 298 unit, atau 12,2% pendapatan.
 
 ### P3. Mendadak atau terencana
 
-Median jarak antara booking dan pengambilan hanya 1 hari. Sebanyak 860 pesanan (35,0%) dipesan pada hari pengambilan, 745 pesanan (30,3%) sehari sebelumnya. Totalnya 65,4% masuk dalam 24 jam terakhir.
+Median jarak antara booking dan pengambilan hanya 1 hari. Sebanyak 863 pesanan (34,8%) dipesan pada hari pengambilan, 751 pesanan (30,3%) sehari sebelumnya. Totalnya 65,1% masuk dalam 24 jam terakhir.
 
-Durasi sewa median 2 hari dan 1.593 dari 2.455 pesanan (64,9%) tepat 2 hari. Ini sesuai dengan aturan toko bahwa 2 hari dihitung 1 hari sewa.
+Durasi sewa median 2 hari dan 1.610 dari 2.478 pesanan (65,0%) tepat 2 hari. Ini sesuai dengan aturan toko bahwa 2 hari dihitung 1 hari sewa.
 
-Pesanan batal 104 (4,05%) dengan nilai Rp4.885.500. Tanpa uang muka, pembatalan baru ketahuan saat pelanggan tidak datang.
+Pesanan batal 104 (4,02%) dengan nilai Rp4.885.500. Tanpa uang muka, pembatalan baru ketahuan saat pelanggan tidak datang.
 
 ## 4. Rekomendasi
 
@@ -61,7 +61,7 @@ Pesanan batal 104 (4,05%) dengan nilai Rp4.885.500. Tanpa uang muka, pembatalan 
 
 **c. Konfirmasi H-1 untuk semua booking.** 35,0% pesanan dibuat pada hari pengambilan, jadi ketersediaan harus akurat per tanggal, bukan per hari ini. Pengingat H-1 memberi kesempatan pelanggan membatalkan lebih awal sehingga unit bisa ditawarkan ke penyewa lain. Ini menekan kerugian dari 4,05% pembatalan tanpa perlu uang muka.
 
-**d. Perlakukan cuci sebagai bagian dari ketersediaan.** Laundry menyerap Rp17.381.000, atau 31,3% dari Rp55.494.000 pengeluaran, dengan 233 transaksi. Karena durasi sewa median 2 hari, keterlambatan cuci langsung mengurangi unit yang bisa disewakan akhir pekan.
+**d. Perlakukan cuci sebagai bagian dari ketersediaan.** Laundry menyerap Rp17.546.000, atau 31,2% dari Rp56.239.000 pengeluaran, dengan 235 transaksi. Karena durasi sewa median 2 hari, keterlambatan cuci langsung mengurangi unit yang bisa disewakan akhir pekan.
 
 **e. Jaga ketersediaan alat pendamping, bukan hanya tenda.** Alat tidur dan alat masak menyumbang 26,5% nilai dan sering dipinjam bersama tenda. Item murah seperti matras dan sleeping bag sering dianggap aman, padahal jumlah unitnya yang menahan pesanan rombongan.
 
@@ -70,9 +70,9 @@ Pesanan batal 104 (4,05%) dengan nilai Rp4.885.500. Tanpa uang muka, pembatalan 
 ## 5. Batas pembacaan
 
 - Data sintetis. Polanya mengikuti asumsi generator (musim kemarau, akhir pekan, durasi 2 hari), jadi angka ini menunjukkan pola pada data, bukan bukti perilaku pelanggan nyata.
-- Hanya 399 pelanggan di data dan 99,0% punya lebih dari satu pesanan. Itu artefak sintetis dan bukan retensi nyata sehingga tidak dipakai sebagai temuan.
+- Hanya 401 pelanggan di data dan 98,5% punya lebih dari satu pesanan. Itu artefak sintetis dan bukan retensi nyata sehingga tidak dipakai sebagai temuan.
 - Rekap pendapatan memakai pesanan berstatus `DIKEMBALIKAN`. Lima pesanan masih `DIAMBIL` dan satu `DISIAPKAN` saat snapshot, jadi tidak masuk angka.
-- Pengeluaran Rp55.494.000 mencakup pembelian alat Rp11.081.000. Rasio 47,9% terhadap pendapatan bukan margin karena pembelian alat adalah belanja modal.
+- Pengeluaran Rp56.239.000 mencakup pembelian alat Rp11.081.000. Rasio 48,1% terhadap pendapatan bukan margin karena pembelian alat adalah belanja modal.
 - Data berhenti 16 November 2026. Ramalan berhenti 23 November dan tidak maju sendiri; memajukannya berarti membangun ulang dataset dan notebook 03.
 
 ## 6. Sumber angka
