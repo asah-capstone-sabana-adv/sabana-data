@@ -2,6 +2,18 @@
 
 Semua perubahan yang berpengaruh pada hasil atau cara pakai.
 
+## [1.2.0] - 2026-12-06
+
+### Ditambahkan
+- Rekap pengeluaran (Fitur 6.2): `scripts/rekap_pengeluaran.py`, notebook 04, lima berkas `outputs/rekap_pengeluaran_*` dan dua grafik. Total pengeluaran Rp55.494.000, rasio biaya 47,85%.
+- Pemeriksaan kualitas pengeluaran, termasuk deteksi laundry gabungan yang ditempel ke satu alat.
+- Dasbor pemantauan bisnis (Fitur 4.1, 4.2): kontrak dan definisi angka di `docs/integrasi_dasbor.md`; implementasi di `sabana-web`.
+- `docs/kamus_data.md` (Fitur 1.2) dan `docs/kamus_dataset.md` (Fitur 2.2).
+- `rekap_pengeluaran.py --sumber db` memakai koneksi TLS ke TiDB Cloud (atur `DB_SSL=false` hanya untuk server tanpa TLS).
+
+### Temuan
+- 123 transaksi laundry "tenda dan sleeping bag" (Rp9,87 juta) seluruhnya tercatat ke `TND-04`. Data tidak diubah; dicatat di `temuan_kualitas` dan kamus data.
+
 ## [1.1.0] - 2026-12-02
 
 ### Diperbaiki

@@ -1,0 +1,6 @@
+jenis,jumlah_transaksi,total_pengeluaran,rata_rata,median,minimum,maksimum,porsi_%,terikat_alat,sumber_data
+OPERASIONAL,171,20624000.0,120608.0,58000.0,20000.0,300000.0,37.16,tidak,sintetis
+LAUNDRY,233,17381000.0,74597.0,75000.0,25000.0,120000.0,31.32,ya,sintetis
+PEMBELIAN_ALAT,47,11081000.0,235766.0,240000.0,92000.0,320000.0,19.97,ya,sintetis
+PERBAIKAN,105,5085000.0,48429.0,44000.0,15000.0,95000.0,9.16,ya,sintetis
+LAINNYA,24,1323000.0,55125.0,49500.0,24000.0,110000.0,2.38,tidak,sintetis

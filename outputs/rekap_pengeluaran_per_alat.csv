@@ -1,0 +1,49 @@
+id_alat,nama_alat,nama_kategori,biaya_laundry,biaya_perbaikan,biaya_pembelian_alat,jumlah_transaksi,total_biaya_perawatan,unit_disewa,pendapatan_sewa,rasio_perawatan_%,biaya_per_unit_sewa,sumber_data
+TND-04,Tenda Tendaki Borneo / Java 4,Tenda,10442000.0,492000.0,0.0,144,10934000.0,292,14020000.0,77.99,37445.0,sintetis
+MSK-11,Gas Kaleng Baru (Isi Penuh),Masak & Makan,0.0,93000.0,8092000.0,34,8185000.0,247,2223000.0,368.2,33138.0,sintetis
+SLT-04,Tiang Flysheet Set (Sepasang 2 Meter),Shelter & Camp,373000.0,110000.0,707000.0,12,1190000.0,114,675000.0,176.3,10439.0,sintetis
+PKN-04,Gaiter Cover Pelindung Sepatu,Sepatu & Pakaian,704000.0,210000.0,0.0,11,914000.0,95,705000.0,129.65,9621.0,sintetis
+TND-01,Tenda Molucas 6 Pro / Wild Shell Mandala 6,Tenda,207000.0,610000.0,0.0,17,817000.0,108,9396000.0,8.7,7565.0,sintetis
+SLT-01,Flysheet Tenda 3x3 Meter,Shelter & Camp,296000.0,489000.0,0.0,16,785000.0,150,1101000.0,71.3,5233.0,sintetis
+MSK-10,Refill Gas Kaleng Portabel,Masak & Makan,0.0,109000.0,656000.0,5,765000.0,326,2282000.0,33.52,2347.0,sintetis
+CAR-02,"Carrier 60L (Consina Tarebi, Rei Admos, Cotrek)",Carrier & Tas,0.0,703000.0,0.0,13,703000.0,282,6318000.0,11.13,2493.0,sintetis
+AKS-03,Kompas Bidik Orienteering,Furnitur & Aksesori,0.0,0.0,645000.0,3,645000.0,41,199000.0,324.12,15732.0,sintetis
+TND-05,Tenda Single Layer GO Monodome 2,Tenda,505000.0,75000.0,0.0,9,580000.0,63,1440000.0,40.28,9206.0,sintetis
+PKN-03,Celana Gunung Quickdry / Outdoor,Sepatu & Pakaian,450000.0,127000.0,0.0,8,577000.0,104,1687000.0,34.2,5548.0,sintetis
+PKN-06,Topi Rimba / Topi Lari Trail,Sepatu & Pakaian,572000.0,0.0,0.0,8,572000.0,91,458000.0,124.89,6286.0,sintetis
+SPT-01,"Sepatu Hiking Gunung (Karrimor, Rei, Cotrek)",Sepatu & Pakaian,543000.0,0.0,0.0,10,543000.0,148,3580000.0,15.17,3669.0,sintetis
+SLT-02,Flysheet Tenda 3x4 Meter,Shelter & Camp,339000.0,180000.0,0.0,8,519000.0,151,1516000.0,34.23,3437.0,sintetis
+TDR-03,Matras Spon / Foil Outdoor,Alat Tidur,205000.0,0.0,278000.0,5,483000.0,526,1926000.0,25.08,918.0,sintetis
+LMP-02,Senter Kepala Headlamp (Exclude Baterai),Penerangan,0.0,0.0,441000.0,2,441000.0,271,994500.0,44.34,1627.0,sintetis
+TND-06,Tenda Double Layer Poluxx / Java 2 (Frame Alloy),Tenda,378000.0,52000.0,0.0,8,430000.0,122,4832000.0,8.9,3525.0,sintetis
+SLT-05,Hammock Tempat Tidur Gantung,Shelter & Camp,313000.0,65000.0,0.0,6,378000.0,145,1071000.0,35.29,2607.0,sintetis
+SLT-03,Flysheet Hexagonal 4x6 Meter,Shelter & Camp,368000.0,0.0,0.0,5,368000.0,61,1176000.0,31.29,6033.0,sintetis
+PKN-02,Jaket Anak & Wanita Scuba / Windbreaker,Sepatu & Pakaian,243000.0,123000.0,0.0,6,366000.0,61,970000.0,37.73,6000.0,sintetis
+MSK-09,"Alat Makan Set (Sendok, Garpu, Sumpit)",Masak & Makan,0.0,327000.0,0.0,5,327000.0,123,429000.0,76.22,2659.0,sintetis
+TND-03,Tenda Keluarga Malano 4.1 Hitam,Tenda,238000.0,57000.0,0.0,5,295000.0,55,4860000.0,6.07,5364.0,sintetis
+PKN-05,Sarung Tangan Gunung Polar / Windproof,Sepatu & Pakaian,236000.0,27000.0,0.0,5,263000.0,141,882500.0,29.8,1865.0,sintetis
+TDR-01,Sleeping Bag Polar Standar,Alat Tidur,258000.0,0.0,0.0,3,258000.0,409,2490000.0,10.36,631.0,sintetis
+PKN-01,Jaket Polar Waterproof / Puffer Midlayer,Sepatu & Pakaian,219000.0,0.0,0.0,4,219000.0,125,2065000.0,10.61,1752.0,sintetis
+TDR-02,Sleeping Bag Polar Bulu Tebal,Alat Tidur,216000.0,0.0,0.0,4,216000.0,544,4599000.0,4.7,397.0,sintetis
+MSK-08,Alat Kukus Nasi Nesting Outdoor,Masak & Makan,0.0,211000.0,0.0,4,211000.0,71,350000.0,60.29,2972.0,sintetis
+MSK-03,Cooking Set Nesting DS-308,Masak & Makan,0.0,201000.0,0.0,5,201000.0,100,1138500.0,17.65,2010.0,sintetis
+MSK-02,Cooking Set Nesting DS-300,Masak & Makan,0.0,192000.0,0.0,3,192000.0,239,2284000.0,8.41,803.0,sintetis
+MSK-05,"Kompor Sedang Kotak 25x25cm (Winngas, Miyako)",Masak & Makan,0.0,190000.0,0.0,3,190000.0,76,1512000.0,12.57,2500.0,sintetis
+MSK-07,Paket Grill Pan (Kompor + Pan + Gas),Masak & Makan,0.0,183000.0,0.0,2,183000.0,131,5512500.0,3.32,1397.0,sintetis
+LMP-01,Lampu Lentera Tenda LED (Exclude Baterai),Penerangan,0.0,0.0,163000.0,1,163000.0,222,801000.0,20.35,734.0,sintetis
+TND-02,Tenda Great Outdoor Java / Borneo 6,Tenda,128000.0,32000.0,0.0,3,160000.0,89,6510000.0,2.46,1798.0,sintetis
+TND-07,Tenda Prisma Pramuka,Tenda,148000.0,0.0,0.0,3,148000.0,47,1960000.0,7.55,3149.0,sintetis
+CAR-04,Raincover Tas Carrier,Carrier & Tas,0.0,20000.0,99000.0,2,119000.0,171,619500.0,19.21,696.0,sintetis
+MSK-01,Cooking Set Nesting DS-200,Masak & Makan,0.0,86000.0,0.0,1,86000.0,168,990000.0,8.69,512.0,sintetis
+MSK-04,Kompor Mini Portable Gasmate / Kovar,Masak & Makan,0.0,86000.0,0.0,1,86000.0,356,3500000.0,2.46,242.0,sintetis
+CAR-03,Daypack 20-35L / Hydropack Running,Carrier & Tas,0.0,35000.0,0.0,1,35000.0,83,1672000.0,2.09,422.0,sintetis
+AKS-01,Trekking Pole Forclaz / Naturehike,Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,246,3510000.0,0.0,0.0,sintetis
+FNT-01,Kursi Lipat Mini Portabel,Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,142,1324000.0,0.0,0.0,sintetis
+FNT-02,Kursi Lipat Sedang dengan Sandaran (M-XXL),Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,166,2388000.0,0.0,0.0,sintetis
+FNT-03,Meja Lipat Aluminium Portabel,Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,109,1554000.0,0.0,0.0,sintetis
+CAR-01,Carrier Rei 70L - 85L,Carrier & Tas,0.0,0.0,0.0,0,0.0,122,3612000.0,0.0,0.0,sintetis
+AKS-02,Sekop Lipat Mini Survival,Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,46,287500.0,0.0,0.0,sintetis
+FNT-04,Meja Lipat Rangka Besi (Kecil / Besar),Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,75,1344000.0,0.0,0.0,sintetis
+AKS-05,Powerbank Outdoor 10.000 mAh,Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,87,1537500.0,0.0,0.0,sintetis
+AKS-04,Kacamata Sepeda / Outdoor Gorpcore,Furnitur & Aksesori,0.0,0.0,0.0,0,0.0,45,216000.0,0.0,0.0,sintetis
+MSK-06,Grill Pan Panggangan BBQ,Masak & Makan,0.0,0.0,0.0,0,0.0,119,1455000.0,0.0,0.0,sintetis
